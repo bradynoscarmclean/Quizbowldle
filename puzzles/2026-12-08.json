@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-08",
+  "category": "Philosophy",
+  "tiers": {
+    "easy": {
+      "answer": "Existentialism",
+      "answerlines": [
+        "<b><u>Existentialism</u></b>",
+        "<b><u>existentialism</u></b>",
+        "<b><u>Existential</u></b>ism (accept <b><u>Existential</u></b>ist/s)",
+        "<b><u>existentialism</u></b> (prompt on Second Wave <u>feminism</u> before “waiter” by asking “what philosophical movement is that thinker associated with?”)",
+        "<b><u>existential</u></b>ism (accept word forms like <b><u>existential</u></b>ists; accept <b><u>Existentialism is a Humanism</u></b>) SCOP B · Round 11 Page 2 of 4"
+      ],
+      "clues": [
+        {
+          "text": "One proponent of this philosophical movement claimed that human life is centered on relationships in I and Thou.",
+          "hardness": 1.35,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 Glasgow Scottie, Packet 01"
+        },
+        {
+          "text": "This philosophy “is a Humanism” according to a 1945 lecture that argues that one’s essence is created as a result of living.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 03"
+        },
+        {
+          "text": "One thinker of this philosophical tradition analyzed the “practico-inert”, which limits human activity or “praxis”, in his Critique of Dialectical Reason.",
+          "hardness": 1.2,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 GSAC, Packet 03"
+        },
+        {
+          "text": "A thinker from this philosophical movement discussed six types of people, like the sub-man, nihilist, and adventurer in a book discussing “radical freedom.”",
+          "hardness": 1.2,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 CARD, Packet 10"
+        },
+        {
+          "text": "One of its early thinkers urged a leap to faith to overcome despair, a state of sin.",
+          "hardness": 0.915,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 01"
+        },
+        {
+          "text": "The Christian version of this theory is described by The Sickness Unto Death, while another work inspired by this theory holds that “Hell is other people,” and is titled No Exit; those works are by Soren Kierkegaard and Jean-Paul Sartre.",
+          "hardness": 0.811,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 03"
+        },
+        {
+          "text": "A thinker from this movement who used a waiter’s movement to illustrate “bad faith” described it as “a humanism” and wrote Being and Nothingness as well as the play No Exit.",
+          "hardness": 0.688,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 CARD, Packet 10"
+        },
+        {
+          "text": "Soren Kierkegaard and Jean-Paul Sartre were thinkers in what branch of philosophy that focuses on the individual’s place in reality?",
+          "hardness": 0.077,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2021 SCOP B, Packet 11"
+        },
+        {
+          "text": "Name this philosophical movement associated with Soren Kierkegaard and Jean-Paul Sartre.",
+          "hardness": 0.003,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 Glasgow Scottie, Packet 01"
+        },
+        {
+          "text": "Give this philosophy dealing with human existence.",
+          "hardness": -0.15,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 03"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Baruch Spinoza",
+      "answerlines": [
+        "Baruch <b><u>Spinoza</u></b>",
+        "Baruch <b><u>Spinoza</u></b> [accept Benedict <b><u>Spinoza</u></b> or Benedictus de <b><u>Spinoza</u></b> or Benedito de <b><u>Espinosa</u></b>]",
+        "Baruch <b><u>Spinoza</u></b> [accept Benedict <b><u>Spinoza</u></b>]",
+        "Baruch <b><u>Spinoza</u></b> [accept Benedito de <b><u>Espinosa</u></b> or Benedict de <b><u>Spinoza</u></b>]",
+        "Baruch <b><u>Spinoza</u></b> [accept Benedict <b><u>Spinoza</u></b> or Benedictus de <b><u>Spinoza</u></b>; accept Baruch <b><u>Espinosa</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This thinker claimed that the sovereign is the sole authority on religious matters in what he called the “Single Authority Thesis.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Maryland Spring, Packet 11"
+        },
+        {
+          "text": "Johann Wolfgang von Goethe argued for some of this man’s ontological principles in a work titled “Studies after.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 13"
+        },
+        {
+          "text": "It’s not Giordano Bruno, but according to Arthur Schopenhauer, this thinker’s “spiritual home” was “the banks of the Ganges.”",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2016 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "This writer of “On the Rainbow” believed that everything in Nature was a part of a singular Reality, and he wrote Treatise on the Improvement of Understanding.",
+          "hardness": 0.812,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2016 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "This thinker was issued a writ of herem after publishing the “book from hell,” his Theological-Political Treatise.",
+          "hardness": 0.608,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 13"
+        },
+        {
+          "text": "This philosopher asserted that miracles come from ignorance and that Ezra wrote most of the New Testament, and defended biblical criticism in his Tractatus Theologico-Politicus.",
+          "hardness": 0.563,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 13 (Finals 1)"
+        },
+        {
+          "text": "This thinker controversially suggested that as God is the only substance of the universe, “God is Nature.”",
+          "hardness": 0.499,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SWAMP, Packet Finals 1"
+        },
+        {
+          "text": "This thinker wrote the Theologico-Political Treatise, earning them a cherem (“here-uhm”) from the Talmud Congregation of their home city for claims of atheism.",
+          "hardness": 0.343,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SWAMP, Packet Finals 1"
+        },
+        {
+          "text": "According to widespread belief, this man equated God and the universe, making him a pantheist.",
+          "hardness": 0.23,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2016 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "Identify this Swiss-Jewish author of Ethics.",
+          "hardness": -0.312,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2016 Prison Bowl, Packet 05"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Saint Augustine of Hippo",
+      "answerlines": [
+        "Saint <b><u>Augustine</u></b> of Hippo [or Saint <b><u>Augustinus</u></b>; or Saint <b><u>Austin</u></b>; or Blessed <b><u>Augustine</u></b>; or Aurelius <b><u>Augustinus</u></b> Hipponensis]",
+        "Saint <b><u>Augustine</u></b> of Hippo",
+        "Saint <b><u>Augustine</u></b> of Hippo [accept Saint <b><u>Austin</u></b>; accept any answer including the name <b><u>Augustine</u></b>]",
+        "Saint <b><u>Augustine</u></b> of Hippo [or Aurelius <b><u>Augustinus</u></b> Hipponensis]"
+      ],
+      "clues": [
+        {
+          "text": "Long before Quine, this philosopher used a distinction between \"walking\" and \"hurrying\" to illustrate the indeterminacy of meaning in De Magistro.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 06"
+        },
+        {
+          "text": "This man asserted that the only object men should enjoy is the Trinity in a work that examines the different types of ambiguous signs that can prevent the full understanding of Scripture.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 17"
+        },
+        {
+          "text": "This man's claim that he learned to speak by inferring the names of things is critiqued at the opening of Wittgenstein's Philosophical Investigations.",
+          "hardness": 1.052,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 06"
+        },
+        {
+          "text": "While in his garden, this man heard a child's voice say \"take up and read,\" and then decided to renounce desire.",
+          "hardness": 0.975,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 BHSAT, Packet 05"
+        },
+        {
+          "text": "This philosopher, who proposed a psychological analogy for the Trinity, found himself unable to explain time and concluded that it was a distension of the mind, which God lies beyond.",
+          "hardness": 0.699,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 06"
+        },
+        {
+          "text": "This thinker considered evil as the absence of good and this thinker also claimed the only object that men should enjoy is the Holy Trinity.",
+          "hardness": 0.605,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 IMSAnity, Packet 11"
+        },
+        {
+          "text": "He coined the term \"just war\" in a work whose title construct triumphs over the Earthly City.",
+          "hardness": 0.447,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 06"
+        },
+        {
+          "text": "This student of Saint Ambrose wrote the first major Western autobiography.",
+          "hardness": 0.328,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 BHSAT, Packet 05"
+        },
+        {
+          "text": "He wrote his longest work in response to the 410 A.D. sack of Rome.",
+          "hardness": 0.219,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 BHSAT, Packet 05"
+        },
+        {
+          "text": "Name this Church Father and author of City of God and Confessions.",
+          "hardness": -0.28,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2016 BHSAT, Packet 05"
+        }
+      ]
+    }
+  }
+}
