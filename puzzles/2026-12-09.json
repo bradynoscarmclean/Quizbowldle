@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-09",
+  "category": "Science",
+  "tiers": {
+    "easy": {
+      "answer": "parallel",
+      "answerlines": [
+        "<u>parallel</u> (prompt on “same slope” or “never intersecting”)",
+        "<b><u>parallel</u></b>",
+        "<b><u>parallel</u></b> (accept <b><u>parallel</u></b> postulate; accept <b><u>parallel</u></b> lines)",
+        "<b><u> parallel</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "Geodesics can have “ultra” or “limiting” forms of this property in hyperbolic geometry, depending on whether they converge to a common point.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 10"
+        },
+        {
+          "text": "Two vectors with a cross product of zero have this relationship, which does not exist in elliptic geometry.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet 05"
+        },
+        {
+          "text": "Playfair's axiom describes the number of lines that satisfy this property given a line and a point not on the line.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 01"
+        },
+        {
+          "text": "Two vectors have this property if their cross product is equal to the zero vector, and non-Euclidean geometries are derived by modifying this property.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 05"
+        },
+        {
+          "text": "The dot product of two unit vectors is maximized when they have this property.",
+          "hardness": 0.97,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 10"
+        },
+        {
+          "text": "When crossed by a transversal, lines with this property have the same corresponding angles.",
+          "hardness": 0.875,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 01"
+        },
+        {
+          "text": "In circuits described by this word, all of the components receive the same voltage, as opposed to series circuits.",
+          "hardness": 0.613,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 05"
+        },
+        {
+          "text": "Name this adjective from geometry that describes two lines that are always the same distance apart and therefore never intersect.",
+          "hardness": 0.034,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 04"
+        },
+        {
+          "text": "Identify this term that names a property in which two lines will never intersect.",
+          "hardness": -0.198,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 05"
+        },
+        {
+          "text": "What property do two lines have if they never intersect?",
+          "hardness": -0.232,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 01"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "electronegativity",
+      "answerlines": [
+        "<b><u>electronegativity</u></b> (do not accept “electron affinity”)",
+        "<b><u>electronegativity</u></b> [do not accept “electron affinity”]",
+        "<b><u>Electronegativity</u></b>",
+        "<b><u>electronegativity</u></b> [accept <b><u>electron density</u></b>]",
+        "<b><u>electronegativity</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "Allred and Rochow posited that this quantity can be calculated by taking the effective nuclear charge over the square of the covalent radius using Slater’s Rules.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 10"
+        },
+        {
+          "text": "This property is equalized or minimized in Sanderson’s model.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 Planetfall, Packet 05"
+        },
+        {
+          "text": "The acidity of oxyacids is determined using the number of oxygen atoms present with this value for the central atom.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 07"
+        },
+        {
+          "text": "For simple molecules, the atom with the lowest value of this quantity is likely to be the center of the molecule.",
+          "hardness": 0.976,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 04"
+        },
+        {
+          "text": "The presence of an atom with a high value of this quantity on a carbon backbone causes a negative inductive effect.",
+          "hardness": 0.872,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 KICKOFF, Packet 06"
+        },
+        {
+          "text": "The square of covalent radii is used to define this property under the Allred-Roschow Scale, and another way to measure this property uses the average energy of valence electrons, a method named after Allen.",
+          "hardness": 0.76,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 04"
+        },
+        {
+          "text": "When this property is large for certain atoms, it causes a relative increase in acidity for adjacent protons according to the inductive effect.",
+          "hardness": 0.673,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 BISB, Packet 05"
+        },
+        {
+          "text": "Defined by Sanderson and Mulliken, this quantity increases as one moves toward the top right of the periodic table, and it is measured from 0.7 to 3.98 on a relative scale developed by Linus Pauling.",
+          "hardness": 0.465,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 07"
+        },
+        {
+          "text": "Caesium has the lowest value for this quantity of all of the elements at 0.79.",
+          "hardness": 0.333,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 AQBL October Set, Packet Tiebreakers"
+        },
+        {
+          "text": "Fluorine has the highest value of— —this chemical property that is the tendency of an atom to attract electrons to itself.",
+          "hardness": -0.167,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 04"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "mass",
+      "answerlines": [
+        "<b><u>mass</u></b> [or <b><u>m</u></b>; accept <b><u>effective mass</u></b> or <b><u>mass gap</u></b>]",
+        "<b><u>mass</u></b>",
+        "<b><u>mass</u></b> [or <b><u>weight</u></b>; prompt on gravitational <u>force</u>; do not accept or prompt on “gravity”]",
+        "<b><u>mass</u></b> [prompt on <u>m</u>]",
+        "<b><u>mass</u></b> [prompt on <b><u>m</u></b>; do not accept \"weight\"]"
+      ],
+      "clues": [
+        {
+          "text": "In a semiconductor, one form of this quantity is raised to the three-halves power in order to find the density of states.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2013 PACE NSC, Packet 7"
+        },
+        {
+          "text": "The “seesaw mechanism” might explain a nonzero value of this quantity in certain fermions.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 02"
+        },
+        {
+          "text": "Along with spin, this quantity provides the index of unitary irreducible representations of the Poincare group.",
+          "hardness": 1.091,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2013 PACE NSC, Packet 7"
+        },
+        {
+          "text": "The equation (read slowly) “d rho d t equals negative rho times the divergence of u” describes the conservation of this quantity in the Euler equations of fluid dynamics.",
+          "hardness": 0.94,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 14"
+        },
+        {
+          "text": "The rocket equation features the logarithm of a ratio between two of these quantities.",
+          "hardness": 0.835,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 HFT, Packet 01"
+        },
+        {
+          "text": "Thought to be conferred through spontaneous symmetry breaking in the Higgs mechanism, this conserved quantity appears twice in the numerator of the law of universal gravitation.",
+          "hardness": 0.63,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 Prison Bowl, Packet 10"
+        },
+        {
+          "text": "In SDS-PAGE (“S-D-S page”), proteins with higher values of this quantity migrate slower through a gel.",
+          "hardness": 0.477,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 10"
+        },
+        {
+          "text": "An object sinks in a fluid if the acceleration due to gravity times this quantity is greater than the weight of fluid displaced.",
+          "hardness": 0.353,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 14"
+        },
+        {
+          "text": "Acceleration on an object equals the magnitude of applied force divided by this property by Newton’s second law.",
+          "hardness": 0.244,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet 12"
+        },
+        {
+          "text": "Name this quantity, whose SI unit is the kilogram.",
+          "hardness": -0.291,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 02"
+        }
+      ]
+    }
+  }
+}

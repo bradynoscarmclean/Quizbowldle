@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-10",
+  "category": "Social Science",
+  "tiers": {
+    "easy": {
+      "answer": "Sigmund Freud",
+      "answerlines": [
+        "Sigmund <b><u>Freud</u></b> (accept Sigismund Schlomo <b><u>Freud</u></b>)",
+        "Sigmund <u>Freud</u>",
+        "Sigmund <b><u>Freud</u></b> [or Sigismund Schlomo <b><u>Freud</u></b>]",
+        "Sigmund <b><u> Freud</u></b> (or Sigismund Schlomo <b><u> Freud</u></b> )",
+        "Sigmund <b><u>Freud</u></b> [accept Sigismund Schlomo <b><u>Freud</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This author borrowed Romain Rolland’s idea of an “oceanic feeling” in infancy, while he argued that children cannot defer gratification in “Beyond the Pleasure Principle.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 05"
+        },
+        {
+          "text": "This author argued that Moses may have been the pharoah Akenhaten in the book Moses and Monotheism.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet 06"
+        },
+        {
+          "text": "This man’s medical writings include “Uber Coca,” which discusses his own experimentation with cocaine.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 09"
+        },
+        {
+          "text": "This author of Moses and Monotheism described the part of the personality that strives for perfection his Beyond the Pleasure Principle.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Kickoff Tournament (FKT), Packet Jarret"
+        },
+        {
+          "text": "This author of Beyond the Pleasure Principle and Civilization and its Discontents studied the effects of cocaine on patients like \"Anna O\". and wrote a case study of \"Little Hans\", examining a process that led young boys to focus sexual energy on their mother; this thinker believed that that \"Oedipus complex\" was shown through dreams.",
+          "hardness": 0.91,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 02"
+        },
+        {
+          "text": "In another of this man's works, he put forward his theory of the unconscious, and described one way in which people attain fulfillment during unconsciousness.",
+          "hardness": 0.796,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Kickoff Tournament (FKT), Packet Jarret"
+        },
+        {
+          "text": "This thinker conceptualized a complex where young sons show sexual drive towards their mothers in his work The Interpretation of Dreams.",
+          "hardness": 0.704,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 09"
+        },
+        {
+          "text": "This man also discussed Little Hans as an example of his theory of the “Oedipus complex.”",
+          "hardness": 0.536,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 09"
+        },
+        {
+          "text": "Name this Austrian psychoanalyst, the author of The Interpretation of Dreams.",
+          "hardness": 0.249,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 02"
+        },
+        {
+          "text": "Name this Austrian neurologist who developed psychoanalysis.",
+          "hardness": -0.237,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 05"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Adam Smith",
+      "answerlines": [
+        "Adam <b><u>Smith</u></b>",
+        "Adam <b><u>Smith</u> </b>"
+      ],
+      "clues": [
+        {
+          "text": "In one work, this writer posits that we seek the \"beauty which the appearance of utility bestows\" more often than utility itself, and that we \"derive nothing from\" the betterment of the condition of others \"except the pleasure of seeing it.\"",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 05"
+        },
+        {
+          "text": "In one of this man’s works, he notes a correlation between Irish prostitutes’ beauty and their potato consumption.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 06"
+        },
+        {
+          "text": "A “friendship that shaped modern thought” between this economist and a fellow countryman is described in Dennis Rasmussen’s The Infidel and the Professor.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 11"
+        },
+        {
+          "text": "In one work, this man argued that natural feelings of sympathy and conscience established a natural regulation of beneficial social patterns.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2009 GSAC, Packet 03"
+        },
+        {
+          "text": "In one of his psychological theories, this man argued that individuals must act to win the approval of the “impartial spectator.”",
+          "hardness": 0.962,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 Saucy Invitational, Packet 06"
+        },
+        {
+          "text": "In another work, this man argues that the rich should be taxed \"not only in proportion to their revenue, but something more than in that proportion.\"",
+          "hardness": 0.781,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 05"
+        },
+        {
+          "text": "Karl Marx expanded upon this man’s labor theory of value, which he introduced in the first book of a work that discusses the analogy of a pin factory.",
+          "hardness": 0.739,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 11"
+        },
+        {
+          "text": "To demonstrate the efficiency of the division of labor, this man used the metaphor of a pin factory.",
+          "hardness": 0.384,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 Saucy Invitational, Packet 06"
+        },
+        {
+          "text": "Laissez-faire economics is justified by this thinker’s metaphor of the invisible hand.",
+          "hardness": 0.275,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 11"
+        },
+        {
+          "text": "Name this Scottish economist who wrote that markets behave as if guided by an \"invisible hand\" in The Wealth of Nations.",
+          "hardness": -0.194,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 05"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Sigmund Schlomo Freud",
+      "answerlines": [
+        "Sigmund Schlomo <b><u>Freud</u></b> (“FROYT”)",
+        "Sigmund Schlomo <b><u>Freud</u></b> [or Sigismund Schlomo <b><u>Freud</u></b>]",
+        "Sigmund Schlomo <b><u>Freud</u></b>",
+        "Sigmund Schlomo <b><u>Freud</u></b> <i>[FROYT</i> or <i>FROYD</i>; accept other reasonable pronunciations] &lt;MJ&gt;"
+      ],
+      "clues": [
+        {
+          "text": "One work by this man links the “guilty conscience” to the quashing of natural instincts in order to live peacefully with a father-figure, while another posits the projection of negative aspects of ambivalence onto sacred objects.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 14"
+        },
+        {
+          "text": "Two men who tried to meld this man’s thought with Marx were Erich Fromm and Herbert Marcuse of the Frankfurt school.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2013 BHSAT, Packet 08"
+        },
+        {
+          "text": "This man was invited by G. Stanley Hall to Clark University for the only lecture he gave in the Americas.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 BHSAT, Packet 13"
+        },
+        {
+          "text": "This writer of On Narcissism discussed the “Rat Man” and Bertha Pappenheim, under the pseudonym of Anna O. He developed the “death instinct” which opposed Libido, or Eros, in Beyond the Pleasure Principle.",
+          "hardness": 0.858,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 01 REVISED"
+        },
+        {
+          "text": "He protected Sergei Pankejeff’s identity by referring to him in writing as “Wolf Man.”",
+          "hardness": 0.824,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 BHSAT, Packet 13"
+        },
+        {
+          "text": "In one work, he wrote about the “manifest content” and “latent content” of wish-fulfillments.",
+          "hardness": 0.679,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 BHSAT, Packet 13"
+        },
+        {
+          "text": "This cocaine user believed that free association could help undo the repression at the root of neuroses, and wrote that the impulsive id, the ego, and the superego make up the mind.",
+          "hardness": 0.522,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 BHSAT, Packet 13"
+        },
+        {
+          "text": "He described a “latency” after the “phallic” stage of development, and a theory of his concerning castration anxiety is named for a Theban king.",
+          "hardness": 0.52,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 01 REVISED"
+        },
+        {
+          "text": "Name this author whose The Interpretation of Dreams proposed the Oedipus complex and who developed the id, ego, and superego as the founder of psychoanalysis.",
+          "hardness": -0.117,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 01 REVISED"
+        },
+        {
+          "text": "Name this man who proposed mother-love via the Oedipus complex, an Austrian whose patients got the first psychoanalysis.",
+          "hardness": -0.199,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2013 BHSAT, Packet 08"
+        }
+      ]
+    }
+  }
+}
