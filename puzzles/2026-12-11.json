@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-11",
+  "category": "Literature",
+  "tiers": {
+    "easy": {
+      "answer": "Sherlock Holmes",
+      "answerlines": [
+        "Sherlock <b><u>Holmes</u></b>",
+        "Sherlock Holmes (accept either underlined name)",
+        "<b><u>Sherlock</u></b> <b><u>Holmes</u></b> [accept either underlined name]",
+        "<b><u>Sherlock</u></b> <b><u>Holmes</u></b> [accept either underlined part]",
+        "<b><u>Sherlock</u></b> <b><u>Holmes</u></b> [accept either underlined portion; do not accept or prompt on \"Benedict Cumberbatch\", \"Bartleby Curlingmatch\", or anything of the sort]"
+      ],
+      "clues": [
+        {
+          "text": "In His Last Bow, this character retires to a bee farm and, while disguised as Altamont, holds a chloroform-soaked rag up to Von Bork's face.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 06"
+        },
+        {
+          "text": "This character is unable to save Paul Kratides from a charcoal-filled room and uses a wax bust of himself to trap the airgun-shooting Sebastian Moran.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 04"
+        },
+        {
+          "text": "After the Ku Klux Klan murders John Openshaw, this character sends the title “Five Orange Pips” to one character.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 03"
+        },
+        {
+          "text": "This character only refers to Irene Adler as “the woman” after she tricks him in “A Scandal in Bohemia.”",
+          "hardness": 1.049,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 2"
+        },
+        {
+          "text": "Basil Rathbone notably portrayed this character, who remarks that “heroes don’t exist” before confronting a villain at a deserted pool in a television adaptation.",
+          "hardness": 0.972,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 04"
+        },
+        {
+          "text": "Professor Moriarty is the archnemesis of this character, who is portrayed by Benedict Cumberbatch in a BBC series.",
+          "hardness": 0.657,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 2"
+        },
+        {
+          "text": "This character, who uses his name to unlock “the woman’s” phone in that series, fakes his death at the Reichenbach Falls after wrestling his nemesis James Moriarty.",
+          "hardness": 0.548,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 04"
+        },
+        {
+          "text": "This man dies in combat with his rival Professor Moriarty at the Reichenbach Falls.",
+          "hardness": 0.449,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 06"
+        },
+        {
+          "text": "Professor Moriarty is the nemesis of this character, who resides at 221B Baker Street with Dr. Watson.",
+          "hardness": 0.388,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 03"
+        },
+        {
+          "text": "Name this detective created by Arthur Conan Doyle who solved cases with Dr. Watson.",
+          "hardness": -0.232,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 01"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "George Bernard Shaw",
+      "answerlines": [
+        "George Bernard <b><u>Shaw</u></b>",
+        "George Bernard <b><u>Shaw</u></b> (the first line clues <i>Candida</i>)",
+        "George Bernard <b><u>Shaw</u></b> [accept <i><b><u>Caesar and Cleopatra</u></b></i> before “this author’s”]"
+      ],
+      "clues": [
+        {
+          "text": "In a play by this author, a Swiss captain stuffs his pockets with chocolates instead of ammunition while fighting in the Serbo-Bulgarian War.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 IQBT Regular Season Set #4, Packet 06"
+        },
+        {
+          "text": "In one play by this author, the prostitute Vivie walks out on her pimp mother to be with Frank Gardner.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 11"
+        },
+        {
+          "text": "In one play by this author, Adam and Eve realize their own mortality after finding a fawn with a broken neck.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 LOGIC, Packet 11"
+        },
+        {
+          "text": "Pothinus warns Caesar that the library of Alexandria is burning in one of this author’s works.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 10"
+        },
+        {
+          "text": "This author wrote the essay “What Happened Afterward” to explain the ending of a play in which a character dismissed as speaking “the new small talk” exclaims, “Walk?",
+          "hardness": 0.913,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 12"
+        },
+        {
+          "text": "After being invited on a walk, a character in a play by this author exclaims, “Not bloody likely!”",
+          "hardness": 0.814,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 CALISTO, Packet 04"
+        },
+        {
+          "text": "A character fears she is being watched by the police in Covent Garden in a play by this author of Arms and the Man.",
+          "hardness": 0.538,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 IQBT Regular Season Set #4, Packet 06"
+        },
+        {
+          "text": "This author of Mrs. Warren’s Profession wrote a play in which Colonel Pickering bets the phonetics professor Henry Higgins to make the Cockney flower girl Eliza Doolittle speak like a duchess.",
+          "hardness": 0.469,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 11"
+        },
+        {
+          "text": "This author of Major Barbara wrote a work centering on the main character’s wager with Colonel Pickering.",
+          "hardness": 0.347,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 10"
+        },
+        {
+          "text": "Identify this British playwright of Major Barbara and Pygmalion.",
+          "hardness": -0.277,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 09"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Wuthering Heights",
+      "answerlines": [
+        "<i><b><u>Wuthering Heights</u></b></i>",
+        "<i><b><u>Wuthering</u></b></i> <i><b><u>Heights</u></b></i>",
+        "<b><u>Wuthering Heights</u></b>",
+        "<i><b><u>Wuthe</u></b></i><i><b><u>ring Heights</u></b></i>",
+        "<i><b><u>Wuthering Heights </u></b></i><b>"
+      ],
+      "clues": [
+        {
+          "text": "A man in this novel dreams about Jabez Branderham, who preaches a sermon with 491 sections.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 05"
+        },
+        {
+          "text": "6: In this novel, two characters peek through a window and see a pair of children crying after arguing over a small puppy.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 12"
+        },
+        {
+          "text": "In this novel, a man sees a name graffitied on a wall with three different last names.",
+          "hardness": 1.126,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 05"
+        },
+        {
+          "text": "One of this novel's character's dogs is hung on a doorpost, while in another section of this novel a character can read his name but not the date \"1500\".",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 NAREN, Packet 11"
+        },
+        {
+          "text": "In this novel, a housekeeper frees the dog Fanny from hanging on a gate.",
+          "hardness": 0.823,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 BLAST, Packet Packet 3"
+        },
+        {
+          "text": "One character in this novel is bitten by a bulldog while walking the moors, and becomes acquainted with the Lintons.",
+          "hardness": 0.729,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "A girl in this novel asks her father to bring back a whip, but he instead returns with a street urchin from Liverpool.",
+          "hardness": 0.575,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 BLAST, Packet Packet 3"
+        },
+        {
+          "text": "A character, after leaving this location to have a leg wound treated, falls in love with Edgar Linton while at the nearby Thrushcross Grange.",
+          "hardness": 0.429,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 Remember the Women, Packet 1"
+        },
+        {
+          "text": "Nelly Dean relays the history of this location to Mr. Lockwood in the novel it appears in.",
+          "hardness": 0.244,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 Remember the Women, Packet 1"
+        },
+        {
+          "text": "Name this home of the Earnshaws and Heathcliff which titles an Emily Bronte novel.",
+          "hardness": -0.274,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 Remember the Women, Packet 1"
+        }
+      ]
+    }
+  }
+}
