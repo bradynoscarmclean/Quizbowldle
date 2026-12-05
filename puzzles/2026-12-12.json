@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-12",
+  "category": "Religion",
+  "tiers": {
+    "easy": {
+      "answer": "water",
+      "answerlines": [
+        "<b><u>water</u></b>",
+        "<b><u>water</u></b> [or more specific examples such as “holy <b><u>water</u></b>”]",
+        "<b><u>water</u></b> [accept <b><u>holy water</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This substance is used in the Shinto ritual Misogi, and the use of this substance in Islam is required after giving birth in the practice of Ghusl.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2015 SCOP Novice 6, Packet 08"
+        },
+        {
+          "text": "This substance, along with milk, is a symbol of fertility in Hinduism.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2013 Collaborative Middle School Tournament #4, Packet 10"
+        },
+        {
+          "text": "In Japanese Buddhist temples, this substance is stored in a tsukubai.",
+          "hardness": 1.134,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 07"
+        },
+        {
+          "text": "It's not fire, but it has a namesake temple in Zoroastrianism, and Shintoism describes an island that is made from this substance.",
+          "hardness": 0.984,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2013 Collaborative Middle School Tournament #4, Packet 10"
+        },
+        {
+          "text": "This substance is used in the Islamic procedures of wudu and ghusl, which are used for ritual purification.",
+          "hardness": 0.709,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 QUAOAR, Packet 03"
+        },
+        {
+          "text": "Ishmael and Hagar were saved when some of this substance miraculously appeared at Zamzam.",
+          "hardness": 0.672,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 07"
+        },
+        {
+          "text": "In Roman Catholicism, this substance is paired with chrism in its most famous use, and Jesus used it to wash the Apostles' feet.",
+          "hardness": 0.529,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2013 Collaborative Middle School Tournament #4, Packet 10"
+        },
+        {
+          "text": "The Sikh Golden Temple is surrounded by this substance, in which worshippers may swim.",
+          "hardness": 0.425,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 QUAOAR, Packet 03"
+        },
+        {
+          "text": "Name this wet substance used to baptize Christians.",
+          "hardness": -0.145,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2015 SCOP Novice 6, Packet 08"
+        },
+        {
+          "text": "Participants in Christian baptisms are immersed in what substance?",
+          "hardness": -0.195,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 QUAOAR, Packet 03"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "John the Baptist",
+      "answerlines": [
+        "<b><u>John</u></b> the <b><u>Baptist</u></b> (accept <b><u>Yoḥanan ha-mmaṭbil</u></b> or <b><u>Yuhanna Al-Ma'madan</u></b>; prompt on “John”)",
+        "<b><u>John the Baptist</u></b> [prompt on “<b><u>John</u></b>”]",
+        "<b><u>John the Baptist</u></b> [or <b><u>John the Baptizer</u></b>; prompt on <u>John</u>; reject “John the Apostle” or “John the Evangelist” or “John the Presbyter” or “John of Patmos”]",
+        "<b><u>John the Baptist</u></b> [prompt on <u>John</u>, do not accept John with any other descriptors]",
+        "<b><u>John</u></b> the <b><u>Baptist</u></b> [accept <b><u>Yohanan</u></b> or <b><u>Yo-khanan</u></b> ha-<b><u>matbil</u></b> or <b><u>Yahya</u></b> inb Zakariya]"
+      ],
+      "clues": [
+        {
+          "text": "Mandeans hold that this figure is the only true Messiah, while Mormons believe that he descended on the banks of the Susquehanna to talk with Joseph Smith.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 04"
+        },
+        {
+          "text": "The gnostic religion of Mandaeism venerates this man as its chief prophet.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 6"
+        },
+        {
+          "text": "This figure once lectured to a crowd that “he that hath two coats, let him give to him that hath none” after calling them a “brood of vipers.”",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 05"
+        },
+        {
+          "text": "This figure denied being Elijah, instead quoting Isaiah.",
+          "hardness": 0.915,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 GSAC, Packet 12"
+        },
+        {
+          "text": "In the Gospel of Luke, this man was a relative of Jesus, and the Virgin Mary stayed with this man’s mother, Elizabeth for several months while she was pregnant.",
+          "hardness": 0.701,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 6"
+        },
+        {
+          "text": "This man’s father was struck dumb due to disbelief that his wife would become pregnant, and his mother is described as a relative of Mary in the Gospel of Luke.",
+          "hardness": 0.564,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 RAFT, Packet RAFT Packet 05"
+        },
+        {
+          "text": "This prophet identified himself as the “voice in the wilderness” described in the Book of Isaiah.",
+          "hardness": 0.482,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 04"
+        },
+        {
+          "text": "His decapitation was ordered by Herod Antipas after Salome asked for his head.",
+          "hardness": 0.303,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 05"
+        },
+        {
+          "text": "Name this predictor of Christ’s arrival who was given his epithet due to his habit of dipping people in the Jordan River.",
+          "hardness": -0.159,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 04"
+        },
+        {
+          "text": "Jesus was baptized in the Jordan River by what prophet?",
+          "hardness": -0.293,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 04"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Voodoo",
+      "answerlines": [
+        "<b><u>Voodoo</u></b> [or <b><u>Vaudou</u></b> or <b><u>Vodun</u></b> or <b><u>Vodoun</u></b> or <b><u>Vodu</u></b> or <b><u>Vaudoux</u></b>]",
+        "<b><u>Voodoo</u></b> [accept <b><u>Voudon</u></b>; accept <b><u>Vaudoux</u></b>; accept <b><u>Hoodoo</u></b>; prompt on descriptive answers or <b><u>animism</u></b>]",
+        "<b><u>Voodoo</u></b> [accept <b><u>Vodou</u></b> or <b><u>Vodun</u></b>]",
+        "<b><u>Voodoo</u></b> [accept <b><u>Vodou</u></b>, <b><u>Vodoun</u></b>, or <b><u>Vaudou</u></b>]",
+        "<b><u>Voodoo</u></b> [accept <b><u>Vaudou</u></b>, <b><u>Vodun</u></b>, <b><u>Vodoun</u></b>, <b><u>Vodu</u></b>, or <b><u>Vaudoux</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "Tourists often draw an X on the tomb of a follower of this religion in St. Louis in the hopes of getting their wishes fulfilled.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2022 DART, Packet 11"
+        },
+        {
+          "text": "This religion’s initiation rite includes a series of baths and the crushing of leaves.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 08"
+        },
+        {
+          "text": "One symbol in this religion is the veve, which is drawn on the floor using ashes and cornmeal.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 Prison Bowl, Packet 04"
+        },
+        {
+          "text": "According to this religion, the soul is divided into two parts known as the “big good angel” and the “little good angel.”",
+          "hardness": 0.949,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 7"
+        },
+        {
+          "text": "Spirits in this religion are grouped into “nations” like Rada, Petro, and Ghede.",
+          "hardness": 0.779,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 08"
+        },
+        {
+          "text": "It's not deism, but practitioners of this religion believe that the supreme creator does not intervene in human affairs.",
+          "hardness": 0.662,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "As a result, worship is directed to spirits subservient to him.",
+          "hardness": 0.506,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "Priests in this religion are called houngans or mambos, and are believed to be chosen by dead ancestors.",
+          "hardness": 0.384,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "Followers of this religion may communicate with the supreme god Bondye through loas like Papa Legba and Baron Samedi.",
+          "hardness": 0.309,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 7"
+        },
+        {
+          "text": "Name this syncretic religion from Haiti that combined Yoruban traditions with Christianity.",
+          "hardness": -0.263,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2017 Prison Bowl, Packet 02"
+        }
+      ]
+    }
+  }
+}
