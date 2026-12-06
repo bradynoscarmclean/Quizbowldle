@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-13",
+  "category": "Literature",
+  "tiers": {
+    "easy": {
+      "answer": "Little Women",
+      "answerlines": [
+        "<i><b><u> Little Women</u></b></i>",
+        "<b><u>Little Women</u></b>",
+        "<i><b><u>Little Women</u></b></i>"
+      ],
+      "clues": [
+        {
+          "text": "Characters in this novel form a Charles Dickens-inspired Pickwick Club and re-enact John Bunyan’s Pilgrim’s Progress.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        },
+        {
+          "text": "A character in this novel learns German from Professor Bhaer (BAY-er), who criticizes her for writing romance stories for newspapers.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 4"
+        },
+        {
+          "text": "One character in this novel is punished for starting a pickled lime craze at her school.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 06"
+        },
+        {
+          "text": "An acclaimed 2019 film adaptation of this novel was directed by Greta Gerwig.",
+          "hardness": 1.093,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 06"
+        },
+        {
+          "text": "At the beginning of this novel, the protagonists’ mother convinces them to give their Christmas breakfast to a poor family.",
+          "hardness": 0.951,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 4"
+        },
+        {
+          "text": "The central characters grow jealous of well-to-do friends such as Sallie Gardiner, Kate Vaughn, and Laurie Laurence even though they have their own servant named Hannah.",
+          "hardness": 0.836,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 05"
+        },
+        {
+          "text": "Professor Bhaer marries the aspiring writer, Jo, after her sister dies of scarlet fever in this novel about Marmie’s children.",
+          "hardness": 0.573,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        },
+        {
+          "text": "This novel’s protagonist falls in love with Professor Bhaer after rejecting Laurie Lawrence.",
+          "hardness": 0.544,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 06"
+        },
+        {
+          "text": "This novel, which takes place during the Civil War, centers on the daughters of Marmee.",
+          "hardness": 0.361,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 06"
+        },
+        {
+          "text": "Meg, Jo, Beth, and Amy are the title March sisters in what novel by Louisa May Alcott?",
+          "hardness": -0.097,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Pride and Prejudice",
+      "answerlines": [
+        "<b><u>Pride and Prejudice</u></b> [SR/CE]",
+        "<i><b><u>Pride and Prejudice</u></b></i>",
+        "<b><u>Pride and Prejudice</u></b>",
+        "<i><b><u>Pride and Prejudice</u> </b></i>"
+      ],
+      "clues": [
+        {
+          "text": "This novel opens with a mother and father discussing the news of a wealthy party renting Netherfield Park, an estate in a neighboring town near Longbourne.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 01"
+        },
+        {
+          "text": "In this novel, a character “takes his Ladyship’s praise into his own hands” when his cousin fails to properly praise Rosings.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 06"
+        },
+        {
+          "text": "One relative of the central family in this novel has a husband for an attorney, while another relative is a skilled pianoforte player.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 BATE, Packet 07"
+        },
+        {
+          "text": "After that scene, that character gives this novel’s protagonist a letter explaining why he had broken up her sister’s relationship.",
+          "hardness": 0.978,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 05"
+        },
+        {
+          "text": "In this novel, Charlotte Lucas marries the clergyman Mr. Collins, who is advised to marry quickly by Lady Catherine.",
+          "hardness": 0.853,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Earlier, the protagonist is criticized for getting mud on her clothes while walking three miles to visit her sick sister.",
+          "hardness": 0.699,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 GSAC, Packet 05"
+        },
+        {
+          "text": "In this novel, Charlotte Lucas marries the clergyman Mr. Collins, and Lydia runs away from Longbourn with the militia officer George Wickham.",
+          "hardness": 0.557,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BASK, Packet 07"
+        },
+        {
+          "text": "In this novel, a man attempts to seduce Georgiana for her inheritance with the help of Mrs. Younge.",
+          "hardness": 0.464,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 IQBT Regular Season Set #2, Packet 07"
+        },
+        {
+          "text": "Despite Bingley’s move to Netherfield, he still marries Jane at the end of this novel.",
+          "hardness": 0.328,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 BATE, Packet 07"
+        },
+        {
+          "text": "Name this novel by Jane Austen about the romance between Elizabeth Bennet and Mr. Darcy.",
+          "hardness": -0.207,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2016 WHAQ, Packet 05"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Wole Soyinka",
+      "answerlines": [
+        "Wole <b><u>Soyinka</u></b> [or Akínwándé Olúwọlé Babátúndé <b><u>Ṣ</u><u>óyíinká</u></b>]",
+        "Wole <b><u>Soyinka</u></b>",
+        "Wole <b><u>Soyinka</u></b> [or Akinwande Oluwole Babatunde <b><u>Soyinka</u></b>]",
+        "Wole <b><u>Soyinka</u></b> [or Akinwande Oluwole <b><u>Soyinka</u></b>]",
+        "Wole <b><u>Soyinka</u></b> [or Akinwande Oluwole Babatunde <b><u>Soyinka</u></b>] (The unnamed works are <i>Chronicles from the Land of the Happiest People on Earth</i> and <i>A Dance of the Forests</i>.)"
+      ],
+      "clues": [
+        {
+          "text": "This author described people stealing body parts from the hospital of Gong of Four member Dr. Menka in Chronicles from the Land of the Happiest People on Earth.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 DART, Packet 13"
+        },
+        {
+          "text": "The protagonist of a play by this author receives a human head after requesting a ceremonial dish at a state dinner.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2024 VAULT, Packet 05"
+        },
+        {
+          "text": "In another work by this author, village girls adopt mock British accents and exchange police hats they've stolen.",
+          "hardness": 1.119,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 16"
+        },
+        {
+          "text": "Chume is the assistant of the title character of one this author’s plays about an evangelical preacher and con man; that play is The Trials of Brother Jero.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 07 REVISED"
+        },
+        {
+          "text": "People like the sculptor Sekoni return home in this author’s The Interpreters.",
+          "hardness": 0.955,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 DART, Packet 13"
+        },
+        {
+          "text": "Goyi, Cripple, Blindman and Aafaa wager body parts in a dice game, in his Madmen and Specialists.",
+          "hardness": 0.817,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 11"
+        },
+        {
+          "text": "This author of Season of Anomie wrote about Eman, a member of the title group of \"carriers\" in The Strong Breed, and also wrote a play in which the British officer Pilkings interrupts Elesin's suicide, causing his son Olunde to take his place.",
+          "hardness": 0.649,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 Prison Bowl, Packet 07"
+        },
+        {
+          "text": "A praise singer is told the story of the “Not I” bird in a play by this author, in which Simon Pilkings fails to stop Elesin from committing suicide.",
+          "hardness": 0.511,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 DART, Packet 13"
+        },
+        {
+          "text": "This author wrote about Simon Pilkings’ failure to stop the suicide of Elesin Oba, who strangles himself with chains after seeing the body of his son Olunde.",
+          "hardness": 0.381,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 RMBAT, Packet 12"
+        },
+        {
+          "text": "Name this author who commented on the modernization of Nigeria in plays like Death and the King’s Horseman.",
+          "hardness": -0.137,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2024 PACE NSC, Packet 12"
+        }
+      ]
+    }
+  }
+}
