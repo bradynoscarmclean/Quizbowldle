@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-14",
+  "category": "History",
+  "tiers": {
+    "easy": {
+      "answer": "Vietnam War",
+      "answerlines": [
+        "<b><u>Vietnam</u></b> War",
+        "<b><u>Vietnam</u></b> War (accept <b><u>Second Indochina</u></b> War; accept <b><u>Resistance War Against America</u></b>)",
+        "<b><u>Vietnam</u></b> War [accept <b><u>Second Indochina</u></b> War]",
+        "<b><u>Vietnam</u></b> War [or <b><u>Second Indochina</u></b> War]",
+        "<b><u>Vietnam</u></b> War [or <b><u>Second Indo-China</u></b> War]"
+      ],
+      "clues": [
+        {
+          "text": "During this war, US forces led by Generals Westmoreland and Abrams suffered heavy losses at the Battles of Hamburger Hill and Khe Sanh.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 2"
+        },
+        {
+          "text": "Lieutenant William Calley was sentenced to life imprisonment after a massacre during this war, but served three years of house arrest.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 10"
+        },
+        {
+          "text": "The Phoenix Program was a CIA operation carried out in this war designed to neutralize the infrastructure of one combatant by instituting kill quotas.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "In this war, a village called \"Pinkville\" was the site of the My Lai (MEE lye) massacre.",
+          "hardness": 0.992,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 MAKEMAKE, Packet 07"
+        },
+        {
+          "text": "The US used Agent Orange to eliminate jungle cover during this conflict.",
+          "hardness": 0.814,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2015 SAGES, Packet 02"
+        },
+        {
+          "text": "The song “Fortunate Son” plays as helicopters transport Bubba Blue and Forrest Gump into this war.",
+          "hardness": 0.631,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 11"
+        },
+        {
+          "text": "Lyndon Johnson sent troops into this war after the Gulf of Tonkin Resolution.",
+          "hardness": 0.552,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2015 SAGES, Packet 02"
+        },
+        {
+          "text": "The Kent State massacre occurred during its expansion into nearby Cambodia.",
+          "hardness": 0.469,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Novice Tournament, Packet 11"
+        },
+        {
+          "text": "Name this war which began after the Tonkin Gulf Incident, which ended after Saigon fell to the forces of a country led by Ho Chi Minh.",
+          "hardness": -0.085,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "Name this war in Southeast Asia that ended with the fall of Saigon in 1975.",
+          "hardness": -0.224,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 10"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Athens",
+      "answerlines": [
+        "<b><u>Athens</u></b>",
+        "<b><u>Athens</u></b> [or <b><u>Athína</u></b> or <b><u>Athênai</u></b>]",
+        "<b><u>Athens</u></b> [or <b><u>Athenai</u></b>; or <b><u>Athinai</u></b>]",
+        "<b><u>Athen</u></b>s",
+        "<b><u>Athens</u></b> [accept <b><u>Athenai</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "Sortition, or the random selection of individuals for office, was first performed in this city, where 50 members of each of ten “tribes” comprised its main council.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 AQBL October Set, Packet 06"
+        },
+        {
+          "text": "Proceedings in this city’s supreme court were judged by heliasts and dikasts.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 6"
+        },
+        {
+          "text": "The general Gylippus helped decisively defeat this city’s Sicilian Expedition, which may have turned the tide in one war.",
+          "hardness": 1.022,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SWAMP, Packet 06"
+        },
+        {
+          "text": "It’s not Rome, but the legendary founder of this city was paired with Romulus in Plutarch’s Parallel Lives.",
+          "hardness": 0.922,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 RAFT, Packet 09"
+        },
+        {
+          "text": "Citizens of this city wrote down the names of people they would wish to exile on pottery shards in a procedure known as ostracism.",
+          "hardness": 0.707,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 FARSI, Packet 11"
+        },
+        {
+          "text": "This city was briefly ruled by the Thirty Tyrants, and a leader of this city gave a well-known Funeral Oration before dying of the plague.",
+          "hardness": 0.505,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 WHAQ, Packet 11"
+        },
+        {
+          "text": "Alcibiades led the disastrous Sicilian Expedition against Syracuse in the service of this city.",
+          "hardness": 0.459,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 CALISTO, Packet 07"
+        },
+        {
+          "text": "During an outbreak of typhus, a famous “funeral oration” was delivered in this city by the statesman Pericles.",
+          "hardness": 0.31,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 FARSI, Packet 11"
+        },
+        {
+          "text": "Draco, Solon, and Cleisthenes led what Greek city-state governed by democracy?",
+          "hardness": -0.24,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2020 AQBL October Set, Packet 06"
+        },
+        {
+          "text": "Name this Greek city-state whose Golden Age included Pericles.",
+          "hardness": -0.29,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 6"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Alfred the Great",
+      "answerlines": [
+        "<b><u>Alfred</u></b> the Great [or <b><u>Alfred</u></b> I]",
+        "<b><u>Alfred the Great</u></b> [or <b><u>Alfred I</u></b>; just <b><u>Alfred</u></b> is enough at the end]",
+        "<b><u>Alfred</u></b> the Great",
+        "<b><u>Alfred</u></b> the Great (The law code was the domboc or Dome Book.)",
+        "<b><u>Alfred the Great</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "The Leechbook of Bald records this man’s correspondence with Elias, patriarch of Jerusalem.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 10"
+        },
+        {
+          "text": "This ruler called for every law to “judge very evenly” in a law code to which he appended Ine’s (EE-neh’s”) law code.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Saturnalia, Packet 09"
+        },
+        {
+          "text": "Modern scholars have challenged the originality of a type of defensive structure supposedly invented by this ruler called a burh.",
+          "hardness": 1.009,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 10"
+        },
+        {
+          "text": "Fortifications that this man designed are listed in the Burghal Hidage.",
+          "hardness": 0.983,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 IMSAnity, Packet 06"
+        },
+        {
+          "text": "This monarch baptized the enemy commander after successfully besieging the fort of Chippenham.",
+          "hardness": 0.838,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 10"
+        },
+        {
+          "text": "He’s not an 11th-century king, but he did compile a Doom Book.",
+          "hardness": 0.693,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 RAVE, Packet 11"
+        },
+        {
+          "text": "This monarch’s mania for books is related in a “Life” by Asser.",
+          "hardness": 0.562,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 10"
+        },
+        {
+          "text": "This figure, who reorganized the shire system and instituted it for the first time in Mercia, issued a law code called the Doom Book.",
+          "hardness": 0.462,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 19 Finals I"
+        },
+        {
+          "text": "The son of Æthelwulf, he succeeded his brother Æthelræd in 871 and was in turn succeeded by his son Edward the Elder.",
+          "hardness": 0.289,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 BHSAT, Packet 07"
+        },
+        {
+          "text": "Famous for driving the Danes out of Wessex, this is which English king with the epithet “the Great”?",
+          "hardness": -0.222,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2012 RAVE, Packet 11"
+        }
+      ]
+    }
+  }
+}
