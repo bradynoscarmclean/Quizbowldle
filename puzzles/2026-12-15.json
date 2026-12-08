@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-15",
+  "category": "Mythology",
+  "tiers": {
+    "easy": {
+      "answer": "Quetzalcoatl",
+      "answerlines": [
+        "<b><u>Quetzalcoatl</u></b>",
+        "<b><u> Quetzalcoatl</u></b> [ket-zahl-koh-AH-tul]",
+        "<u>Quetzalcoatl</u> (pronounced “KETZ-AL-CWA-TEL”)"
+      ],
+      "clues": [
+        {
+          "text": "This god asked worms to bore holes in a conch to make a trumpet, and his blood was used to form the fifth world.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 06"
+        },
+        {
+          "text": "In one myth, this god’s constant quarrels with his brother caused the destruction and creation of several ages of man.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 07"
+        },
+        {
+          "text": "After being tricked into sleeping with his virgin sister by a rival god, this god immolated himself and became the morning star.",
+          "hardness": 1.056,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 14"
+        },
+        {
+          "text": "This Mesoamerican god’s name in Nahuatl means “feathered serpent,” and he was said to be responsible for the wind and wisdom.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 07"
+        },
+        {
+          "text": "He often feuded with a brother nicknamed “Smoking Mirror”, who was often depicted as a jaguar.",
+          "hardness": 0.858,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 06"
+        },
+        {
+          "text": "He brought fire from Mictlan with the help of his twin brother, Xolotl.",
+          "hardness": 0.563,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 06"
+        },
+        {
+          "text": "His twin brother, Xolotl, was known as the god of lightning and death.",
+          "hardness": 0.419,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 07"
+        },
+        {
+          "text": "This god was typically associated with the planet Venus.",
+          "hardness": 0.353,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 07"
+        },
+        {
+          "text": "Name this deity for whom conquistador Hernan Cortez was supposedly mistaken by the Aztecs.",
+          "hardness": -0.15,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 07"
+        },
+        {
+          "text": "Name this chief god of the Aztecs.",
+          "hardness": -0.288,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 06"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Vishnu",
+      "answerlines": [
+        "<b><u>Vishnu</u></b>",
+        "<b><u>Vishnu</u></b> (accept <b><u>Krishna</u></b> before first use of the word “form” and then prompt before mention; prompt on <u>Rama</u> before mention)",
+        "<b><u>Vishnu</u></b> [accept <b><u>Narayan</u></b>a and <b><u>Hari</u></b>]",
+        "<b><u>Vishnu</u></b> (prompt on <u>Vamana</u> before “form”)",
+        "<b><u>Vishnu</u></b> [accept <b><u>Vamana</u></b> until “battle”]"
+      ],
+      "clues": [
+        {
+          "text": "A temple near the city of Gaya is known for a 40-centimeter long footprint of this figure that has nine symbols representing his weapons.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 Glasgow Scottie, Packet 10"
+        },
+        {
+          "text": "This figure’s mount was born from the second of two eggs said to be equal to all of Kadru’s 1,000 children.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 04"
+        },
+        {
+          "text": "This figure once defeated a demon while lifting the Earth back from the bottom of the ocean where that demon had taken it.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 GSAC, Packet 01"
+        },
+        {
+          "text": "A form of this deity appears riding a white horse and carrying a flaming sword.",
+          "hardness": 0.972,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        },
+        {
+          "text": "At one point, he has three wives, Lakshmi, Ganga, and Saraswati, but has to give up all of them but Lakshmi.",
+          "hardness": 0.829,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 DCCAT, Packet 01"
+        },
+        {
+          "text": "A mountain was placed on this god’s back to aid in churning the ocean of milk, during which this deity’s wife Lakshmi rose up on a lotus flower.",
+          "hardness": 0.627,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 04"
+        },
+        {
+          "text": "He exhibits six qualities which include, energy, valor, splendor, strength, sovereignty, and the quality of being omniscient.",
+          "hardness": 0.507,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 DCCAT, Packet 01"
+        },
+        {
+          "text": "Avatars of this god include the Rama, Krishna, and Kalki, who will come during the end times, and this god is usually shown holding a conch, a discus, a lotus flower, and a mace.",
+          "hardness": 0.43,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 GSAC, Packet 10"
+        },
+        {
+          "text": "Lord Rama and Krishna are avatars of what preserver god and wife of Lakshmi who composes the Hindu trimurti along with Brahma and Shiva?",
+          "hardness": -0.165,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 12"
+        },
+        {
+          "text": "Name this wife of Lakshmi, the four-armed blue-skinned preserver god of Hindu belief.",
+          "hardness": -0.224,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Coyote",
+      "answerlines": [
+        "<b><u>Coyote</u></b>",
+        "<b><u>coyote</u></b>",
+        "<b><u>Coyote</u> </b>",
+        "<u>Coyote</u>"
+      ],
+      "clues": [
+        {
+          "text": "In one story, this figure’s eyes grow slanted from the sticks he once put under his eyes to stay awake all night; nevertheless, this figure awoke too late to take the name he wanted on the name-giving day.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 21 - TB 5"
+        },
+        {
+          "text": "This figure “fights a lump of pitch” in a certain legend, and in another myth goes to his grandson’s remains only to see that the surrounding grass has been eaten, thus deducing that his grandson has become a horse; that grandson was killed by Sky-Down-feather-Brothers.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 09"
+        },
+        {
+          "text": "This figure tricked a giant into allowing this figure to break his leg and then spit on it to unsuccessfully heal it.",
+          "hardness": 0.983,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet 07"
+        },
+        {
+          "text": "This deity once persuaded Saynday to race with them by coming off as weak and feeble.",
+          "hardness": 0.966,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2024 VAULT, Packet 05"
+        },
+        {
+          "text": "This figure created the Milky Way by throwing a bunch of stars in the air with a blanket.",
+          "hardness": 0.741,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 09"
+        },
+        {
+          "text": "This figure once juggled his eyeball to impress some females, but after being tossed too high, this figure’s eye became the star Arcturus.",
+          "hardness": 0.615,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 10"
+        },
+        {
+          "text": "As one deity carefully placed constellations into the sky, this figure impatiently threw the rest of the stars and created the Milky Way.",
+          "hardness": 0.502,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet 07"
+        },
+        {
+          "text": "He created humans by rolling them out of balls of mud.",
+          "hardness": 0.345,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 21 - TB 5"
+        },
+        {
+          "text": "This deity stole fire from the Fire Beings with the help of Squirrel, Chipmunk, and Frog.",
+          "hardness": 0.276,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet 07"
+        },
+        {
+          "text": "Name this trickster figure from various Native American mythologies, that shares its name with a canine.",
+          "hardness": -0.247,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 09"
+        }
+      ]
+    }
+  }
+}
