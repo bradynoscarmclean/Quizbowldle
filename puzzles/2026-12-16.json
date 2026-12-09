@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-16",
+  "category": "Geography",
+  "tiers": {
+    "easy": {
+      "answer": "Alaska",
+      "answerlines": [
+        "<b><u>Alaska</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "This state contains deeply eroded ash deposits in the Valley of Ten Thousand Smokes within Katmai National Park.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 03"
+        },
+        {
+          "text": "This state’s Dutch Harbor is the busiest fishing port in America and a center for the crab industry.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 03"
+        },
+        {
+          "text": "This state suffered the Good Friday Earthquake, and it is the only state divided into boroughs rather than counties.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2010 Collaborative Middle School Tournament, Packet 08"
+        },
+        {
+          "text": "This state’s city of Nome is the finish line of the yearly Iditarod sled-dog race.",
+          "hardness": 0.878,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 03"
+        },
+        {
+          "text": "This state’s Kenai peninsula is home to both glaciers and fossil fuel deposits.",
+          "hardness": 0.739,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 03"
+        },
+        {
+          "text": "Katmai and Kenai Fjords National Parks are located in this state, which also contains the highest peak in the United States.",
+          "hardness": 0.724,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 10"
+        },
+        {
+          "text": "The Aleutian Islands, off the west coast of this state, form the southern end of the Bering Sea.",
+          "hardness": 0.505,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 03"
+        },
+        {
+          "text": "This state’s city of Wasilla (wuh-SILL-uh) is a suburb of its largest city, Anchorage.",
+          "hardness": 0.352,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2011 Collaborative Middle School Tournament #2, Packet 09"
+        },
+        {
+          "text": "Name this state that is home to Denali, the highest peak in the United States, which is the largest state by area.",
+          "hardness": -0.119,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 03"
+        },
+        {
+          "text": "Name this state home to Fairbanks, Anchorage, and the capital of Juneau.",
+          "hardness": -0.166,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 03"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Colorado River",
+      "answerlines": [
+        "<b><u>Colorado</u></b> River",
+        "<u>Colorado</u> River"
+      ],
+      "clues": [
+        {
+          "text": "A desalination plant on the southern end of this body of water opened 14 years late and at five times the planned cost in 1992.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 WHAQ, Packet 01"
+        },
+        {
+          "text": "This river traces its headwaters to the La Poudre Pass.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 12"
+        },
+        {
+          "text": "At Glenwood Canyon, the Hanging Lake flows into this river, and the canal joining this river and Lake Havasu is spanned by the 1831 London Bridge.",
+          "hardness": 1.061,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 12"
+        },
+        {
+          "text": "The All-American Canal, which replaced the original Alamo Canal, provides irrigated water from this river to the Imperial Valley.",
+          "hardness": 0.941,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 11"
+        },
+        {
+          "text": "Cities along this river include Moab and Yuma, where the Gila River flows into this river.",
+          "hardness": 0.826,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 12"
+        },
+        {
+          "text": "An irrigation canal connected to this body of water overflowed for two years into a brackish sinkhole and created a now-abandoned tourist trap called the Salton Sea.",
+          "hardness": 0.788,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 WHAQ, Packet 01"
+        },
+        {
+          "text": "The Gila River is a major tributary of this river, which is also joined by the Green River.",
+          "hardness": 0.608,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 03"
+        },
+        {
+          "text": "This river, which serves as the source of water for irrigation of the Imperial Valley, contains the Hoover Dam, which creates Lake Mead.",
+          "hardness": 0.442,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 03"
+        },
+        {
+          "text": "This river’s Lake Mead was formed by the Glen Canyon Dam and its Lake Powell formed by the Hoover Dam.",
+          "hardness": 0.349,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 09"
+        },
+        {
+          "text": "Name this river which empties into the Gulf of California and flows through the Grand Canyon.",
+          "hardness": -0.205,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 03"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Maine",
+      "answerlines": [
+        "<b><u>Maine</u></b>",
+        "<u>Maine</u>"
+      ],
+      "clues": [
+        {
+          "text": "The largest tidal whirlpool in the Western Hemisphere, Old Sow, is located off the coast of this state.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 13"
+        },
+        {
+          "text": "This state is home to Brunswick Landing, as well as the headquarters of T.D. Bank and L.L. Bean.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 06"
+        },
+        {
+          "text": "Isle au Haut, one of the more than one thousand islands off this state’s coast, sits at the entrance to Penobscot Bay.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2003 PACE NSC, Packet 08"
+        },
+        {
+          "text": "A 31-foot-high statue of Paul Bunyan is present in this state’s city of Bangor, part of its Penobscot County.",
+          "hardness": 0.98,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 06"
+        },
+        {
+          "text": "This state lies west of Campobello Island, which contained the summer home of Franklin Roosevelt.",
+          "hardness": 0.722,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 24 - EMERGENCY"
+        },
+        {
+          "text": "Quoddy Head State Park in this state is the closest place in the United States to Africa.",
+          "hardness": 0.616,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 10"
+        },
+        {
+          "text": "Cities include Caribou, Millinocket, Waterville, Auburn, Lewiston, and Bangor.",
+          "hardness": 0.491,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2003 PACE NSC, Packet 08"
+        },
+        {
+          "text": "This state is also home to a national park that contains parts of the Schoodic Peninsula and Mount Desert Island.",
+          "hardness": 0.408,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 13"
+        },
+        {
+          "text": "Name this home state of Acadia National Park, located southwest of the Bay of Fundy and the Canadian province of New Brunswick.",
+          "hardness": -0.105,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 24 - EMERGENCY"
+        },
+        {
+          "text": "What “Pine Tree” state known for its seafood industry contains Portland and Augusta?",
+          "hardness": -0.225,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 06"
+        }
+      ]
+    }
+  }
+}
