@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-17",
+  "category": "Fine Arts",
+  "tiers": {
+    "easy": {
+      "answer": "Carmen",
+      "answerlines": [
+        "<b><u>Carmen</u></b>",
+        "<i><b><u>Carmen</u></b></i>",
+        "<u>Carmen</u>"
+      ],
+      "clues": [
+        {
+          "text": "One aria in this opera declares \"dream away, yes, dream in combat / that a dark eye is watching you, / and that love awaits you!\"",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet 08"
+        },
+        {
+          "text": "This character predicts her death after turning up a diamond and a spade in the “Card Aria.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 06"
+        },
+        {
+          "text": "In one aria in this opera, the chorus responds with “Take guard yourself!” while the singer claims that love is a rebellious bird.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 05"
+        },
+        {
+          "text": "One character in this work is demoted upon releasing his female prisoner; he later returns a gold coin to its owner.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 07"
+        },
+        {
+          "text": "This character claims she will dance the Seguidilla at her friend Lilia Pastia’s inn as she seduces a soldier, and eventually finds herself attracted to a character who sings the Toreador Song, Escamillo.",
+          "hardness": 0.939,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 06"
+        },
+        {
+          "text": "This opera, which is performed in French despite being set in Spain, also contains the “Toreador Song.”",
+          "hardness": 0.641,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 06"
+        },
+        {
+          "text": "Escamillo sings the Toreador Song to woo the title character, whose death by stabbing at the hands of Don Jose is foretold in a fortune-telling scene.",
+          "hardness": 0.55,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 05"
+        },
+        {
+          "text": "Famous for the \"Habanera,” name this opera about the titular gypsy cigarette factory worker, composed by Georges Bizet.",
+          "hardness": 0.366,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet Finals 2"
+        },
+        {
+          "text": "The singer of the “Habanera” (HAH-bahn-YAY-ruh) is stabbed by Don José in what opera about a Spanish gypsy girl by Georges Bizet?",
+          "hardness": -0.059,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 07"
+        },
+        {
+          "text": "Name this character who seduces Don Jose in a Georges Bizet opera.",
+          "hardness": -0.16,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 06"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "trumpet",
+      "answerlines": [
+        "<b><u>Trumpet</u></b>",
+        "<b><u>trumpet</u></b>",
+        "<b><u>trumpet</u></b> [or <b><u>cornet</u></b> or <b><u>bugle</u></b> until they are read]",
+        "<b><u>trumpet</u></b> (prompt on “cornet” before mention)",
+        "<b><u>trumpet</u></b> (The “Prince of Cool” clue refers to Chet Baker.)"
+      ],
+      "clues": [
+        {
+          "text": "Aram Khachaturian’s third symphony includes 15 solo ones of these instruments, and the first movement of Gustav Mahler’s first symphony calls for these instruments playing offstage.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 LIST, Packet 09"
+        },
+        {
+          "text": "This instrument plays an offstage solo in “Pines Near a Catacomb” in Respighi’s Pines of Rome.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 13"
+        },
+        {
+          "text": "Two players of this instrument collaborated to record the album Double Take; those two musicians were Woody Shaw and Freddie Hubbard.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 08"
+        },
+        {
+          "text": "Johann Hummel wrote an E major concerto for this instrument.",
+          "hardness": 0.91,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 01"
+        },
+        {
+          "text": "This instrument opens the first “Promenade” of Ravel’s orchestration of Pictures at an Exhibition by Modest Mussorgsky.",
+          "hardness": 0.675,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 13"
+        },
+        {
+          "text": "Mahler’s 5th symphony opens with a solo by this instrument, and, in Handel’s Messiah, this instrument plays the only instrumental solo after it is sung that “it shall sound,” evoking the image of a king entering the throne room.",
+          "hardness": 0.52,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 AQBL October Set, Packet 07"
+        },
+        {
+          "text": "One solo for this instrument contains isolated phrases of triplet eighth notes followed by longer notes and begins the Trauermarsch of Mahler’s 5th symphony.",
+          "hardness": 0.467,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 02"
+        },
+        {
+          "text": "A player of this instrument recorded the pieces “Freddie Freeloader” and “So What” on his modal jazz album Kind of Blue.",
+          "hardness": 0.392,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 CALISTO, Packet 10"
+        },
+        {
+          "text": "Name this instrument that is featured in a namesake “Voluntary” and is a three-valved member of the high brass family.",
+          "hardness": -0.187,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 02"
+        },
+        {
+          "text": "Name this high-pitched brass instrument, which has three valves.",
+          "hardness": -0.267,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2020 AQBL October Set, Packet 07"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Franz Schubert",
+      "answerlines": [
+        "Franz <b><u>Schubert</u></b>",
+        "Franz <b><u>Schubert</u></b> [score clue is Impromptu No. 1]",
+        "Franz <b><u>Schubert</u></b> [or Franz Peter <b><u>Schubert</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "A piece by this composer begins with the motif “B C D D D C D E-flat,” and this composer dedicated his Fantasia in F minor for piano four hands to Karoline Esterházy.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 11"
+        },
+        {
+          "text": "This composer began a work with the piano playing forte octave triplets in the right hand.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 HFT, Packet 11"
+        },
+        {
+          "text": "One of this man's works opens with the piano playing repeated octave triplets to represent a horse galloping.",
+          "hardness": 1.011,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2017 PACE NSC, Packet 05"
+        },
+        {
+          "text": "This composer's works are catalogued by D numbers.",
+          "hardness": 0.979,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 8"
+        },
+        {
+          "text": "He composed incidental music for Rosamunde, and a piece which features four characters sung by one vocalist.",
+          "hardness": 0.768,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "This composer of the Wanderer Fantasy wrote a work for a small ensemble that includes a double bass, a piano, and only one violin.",
+          "hardness": 0.648,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 HERMES, Packet 08"
+        },
+        {
+          "text": "Die Forelle is the German name of this composer’s Piano Quintet in A major, often referred to as the Trout Quintet.",
+          "hardness": 0.49,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 11"
+        },
+        {
+          "text": "This composer of Winterreise notably wrote music to accompany a poem in which a young boy riding with his father on horseback is killed by The Erlking.",
+          "hardness": 0.413,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 Prison Bowl, Packet Finals"
+        },
+        {
+          "text": "Name this composer of many lieder, such as “Erlkonig,” as well as a unfinished 8th symphony.",
+          "hardness": -0.113,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 11"
+        },
+        {
+          "text": "Name this German composer of lieder, whose eighth symphony was left unfinished.",
+          "hardness": -0.253,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2012 Prison Bowl, Packet 13"
+        }
+      ]
+    }
+  }
+}
