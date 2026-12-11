@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-18",
+  "category": "Philosophy",
+  "tiers": {
+    "easy": {
+      "answer": "Thomas Paine",
+      "answerlines": [
+        "Thomas <b><u>Paine</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "In one work, this author notes how “Christian mythologists” let Satan out of a pit to make religion coherent.",
+          "hardness": 1.35,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 12"
+        },
+        {
+          "text": "This author attacked Edmund Burke's claim that wisdom is passed down through generations of nobility in Rights of Man, and argued against miraculous revelations and the divinity of the Bible in another work.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 01"
+        },
+        {
+          "text": "This writer noted that “Tyranny, like Hell, is not easily conquered” in the opening paragraph of a work that opens “These are the times that try men’s souls.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        },
+        {
+          "text": "In another work, this author criticized mixed governments as unable to restrain the king.",
+          "hardness": 1.111,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 12"
+        },
+        {
+          "text": "This author revived interest in deism (“DAY-iz-um”) with his The Age of Reason.",
+          "hardness": 0.915,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 12"
+        },
+        {
+          "text": "This author of The Crisis wrote an “Investigation of True and Fabulous Theology” that advocated deism, as well as a 1776 work that argued for independence from Britain.",
+          "hardness": 0.729,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        },
+        {
+          "text": "He noted that \"These are the times that try men's souls,\" in The American Crisis, and argued for independence from Britain in a 1776 pamphlet.",
+          "hardness": 0.611,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 01"
+        },
+        {
+          "text": "This author noted the absurdity of an island ruling a continent in another work.",
+          "hardness": 0.591,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 12"
+        },
+        {
+          "text": "Name this author, whose pamphlet Common Sense supported the American Revolution.",
+          "hardness": 0.007,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 12"
+        },
+        {
+          "text": "Name this early American pamphleteer who wrote The Age of Reason and Common Sense.",
+          "hardness": -0.074,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 02"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "David Hume",
+      "answerlines": [
+        "David <b><u>Hume</u></b>",
+        "David <b><u>Hume</u></b> [accept <b><u>Hume</u></b> ’s fork]"
+      ],
+      "clues": [
+        {
+          "text": "In one work, this philosopher rejects the teleological argument by noting that humans only experience a small part of the universe.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 Glasgow Scottie, Packet 13"
+        },
+        {
+          "text": "This thinker’s sentimentalist approach to art judging can be seen in his essay “Of the Standard of Taste.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 FARSI, Packet 12"
+        },
+        {
+          "text": "This philosopher advocated defining a complex idea by breaking it down into simple ideas and tracing each of the simple ideas to the impressions from which they are derived, a method based on the “copy principle.”",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2009 GSAC, Packet 05"
+        },
+        {
+          "text": "In one work, this philosopher suggests that “all knowledge degenerates into probability.”",
+          "hardness": 0.987,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 03"
+        },
+        {
+          "text": "In one work, this man argued against how moralists conflate descriptive statements with prescriptive statements, which makes up the is-ought problem.",
+          "hardness": 0.971,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SITH, Packet 12"
+        },
+        {
+          "text": "In another work, this author distinguishes between artificial and natural virtues and explains that moral sentiments motivate humans to act.",
+          "hardness": 0.811,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 DCCAT, Packet 11"
+        },
+        {
+          "text": "This thinker appeared to contradict himself by claiming that man can imagine a missing shade of blue, and he wrote \"Of Miracles.\"",
+          "hardness": 0.661,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 09"
+        },
+        {
+          "text": "This thinker formulated a “Copy Principle” that is violated by the missing shade of blue, and he included the section “Of Miracles” in his most famous work.",
+          "hardness": 0.546,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SITH, Packet 12"
+        },
+        {
+          "text": "This British empiricist is often grouped with Berkeley and Locke but argued that we could never have true knowledge about complex ideas.",
+          "hardness": 0.375,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 Prison Bowl, Packet 09"
+        },
+        {
+          "text": "Name this Scottish empiricist author of Dialogues Concerning Natural Religion and An Enquiry Concerning Human Understanding.",
+          "hardness": -0.153,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 13 [Finals 2]"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Bertrand Russell",
+      "answerlines": [
+        "Bertrand <b><u>Russell</u></b>",
+        "Bertrand <b><u>Russell</u></b> [or Bertrand Arthur William <b><u>Russell</u></b>, 3rd Earl Russell]",
+        "Bertrand <b><u>Russell</u></b> [accept <b><u>Russell’s paradox</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This thinker introduced the hypothesis that the world and our memories of the past were created five minutes ago.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 04"
+        },
+        {
+          "text": "He delivered the first Reith Lecture, which was converted into the book Authority and the Individual.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2008 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "This man discussed phrases which describe objects we are not acquainted with in his essay “On Denoting.”",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2008 PACE NSC, Packet 01"
+        },
+        {
+          "text": "Richard Dawkins referred to this man ‟s namesake teapot in order to show that one did not have to prove that God did not exist.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 BHSAT, Packet 11"
+        },
+        {
+          "text": "In another work sometimes viewed as a sequel to his What I Believe, he critiqued organized religion and as a whole, writing that “No one can sit at the bedside of a dying child and claim to believe in God” in an attempt to explain Why I Am Not a Christian.",
+          "hardness": 0.884,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 14 - Superplayoffs 4"
+        },
+        {
+          "text": "This thinker imagined an undetectable object orbiting between the Earth and Mars in an example intended to shift the burden of proof to theists, his namesake “teapot.”",
+          "hardness": 0.738,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 04"
+        },
+        {
+          "text": "This author of Why I am not a Christian found a paradox in Frege’s theory, wherein a set cannot be a member of a set of all sets that are not members of themselves.",
+          "hardness": 0.621,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2008 PACE NSC, Packet 01"
+        },
+        {
+          "text": "His best-known work posits a \"theory of types\" to reconcile why the the set of all sets cannot contain itself, his namesake paradox.",
+          "hardness": 0.498,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 6"
+        },
+        {
+          "text": "This thinker is the namesake of a paradox which asks how a set containing all other sets can also contain itself.",
+          "hardness": 0.445,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 Maryland Spring, Packet 05"
+        },
+        {
+          "text": "An axiomatic approach to set theory was given a work by what philosopher who collaborated with Alfred North Whitehead on Principia Mathematica.",
+          "hardness": -0.159,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 10"
+        }
+      ]
+    }
+  }
+}
