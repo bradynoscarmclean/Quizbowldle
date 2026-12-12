@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-19",
+  "category": "Science",
+  "tiers": {
+    "easy": {
+      "answer": "glaciers",
+      "answerlines": [
+        "<b><u>glaciers</u></b>",
+        "<b><u>glacier</u></b>s",
+        "<b><u>glacier</u></b>s (accept additional information, like alpine <b><u>glacier</u></b>s)",
+        "<b><u> glaciers</u></b> [prompt on “ice”]"
+      ],
+      "clues": [
+        {
+          "text": "Water can enter these objects via moulins, and water underneath them can cause basal sliding.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 SCOP Novice 4, Packet 11"
+        },
+        {
+          "text": "Tuyas are volcanoes that erupt under these entities.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet Extras and Tiebreakers"
+        },
+        {
+          "text": "The firn line separates the ablation and accumulation zones in these structures.",
+          "hardness": 0.99,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet Extras and Tiebreakers"
+        },
+        {
+          "text": "They create kame (CAME) and kettle topography as well as drumlins, which are land forms in the shape of whales, and kettles, which are generally shallow lakes.",
+          "hardness": 0.833,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2011 Collaborative Middle School Tournament #2, Packet 07"
+        },
+        {
+          "text": "An arˆete can form between two of these structures, which can create cirques, eskers, and drumlins when their movement erodes landmasses.",
+          "hardness": 0.718,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 SCOP A, Packet 09"
+        },
+        {
+          "text": "Till is soil left behind by these objects, which also push material to form moraines.",
+          "hardness": 0.6,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 04"
+        },
+        {
+          "text": "They deposit soil and rock in formations known as moraines.",
+          "hardness": 0.44,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet Extras and Tiebreakers"
+        },
+        {
+          "text": "Cirques (SERKS) and fjords (FYORDS) are among the landforms due to erosion by these objects.",
+          "hardness": 0.377,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 04"
+        },
+        {
+          "text": "Crevasses are deep cracks in, and tarns are lakes formed by the melting of what large, land-based bodies of ice?",
+          "hardness": 0.027,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 03"
+        },
+        {
+          "text": "What huge moving \"rivers\" of ice can often be found on high mountains?",
+          "hardness": -0.176,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 09"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Noble Gases",
+      "answerlines": [
+        "<b><u>noble gas</u></b>es [accept Group <b><u>8</u></b> or Group <b><u>VIIIA</u></b>; prompt on “<u>inert gas</u>es,” “<u>rare gas</u>es,” or “<u>aerogen</u>s”]",
+        "<b><u>noble gas</u></b>es [or group <b><u>18</u></b>; or group <b><u>8A</u></b>]",
+        "<b><u>Noble Gas</u></b>es",
+        "<b><u>noble gas</u></b>es [or group <b><u>18</u></b> or group <b><u>8A</u></b> or group <b><u>VIIIA</u></b>; accept <b><u>inert gas</u></b>es; accept <b><u>aerogen</u></b>s]",
+        "<b><u>noble gas</u></b>es [or <b><u>inert gas</u></b>es; or Group <b><u>18</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "The Lennard-Jones model is particularly effective at modeling these elements.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 WAIT, Packet 07"
+        },
+        {
+          "text": "Lee, Osheroff, and Richardson hypothesized that the properties of an isotope of an element in this group were due to fermions forming Cooper pairs.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 01"
+        },
+        {
+          "text": "The most recently discovered member of this group was first found after a collision between californium and calcium and was named after Yuri Oganessian.",
+          "hardness": 1.02,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 WAIT, Packet 07"
+        },
+        {
+          "text": "One element from this group is used with potassium-40 to radiometrically date samples.",
+          "hardness": 0.992,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 6 - MSQB Madness II"
+        },
+        {
+          "text": "Barium, three neutrons, and one of these elements is produced by the fission of Uranium-235.",
+          "hardness": 0.883,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 LOGIC, Packet 10"
+        },
+        {
+          "text": "A shorthand method of writing an atom’s electron configuration involves putting one of these elements in brackets, followed by any remaining valence electrons.",
+          "hardness": 0.672,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 09"
+        },
+        {
+          "text": "In every period, these elements have the smallest atomic radius and the strongest proton-electron attraction.",
+          "hardness": 0.584,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 07"
+        },
+        {
+          "text": "An alpha particle is the nucleus of one of these elements, and all of these elements have complete octets.",
+          "hardness": 0.418,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 GSAC, Packet 04"
+        },
+        {
+          "text": "Name this group of non-reactive elements that have full valence electrons shells, examples of which include neon and helium.",
+          "hardness": -0.148,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 6 - MSQB Madness II"
+        },
+        {
+          "text": "With full valence electron shells identify this group of elements which rarely form compounds and includes argon and helium.",
+          "hardness": -0.201,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 08"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "liver",
+      "answerlines": [
+        "<b><u>liver</u></b> (The biochemical process is the urea cycle.)",
+        "<b><u>liver</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "Autoimmune inflammation of this organ is associated with anti-smooth muscle antibodies.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 IMSAnity, Packet 11"
+        },
+        {
+          "text": "The disease abbreviated “NASH” affects this organ, the anatomy of which was first classified by Claude Couinaud.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "It is the site of synthesis insulin growth factor and of an enzyme cleaved by renin, angiotensinogen.",
+          "hardness": 1.079,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 20 - TB 4"
+        },
+        {
+          "text": "This organ secretes the majority of the body’s angiotensinogen.",
+          "hardness": 0.971,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "The ornithine cycle takes place in this organ, in which ammonia is converted to urea for excretion.",
+          "hardness": 0.847,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 6"
+        },
+        {
+          "text": "Part of the Cori cycle occurs here when it takes in lactate for gluconeogenesis.",
+          "hardness": 0.626,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 02 REVISED"
+        },
+        {
+          "text": "This organ’s sinusoids contain specialized macrophages called Kupffer cells that break down old red blood cells, producing bilirubin.",
+          "hardness": 0.51,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 09"
+        },
+        {
+          "text": "The urea cycle and gluconeogenesis both occur in it, and it is responsible for the production of bile.",
+          "hardness": 0.356,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 5"
+        },
+        {
+          "text": "Chronic alcohol abuse can cause scarring of this organ called cirrhosis.",
+          "hardness": 0.253,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 01"
+        },
+        {
+          "text": "Name this organ that produces alkaline bile in order to digest lipids.",
+          "hardness": -0.265,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2018 Prison Bowl, Packet 02"
+        }
+      ]
+    }
+  }
+}
