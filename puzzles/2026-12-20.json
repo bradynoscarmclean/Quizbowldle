@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-20",
+  "category": "Social Science",
+  "tiers": {
+    "easy": {
+      "answer": "demand",
+      "answerlines": [
+        "<b><u>demand</u></b>",
+        "<b><u>Demand</u></b>",
+        "<b><u>demand</u></b> [accept (price) elasticity of <b><u>demand</u></b>; accept law of <b><u>demand</u></b>; prompt on “supply and demand” before “supply” is read]",
+        "<b><u>demand</u></b> (curve)",
+        "<b><u>demand</u></b> [or <b><u>quantity demanded</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "The Hicksian function of this quantity maximizes a consumer’s expenditure over fixed utility.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 04"
+        },
+        {
+          "text": "The income effect describes how this quantity changes with real income.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 10"
+        },
+        {
+          "text": "Inventory control is modeled by the Markovian type of this concept, and in the Keynesian Cross, this equals the total output of an economy at efficiency.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 09"
+        },
+        {
+          "text": "This aggregate form of this concept can be seen as the total of this concept for a country’s GDP when inventory levels are static.",
+          "hardness": 0.923,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 08"
+        },
+        {
+          "text": "This concept is theoretically determined by income alone.",
+          "hardness": 0.891,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 SCOP Novice 4, Packet 01"
+        },
+        {
+          "text": "The Hicksian form of it assumes constant utility and is usually contrasted with the Marshallian form.",
+          "hardness": 0.785,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 09"
+        },
+        {
+          "text": "Graphs of this quantity against price typically have a negative slope, and this economic quantity has a commonly studied inverse relationship with supply.",
+          "hardness": 0.617,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2021 SCOP B, Packet 2"
+        },
+        {
+          "text": "This variable is the amount of a good that consumers are willing to purchase.",
+          "hardness": 0.549,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 10"
+        },
+        {
+          "text": "Name this quantity that, in economics, is used to explain price along with supply.",
+          "hardness": -0.057,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 10"
+        },
+        {
+          "text": "Name the economic concept that is often contrasted with supply.",
+          "hardness": -0.151,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 08"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Gross Domestic Product",
+      "answerlines": [
+        "<u>G</u>ross <u>D</u>omestic <u>P</u>roduct",
+        "<b><u>G</u></b>ross <b><u>D</u></b>omestic <b><u>P</u></b>roduct (or <b><u>G</u></b>ross <b><u>N</u></b>ational <b><u>P</u></b>roduct)",
+        "<b><u>gross domestic product</u></b> [or <b><u>GDP</u></b>; prompt on “net economic <b><u>output</u></b>” or “net national economic <b><u>output</u></b>”; do not prompt on or accept “gross national product” or “GNP”]",
+        "<b><u>G</u></b>ross <b><u>D</u></b>omestic <b><u>P</u></b>roduct [do NOT accept “Gross National Product” or “GNP”]",
+        "<b><u>gross domestic product</u></b> [or <b><u>GDP</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This quantity scales with the square of employment according to Okun's law, which predicts a namesake \"gap\" in this quantity.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 05"
+        },
+        {
+          "text": "This quantity can be calculated by using a chained system in which expenditure shares for multiple years are used.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 WHAQ, Packet 13"
+        },
+        {
+          "text": "Hauser’s law states that federal tax revenues stay around a constant percentage of this value.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 03"
+        },
+        {
+          "text": "The velocity of money is equal to one type of this quantity over the total money supply, and, in The Affluent Society, Galbraith attacked this measure for not taking into account social considerations.",
+          "hardness": 0.955,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 16"
+        },
+        {
+          "text": "By the “gap version” of Okun’s law, this quantity decreases two percent for every one percent increase in unemployment.",
+          "hardness": 0.867,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 03"
+        },
+        {
+          "text": "This quantity’s namesake deflator is calculated by dividing the nominal value of this quantity by its real value.",
+          "hardness": 0.709,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 03"
+        },
+        {
+          "text": "For a European country to join the Eurozone, its national debt must be less than sixty percent of this value.",
+          "hardness": 0.544,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 03"
+        },
+        {
+          "text": "A 1% increase in unemployment leads to a 2% decrease in this quantity, according to Okun’s Law.",
+          "hardness": 0.468,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 LIST, Packet 16"
+        },
+        {
+          "text": "The \"per capita\" type of this quantity divides it by the population of a country.",
+          "hardness": 0.324,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 05"
+        },
+        {
+          "text": "Economic growth is measured by the change in what quantity that represents the total economic output of a country's resources?",
+          "hardness": -0.195,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2013 JAMES, Packet 05"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "archaeology",
+      "answerlines": [
+        "<b><u>archaeology</u></b> [accept ethno<b><u>archaeology</u></b> or processual <b><u>archaeology</u></b> or new <b><u>archaeology</u></b> or middle-range <b><u>archaeology</u></b>; accept forms of the word <b><u>archaeology</u></b> such as <b><u>archaeological</u></b> study; do not accept or prompt on \"paleontology\" or similar answers]",
+        "<b><u>archaeology</u></b> [prompt on <u>ethnology</u>; do NOT accept or prompt on “paleontology”]",
+        "<b><u>archaeology</u></b> [accept word forms]"
+      ],
+      "clues": [
+        {
+          "text": "A 1958 book on the \"method of theory\" of the \"American\" form of this discipline stated the authors' belief that this discipline is \"anthropology or it is nothing.\"",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 02"
+        },
+        {
+          "text": "Gordon Willey and Philip Phillip popularized the mantra that this discipline is “anthropology, or it is nothing.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 Maryland Spring, Packet 09"
+        },
+        {
+          "text": "Practitioners of this discipline often use the Wheeler-Kenyon method.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 01"
+        },
+        {
+          "text": "A 20th-century practitioner of this discipline adapted Robert Merton's idea of \"middle range theories\" to describe an approach to this discipline that involved ethnographic fieldwork among hunter-gatherer societies.",
+          "hardness": 1.055,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 02"
+        },
+        {
+          "text": "Lewis Binford pioneered the \"new,\" or \"processual,\" form of this discipline.",
+          "hardness": 0.648,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 02"
+        },
+        {
+          "text": "The \"Harris matrix\" is a method of creating seriation diagrams in this discipline that rely on the laws of \"original horizontality,\" \"stratigraphic succession,\" and \"superposition.\"",
+          "hardness": 0.551,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 02"
+        },
+        {
+          "text": "Flinders Petrie developed seriation, a method used to date objects in this discipline.",
+          "hardness": 0.523,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 01"
+        },
+        {
+          "text": "Sites such as Göbekli Tepe (go-BEK-lee TEH-pay) and Cahokia (kuh-HO-kee-uh) are examined by practitioners of what academic discipline concerning the excavation of human-built sites?",
+          "hardness": -0.065,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 02"
+        },
+        {
+          "text": "Sites like Çatalhöyük and Skara Brae are studied in what social science, concerned with the excavation of historical sites?",
+          "hardness": -0.082,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2024 Maryland Spring, Packet 09"
+        },
+        {
+          "text": "Name this discipline that studies and excavates material artifacts of human culture.",
+          "hardness": -0.235,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 01"
+        }
+      ]
+    }
+  }
+}
