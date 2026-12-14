@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-21",
+  "category": "Literature",
+  "tiers": {
+    "easy": {
+      "answer": "Catch-22",
+      "answerlines": [
+        "<i><b><u>Catch-22</u></b></i>",
+        "<b><u>Catch-22</u></b>",
+        "<u>Catch-22</u>",
+        "<i><b><u>Catch-</u></b><b><u>22</u></b></i>"
+      ],
+      "clues": [
+        {
+          "text": "A character in this novel buys Egyptian cotton, coats it in chocolate, and tries to serve in the mess hall as “cotton candy.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 11"
+        },
+        {
+          "text": "In this novel, the protagonist meets a man called the Texan while hospitalized for an illness “that fell just short of being jaundice.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 12"
+        },
+        {
+          "text": "This novel's protagonist refuses to wear clothes after Snowden dies in his arms and signs letters as Washington Irving.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2009 Fall Novice Tournament, Packet 03"
+        },
+        {
+          "text": "A character in this novel, who resembles Henry Fonda, is promoted to a rank that is the same as his first, middle, and last name.",
+          "hardness": 1.018,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 12"
+        },
+        {
+          "text": "Morphine syringes are removed from a plane by a man who sells chocolate-covered cotton as candy in this novel, leaving Snowden to die without sedatives.",
+          "hardness": 0.885,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 SCOP Novice 4, Packet 03"
+        },
+        {
+          "text": "In this novel, Orr purposely lets his plane be shot down so he can row to Switzerland, and Colonel Cathcart keeps increasing the mission quota.",
+          "hardness": 0.646,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 12"
+        },
+        {
+          "text": "The main character's mentality changes significantly after the death of Snowden during a mission that he only had to fly because of the title paradox.",
+          "hardness": 0.578,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 11 - USE FOR FINAL IF POSSIBLE"
+        },
+        {
+          "text": "This work also sees the death of Snowden and the promotion of Major Major due to a machine error.",
+          "hardness": 0.46,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 Fall Kickoff Tournament (FKT), Packet Extra Packet 1"
+        },
+        {
+          "text": "Name this World War II novel about Yossarian’s inability to flee the army due to the title paradox, which has come to mean a situation with no good solution.",
+          "hardness": -0.006,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 12"
+        },
+        {
+          "text": "Identify this work that centers around Yossarian’s bomb squadron, a novel by Joseph Heller.",
+          "hardness": -0.113,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2011 Fall Kickoff Tournament (FKT), Packet Extra Packet 1"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Anna Karenina",
+      "answerlines": [
+        "<b><u>Anna Karenina</u></b>",
+        "<i><b><u>Anna Karenina</u></b></i> [or <i><b><u>Anna Karenin</u></b></i>]",
+        "<u>Anna Karenina</u>",
+        "<i><b><u>Anna Karenina</u></b></i><b> (kah-REN-in-uh)</b>",
+        "<i><b><u>Anna Karenina</u></b></i>"
+      ],
+      "clues": [
+        {
+          "text": "In this novel, one character asks one of the Scherbatskys to leave after he flirts with his wife; that wife nurses his brother Nikolai when he suffers from consumption.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 AQBL February Set, Packet 04"
+        },
+        {
+          "text": "One character in this novel writes an unsuccessful book, so he joins the pan-Slav movement.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 MBAT, Packet 12"
+        },
+        {
+          "text": "A character in this novel is “conscious of his throbbing heart” before meeting his lover for a skating date at the Zoological Gardens.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 FARSI, Packet 02"
+        },
+        {
+          "text": "Varenka and another character’s brother Nikolai are recovering at a spa in Germany in this novel.",
+          "hardness": 0.967,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 05"
+        },
+        {
+          "text": "While picking mushrooms in this novel, Sergei doesn’t propose to Varenka, a character first introduced in a European spa with Madame Stahl.",
+          "hardness": 0.888,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 Planetfall, Packet 06"
+        },
+        {
+          "text": "This novel’s protagonist visits Seryoza on his ninth birthday, and attends a play, where she is ignored by her friends.",
+          "hardness": 0.719,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 03"
+        },
+        {
+          "text": "Princess Kitty Scherbatsky eventually marries Constantin Levin in this novel that depicts Stiva Oblonsky’s cheating on his wife Dolly.",
+          "hardness": 0.55,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 MBAT, Packet 12"
+        },
+        {
+          "text": "It opens with the line, “Happy families are all alike; every unhappy family is unhappy in its own way”.",
+          "hardness": 0.428,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 03"
+        },
+        {
+          "text": "This novel, which famously opens by asserting that “Happy families are all alike”, contrasts country-dweller Levin with city-dwellers like Count Vronsky.",
+          "hardness": 0.387,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 08"
+        },
+        {
+          "text": "Name this Leo Tolstoy novel about the title woman who kills herself by jumping in front of a train.",
+          "hardness": -0.221,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 MBAT, Packet 12"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Jhumpa Lahiri",
+      "answerlines": [
+        "Jhumpa <b><u>Lahiri</u></b>",
+        "Jhumpa <b><u>Lahiri</u></b> [accept Nilanjana Sudeshna <b><u>Lahiri</u></b>]",
+        "Jhumpa <b><u>Lahiri</u></b> [accept The<b><u>Lowland</u></b> before “this author”]",
+        "Jhumpa <b><u>Lahiri</u></b> [or Nilanjana Sudeshna <b><u>Lahiri</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "A character created by this author drops out of Cornell and moves back home to work at a laundromat after becoming an alcoholic.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2022 PACE NSC, Packet 7"
+        },
+        {
+          "text": "One of this author's protagonists breaks up with Maxine Ratliff after the death of his father and later marries his childhood friend Moushumi, who cheats on him with Dmitri Desjardins.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2014 PACE NSC, Packet 13"
+        },
+        {
+          "text": "In one story by this author, the title woman is “cured” after being impregnated by an unknown man.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 BLAST, Packet Packet 12"
+        },
+        {
+          "text": "Two people at a tea stall bicker about who will take Tina to the toilet at the start of a story by this author of \"Only Goodness.\"",
+          "hardness": 1.082,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2022 PACE NSC, Packet 7"
+        },
+        {
+          "text": "The protagonist of one novel by this author misses his father’s departure to Cleveland in order to spend the night with his girlfriend.",
+          "hardness": 0.967,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2024 VAULT, Packet 10"
+        },
+        {
+          "text": "This author of “This Blessed House” and “Sexy” wrote a story in which Mrs. Das reveals that she had an affair to the title tour-guide, Mr. Kapasi, who saves Bobby from a horde of monkeys.",
+          "hardness": 0.738,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 18 - TB 2"
+        },
+        {
+          "text": "In a collection by this author, a couple shares secrets at candlelight during a power outage, and Mrs. Das reveals her affair to a translator at a doctor’s office.",
+          "hardness": 0.515,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2024 DART, Packet 03"
+        },
+        {
+          "text": "Mr. Kapasi is the tour guide to the Das family, and takes them to the Sun Temple of Konarak, while also saving Bobby from a troop of monkeys in a story by this author.",
+          "hardness": 0.438,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2024 VAULT, Packet 10"
+        },
+        {
+          "text": "Name this Bengali-American woman who wrote about Gogol Ganguli in The Namesake and penned the short story collection Interpreter of Maladies.",
+          "hardness": -0.08,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 8"
+        },
+        {
+          "text": "The Namesake and Interpreter of Maladies are by— —what Indian-American author?",
+          "hardness": -0.266,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 06"
+        }
+      ]
+    }
+  }
+}
