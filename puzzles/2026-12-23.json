@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-23",
+  "category": "Fine Arts",
+  "tiers": {
+    "easy": {
+      "answer": "Pablo Picasso",
+      "answerlines": [
+        "Pablo <b><u>Picasso</u></b>",
+        "Pablo <b><u>Picasso</u></b> [or Pablo Ruiz y <b><u>Picasso</u></b>; or Pablo Diego Jose Francisco de Paula Juan Nepomuceno Cris<u>pin Cris</u>piniano Maria Re<u>medios</u> de la Santisima Trinidad Ruiz <b><u>Picasso</u></b>]",
+        "Pablo <b><u>Picasso</u></b> (accept Pablo <b><u>Ruiz</u></b> y Picasso) SCOP A · Round 6 Page 2 of 4",
+        "Pablo <b><u>Picasso</u></b> (accept Pablo Diego Jos´e Francisco de Paula Juan Nepomuceno Mar´ıa de los Remedios Cipriano de la San<u>t´ısima T</u>rinidad Ruiz y <b><u>Picasso</u></b>)",
+        "Pablo <b><u>Picasso</u></b> [accept Pablo Diego José Francisco de Paula Juan Nepomuceno María de los Remedios Cipriano de la Santísima Trinidad Ruiz y <b><u>Picasso</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This artist met his first wife while designing the set for Erik Satie’s ballet Parade.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 02"
+        },
+        {
+          "text": "This artist impressed Georges Braque with a painting of five nude women with geometric faces reminiscent of African masks.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 03"
+        },
+        {
+          "text": "This artist founded a movement with Georges Braque, and the suicide of his friend Carlos Casegemas inspired his Blue Period.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 06"
+        },
+        {
+          "text": "A monk and a Pierrot play instruments in this man’s painting Three Musicians, while he created many depictions of acrobats and harlequins during his Rose period.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Novice Tournament, Packet 06"
+        },
+        {
+          "text": "A large black-and-white painting by this artist is titled for a town destroyed in a 1937 war.",
+          "hardness": 0.983,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 01"
+        },
+        {
+          "text": "Five nude women appear in one of his better known paintings, while a rose, a lightbulb, and a woman screaming can be seen in his painting commemorating the bombing of the title Spanish town by the Luftwaffe.",
+          "hardness": 0.752,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Novice Tournament, Packet 06"
+        },
+        {
+          "text": "This creator of The Old Guitarist and Les Demoiselles D’Avignon was inspired by a bombing in the Spanish Civil War to create an enormous black and white painting of destruction.",
+          "hardness": 0.66,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 03"
+        },
+        {
+          "text": "In another painting, this man depicted a mother grieving her dead son that depicts the bombing of the title town during the Spanish Civil War.",
+          "hardness": 0.497,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 06"
+        },
+        {
+          "text": "Les Demoiselles d’Avignon and Guernica are by what Spanish cubist painter?",
+          "hardness": -0.049,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2020 SCOP A, Packet 06"
+        },
+        {
+          "text": "Name this Spanish painter of Guernica who developed Cubism.",
+          "hardness": -0.147,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 02"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Wolfgang Amadeus Mozart",
+      "answerlines": [
+        "Wolfgang Amadeus <b><u>Mozart</u></b>",
+        "Wolfgang Amadeus <b><u>Mozart</u></b> [Johann Chrysostom Wolfgang Amadeus <b><u>Mozart</u></b>; or Johannes Chrysostomus Wolfgangus Theo<u>philus</u> <b><u>Mozart</u></b>]",
+        "Wolfgang Amadeus <b><u>Mozart</u> </b>"
+      ],
+      "clues": [
+        {
+          "text": "A symphony by this composer begins with forte strings playing C followed by triplets from G back up to C. That symphony ends with the main theme of C-D-F-E ushering in a five-voice, five-theme fugato.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 LONE STAR, Packet 01"
+        },
+        {
+          "text": "In an opera by this composer, three characters hope for “gentle winds” to aid two men about to leave for war in the aria “Soave sia il vento” (SWAH-vay see-al VEN-toh).",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 IQBT Regular Season Set #4, Packet 09"
+        },
+        {
+          "text": "Four concertos by this composer feature multicolor ink and mocking commentary of the soloist, likely intended for this composer's childhood friend Joseph Leutgeb, who was a skilled natural horn player.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 CALISTO, Packet 11"
+        },
+        {
+          "text": "In another of his works, the aria “Come Scoglio” is sung in response to the advances of Guglielmo.",
+          "hardness": 0.929,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 11"
+        },
+        {
+          "text": "This composer included the aria “O Isis und Osiris” in his last opera.",
+          "hardness": 0.766,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 11"
+        },
+        {
+          "text": "The aria “Non più andrai” is from an opera by this composer whose title character marries Susanna after keeping Count Almaviva from sleeping with her.",
+          "hardness": 0.604,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 12"
+        },
+        {
+          "text": "His 21st piano concerto is nicknamed for the movie Elvira Madigan.The Köchel catalogue was created for this composer’s works, one of which was completed posthumously by Franz von Sussmayr.",
+          "hardness": 0.449,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 ATHENA II, Packet 01"
+        },
+        {
+          "text": "The unrepentant title character of another opera by this composer is dragged to hell by a statue of the Commendatore.",
+          "hardness": 0.344,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 12"
+        },
+        {
+          "text": "Name this native son of Salzburg who composed the “Rondo alla Turca” and was an Austrian Classical prodigy.",
+          "hardness": -0.194,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2022 IQBT Regular Season Set #1, Packet 11"
+        },
+        {
+          "text": "Name this composer from this Classical period, an Austrian child prodigy.",
+          "hardness": -0.263,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2024 CALISTO, Packet 11"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Frank Lloyd Wright",
+      "answerlines": [
+        "Frank Lloyd <b><u>Wright</u></b>",
+        "Frank Lloyd <b><u>Wright</u></b> [or Frank Lincoln <b><u>Wright</u></b>; accept <b><u>Kentuck Knob</u></b> before \"this person\" is read]",
+        "Frank Lloyd <b><u>Wright</u></b> Sr."
+      ],
+      "clues": [
+        {
+          "text": "The Donald C. Duncan house is one of this architect’s prefab houses designed for Marshall Erdman.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 10"
+        },
+        {
+          "text": "A red cypress house by this architect features a copper roof lined with hexagonal skylights at its perimeter.",
+          "hardness": 1.113,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 10"
+        },
+        {
+          "text": "One of this man's buildings had an exterior featuring patinated copper, the Price Tower, his only realized skyscraper.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 02"
+        },
+        {
+          "text": "His Usonian houses were designed to be practical for middle class clients.",
+          "hardness": 0.818,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 BHSAT, Packet 05"
+        },
+        {
+          "text": "This architect’s Mayan Revival style is exemplified in a pyramid-like structure that survived the Great Kantō earthquake, his Imperial Hotel in Tokyo.",
+          "hardness": 0.688,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 RMBAT, Packet 05"
+        },
+        {
+          "text": "This man's philosophy of \"organic architecture\" led him to place a boulder in the hearth of a building that he designed for the businessman Edgar Kaufmann; that home in Western Pennsylvania by this architect is partly built over the edge of a river.",
+          "hardness": 0.557,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2018 PACE NSC, Packet 10"
+        },
+        {
+          "text": "This designer of the Robie House built a Pennsylvania home commissioned by Edgar Kaufmann that uses cantilevered floors to extend over a running creek.",
+          "hardness": 0.458,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 Maryland Fall, Packet 01"
+        },
+        {
+          "text": "He designed a walkable white concrete spiral for New York’s Guggenheim Museum, and a cantilevered house for the Kauffman family which hangs over a running stream.",
+          "hardness": 0.354,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2013 BHSAT, Packet 09"
+        },
+        {
+          "text": "Identify this proponent of the Usonian home and the Prairie style, the architect of Fallingwater.",
+          "hardness": -0.093,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2008 PACE NSC, Packet 03"
+        },
+        {
+          "text": "Fallingwater was designed by what Prairie School architect?",
+          "hardness": -0.28,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 03 REVISED"
+        }
+      ]
+    }
+  }
+}

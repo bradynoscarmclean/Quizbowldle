@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-22",
+  "category": "Religion",
+  "tiers": {
+    "easy": {
+      "answer": "cremation",
+      "answerlines": [
+        "<b><u>cremation</u></b> (accept word forms like <b><u>cremating</u></b> a body; accept descriptions like <b><u>burn</u></b>ing a body; prompt on descripti<u>ons of “dis</u>posing of a body” or “ha<u>ving a fune</u>ral;” do not accept or prompt on <u>“bury</u>ing a body”)",
+        "<b><u>cremation</u></b> (prompt on <u> funeral</u> )",
+        "<b><u>cremation</u></b> (prompt on “burning” or equivalents)"
+      ],
+      "clues": [
+        {
+          "text": "This process occurs in the Balinese Ngaben ceremony, which involves carrying a large wooden ox in a not straight path in order to confuse spirits.",
+          "hardness": 1.35,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 04"
+        },
+        {
+          "text": "The Pretakhanda section of the Garuda Purana recommends against performing this ritual for a child younger than three.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 03"
+        },
+        {
+          "text": "The practice of sati involves wives joining their husbands in this action.",
+          "hardness": 1.211,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 01"
+        },
+        {
+          "text": "Columbarias are sometimes found in Catholic facilities to facilitate this process.",
+          "hardness": 1.107,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 04"
+        },
+        {
+          "text": "Although it makes some exceptions for minorities, the Chinese Communist Party has mandated this practice for Han Chinese.",
+          "hardness": 1.079,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 01"
+        },
+        {
+          "text": "In contrast with established Catholic tradition, JFK chose to undergo this process.",
+          "hardness": 0.714,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 01"
+        },
+        {
+          "text": "In Hinduism, less than a day should elapse between death and this action, after which relatives may take their loved one’s remains to the river Ganges to scatter them.",
+          "hardness": 0.696,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 SCOP MS 10, Packet 03"
+        },
+        {
+          "text": "In Shinto tradition, relatives use chopsticks to pick out bones following this process, which often use open air pyres.",
+          "hardness": 0.525,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 04"
+        },
+        {
+          "text": "Japan’s most popular alternative to burial is – – what practice of burning the body to ashes?",
+          "hardness": -0.01,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 01"
+        },
+        {
+          "text": "Name this action, in which a person’s body is reduced to ashes.",
+          "hardness": -0.183,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2020 SCOP MS 10, Packet 03"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Purim",
+      "answerlines": [
+        "<b><u>Purim</u></b> [Accept “<b><u>Festival of Lots</u></b>” until mentioned]",
+        "<b><u>Purim</u></b> [accept <b><u>Shushan</u></b> before it is read]",
+        "<b><u>Purim</u></b>",
+        "<b><u>Purim</u></b> [or the <b><u>Festival of Lots</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "One verse of scripture declares that this holiday should be celebrated a day later than usual in walled cities.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2025 SQUIRREL, Packet 07"
+        },
+        {
+          "text": "One tradition on this holiday involves drinking enough that two phrases are unintelligible from each other.",
+          "hardness": 1.028,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 KICKOFF, Packet 06"
+        },
+        {
+          "text": "On this holiday, people must recite the Birkat HaMazon blessing after the seudah.",
+          "hardness": 1.011,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 GSAC, Packet 07"
+        },
+        {
+          "text": "Traditional foods eaten on this holiday include nuts, kreplach, and triangular pastries called hamantashen.",
+          "hardness": 0.781,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2025 SQUIRREL, Packet 07"
+        },
+        {
+          "text": "During this holiday, practitioners often use a grogger to make noise when a character is mentioned while reading the M’gillah.",
+          "hardness": 0.708,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 03"
+        },
+        {
+          "text": "The narrative associated with this holiday sees King Ahasuerus build a gallows, and the Talmud instructs adherents of this holiday to drink until the phrases \"Blessed be Mordechai” and “Cursed be Haman” become indistinguishable.",
+          "hardness": 0.575,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 VTACO, Packet 13"
+        },
+        {
+          "text": "The story of this holiday is told in the book of Esther, which is called the Megillah when read aloud on this holiday.",
+          "hardness": 0.424,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 KICKOFF, Packet 06"
+        },
+        {
+          "text": "This holiday is also known as The Festival of Lots.",
+          "hardness": 0.299,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2025 SQUIRREL, Packet 07"
+        },
+        {
+          "text": "Name this holiday commemorating Esther saving the Jewish people from Haman’s massacre.",
+          "hardness": -0.202,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2025 SQUIRREL, Packet 07"
+        },
+        {
+          "text": "Name this “Feast of Lots” which celebrates the story of Esther.",
+          "hardness": -0.249,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2015 GSAC, Packet 07"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "wine",
+      "answerlines": [
+        "<b><u>wine</u></b> [accept <b><u>yayin</u></b>; accept <b><u>grape juice</u></b> since Judaism allows for both; prompt on <u>alcohol</u>; prompt on <u>juice</u>; prompt on <u>drink</u>s]",
+        "<b><u>wine</u></b> [prompt on <u>grape</u>s or <u>grape</u> juice]",
+        "<b><u>wine</u></b> [accept <b><u>grape juice</u></b>]",
+        "<b><u>wine</u></b> [accept sour <b><u>wine</u></b> or <b><u>vinegar</u></b> during the first sentence; prompt on <u>alcohol</u>]",
+        "<b><u>wine</u></b> [prompt on <u>alcohol</u>]"
+      ],
+      "clues": [
+        {
+          "text": "When this substance was provided to a dying man using a sponge on a reed, some onlookers said, \"Wait, let us see whether Elijah will come to save him.\"",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2017 PACE NSC, Packet 16"
+        },
+        {
+          "text": "Before saying a prayer about this thing, it’s traditional to cover or remove challah from the table.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 02"
+        },
+        {
+          "text": "A comment about this substance prompted a man to declare, \"Woman, what does this have to do with me?",
+          "hardness": 1.057,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2017 PACE NSC, Packet 16"
+        },
+        {
+          "text": "The Havdalah candle is traditionally extinguished using this substance.",
+          "hardness": 0.996,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 02"
+        },
+        {
+          "text": "A small amount of this substance is usually administered right before a bris.",
+          "hardness": 0.885,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 02"
+        },
+        {
+          "text": "Shabbat is celebrated using two candles, two loaves of challah, and this substance.",
+          "hardness": 0.679,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 02"
+        },
+        {
+          "text": "Four cups of this substance are consumed during the Passover Seder.",
+          "hardness": 0.498,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 01"
+        },
+        {
+          "text": "This substance is spilled ten times for each of the ten plagues during the Seder.",
+          "hardness": 0.376,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2022 Prison Bowl, Packet 10"
+        },
+        {
+          "text": "The kiddush is said over this substance, which is dropped onto one’s plate to represent the 10 plagues.",
+          "hardness": 0.292,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 BHSAT, Packet 02"
+        },
+        {
+          "text": "Name this alcoholic drink, referred to in Judaism as the “fruit of the vine.”",
+          "hardness": -0.269,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 04"
+        }
+      ]
+    }
+  }
+}
