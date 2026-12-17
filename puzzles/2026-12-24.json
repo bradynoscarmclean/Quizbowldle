@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-24",
+  "category": "History",
+  "tiers": {
+    "easy": {
+      "answer": "Iran",
+      "answerlines": [
+        "<b><u>Iran</u></b> [or Islamic Republic of <b><u>Iran</u></b> or Jomhuri-ye Eslami-ye <b><u>Iran</u></b>]",
+        "<b><u>Iran</u></b> (accet Islamic Republic of <b><u>Iran</u></b>; accept Jomhuri-ye Eslami-ye <b><u>Iran</u></b>; accept <b><u>Persia</u></b>)",
+        "<b><u>Iran</u></b> [or the Islamic Republic of <b><u>Iran</u></b>]",
+        "<b><u>Iran</u></b> [or <b><u>Persia</u></b>; or Islamic Republic of <b><u>Iran</u></b>; or Imperial State of <b><u>Iran</u></b>; or Imperial State of <b><u>Persia</u></b>; or Jomhuri-ye Eslâmi-ye <b><u>Irân</u></b>; or Kešvar-e Šâhanšâhi-ye <b><u>Irân</u></b>]",
+        "<b><u>Iran</u></b> (accept Islamic Republic of <b><u>Iran</u></b>; accept Jomhuri-ye Eslami-ye <b><u>Iran</u></b>)"
+      ],
+      "clues": [
+        {
+          "text": "This country was ruled by the Qajar (kuh-jer) Dynasty, which was overthrown in the White Revolution.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 11"
+        },
+        {
+          "text": "Mohammad Reza Pahlavi was forced to flee this country in the wake of its 1979 Islamic Revolution.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 SCOP A, Packet 02"
+        },
+        {
+          "text": "This country’s secret police, SAVAK, was blamed for the Cinema Rex fire, which killed hundreds of people in 1979.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SCOP MS 11, Packet Round 10"
+        },
+        {
+          "text": "Jimmy Carter lost the Election of 1980 partially due to the capture of fifty-two American diplomats in a “hostage crisis” named for this country.",
+          "hardness": 0.898,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 SCOP A, Packet 02"
+        },
+        {
+          "text": "This country's flag contains an emblem of the word \"Allah\" in calligraphy as well as the words \"God is great\" written at the borders between its red, white, and green horizontal stripes.",
+          "hardness": 0.697,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 MAKEMAKE, Packet 02"
+        },
+        {
+          "text": "52 Americans were taken hostage in this country’s capital during a “hostage crisis.”",
+          "hardness": 0.549,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 11"
+        },
+        {
+          "text": "The rise of Ayatollah Khomeini in this country ended the Persian monarchy.",
+          "hardness": 0.41,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 SCOP A, Packet 02"
+        },
+        {
+          "text": "Name this country led by Hassan Rhouani from Tehran.",
+          "hardness": -0.137,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 11"
+        },
+        {
+          "text": "The Strait of Hormuz lies south of what country ruled from its capital of Tehran?",
+          "hardness": -0.165,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2022 MAKEMAKE, Packet 02"
+        },
+        {
+          "text": "Name this country home to the historical region of Persia.",
+          "hardness": -0.229,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2022 MAKEMAKE, Packet 07"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Cyrus the Great",
+      "answerlines": [
+        "<b><u>Cyrus the Great</u></b> [accept “<b><u>Cyrus II</u></b> of Persia” or “<b><u>Cyrus the Elder</u></b>”]",
+        "<b><u>Cyrus the Great</u></b> [or <b><u>Cyrus II</u></b>; accept just <b><u>Cyrus</u></b> after “Great” is read]",
+        "<b><u>Cyrus the Great</u></b> [or <b><u>Cyrus II</u></b> of Persia; prompt on <u>Cyrus</u>]",
+        "<b><u>Cyrus</u></b> the <b><u>Great</u></b> [or <b><u>Cyrus II</u></b> or <b><u>Koresh II</u></b> or <b><u>Kurush II</u></b> or <b><u>Kourosh II</u></b> or <b><u>Cyrus</u></b> the <b><u>Elder</u></b>; prompt on <u>Cyrus</u> or <u>Koresh</u> or <u>Kurush</u> or <u>Kourush</u>; do NOT accept or prompt on “Cyrus the Younger”]",
+        "<b><u>Cyrus the Great</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "This ruler inscribed the world’s first charter of human rights onto a clay cylinder.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 GSAC, Packet 02"
+        },
+        {
+          "text": "An account of this man’s death written by Ctesias claims that he was killed by a revolt led by the Derbices, while another says that the queen of the Massagetae dunked his head in a jar of blood.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 7"
+        },
+        {
+          "text": "According to one account, this leader’s head was dipped into a vat of blood after he died fighting the Massagetae.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 05"
+        },
+        {
+          "text": "This man first saw action against the Kingdom of Lydia, but sent his general Harpagus to finish the conquest.",
+          "hardness": 0.993,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 GSAC, Packet 02"
+        },
+        {
+          "text": "This ruler became the only non-Jew to be called “Messiah” in the Hebrew Bible on account of his victory over Nabonidus.",
+          "hardness": 0.897,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 12"
+        },
+        {
+          "text": "Near the beginning of his career, this man rose up against Astyages during a revolt against the Median Empire and conquered Ecbatana.",
+          "hardness": 0.786,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 05"
+        },
+        {
+          "text": "His namesake cylinder, which was excavated from a temple dedicated to Marduk, tells of his defeat of Nabonidus, which ended the Babylonian Captivity.",
+          "hardness": 0.536,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 12"
+        },
+        {
+          "text": "This father of Cambyses II established his capital at Pasargadae after uniting the lands of the Median, Babylonian, and Lydian Empires.",
+          "hardness": 0.361,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 RAFT, Packet 13"
+        },
+        {
+          "text": "This ruler created the capital of his empire at Pasargadae, and his namesake cylinder proclaims his rule over Babylon.",
+          "hardness": 0.322,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 7"
+        },
+        {
+          "text": "Name this “great” Persian king who established the Achaemenid Empire.",
+          "hardness": -0.261,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2020 RAFT, Packet 13"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Sparta",
+      "answerlines": [
+        "<b><u>Sparta</u></b> [or <b><u>Lacedaemon</u></b>]",
+        "<b><u>Sparta</u></b> [or <b><u>Lacedaemon</u></b>ia] (The colony in the first line is Tarentum.)",
+        "<b><u>Sparta</u></b> [ or <b><u>Lacedaemon</u></b>]",
+        "<b><u>Sparta</u></b> [accept <b><u>Lacedaemon</u></b> before mentioned; prompt on <b><u>Laconia</u></b>]",
+        "<b><u>Sparta</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "A colony named after the son of Satyrion and Poseidon was founded by people from this city led by Phalanthus, where rain was said to fall from a clear sky.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 09"
+        },
+        {
+          "text": "In Plutarch’s Parallel Lives, the second king of Rome, Numa Pompilius, is compared to this city’s founder, both of whom preached “moderation and frugality.\"",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 RMBAT, Packet 10"
+        },
+        {
+          "text": "A prince from this city founded the colony of Cinyps (\"KYE-nips\") in modern-day Libya, which was destroyed three years later by the Macae (\"mah-KAI\").",
+          "hardness": 1.037,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 09"
+        },
+        {
+          "text": "Its government incorporated one leader from each of its two royal lines, the Agiads and Eurypontids, as well as five popularly elected Ephors.",
+          "hardness": 0.992,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BDAT, Packet 03"
+        },
+        {
+          "text": "This polity lost prominence after its defeat by Thebes in the Battle of Leuctra.",
+          "hardness": 0.773,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 BHSAT, Packet 04"
+        },
+        {
+          "text": "Its military peak was at the naval Battle of Aegospotami, at which Lysander destroyed the fleet of a Mediterranean rival, ending its war with the Delian League.",
+          "hardness": 0.615,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BDAT, Packet 03"
+        },
+        {
+          "text": "Boys in this city were sent through the brutal agoge (“uh-GOH-gay”) training system.",
+          "hardness": 0.503,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2025 Planetfall, Packet 04"
+        },
+        {
+          "text": "The husband of that woman, Gorgo, died in battle fighting for this city after Ephialtes told the Persian Army about a secret mountain path.",
+          "hardness": 0.453,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 09"
+        },
+        {
+          "text": "Most of the menial labor in this polity was done by helots.",
+          "hardness": 0.335,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 BHSAT, Packet 04"
+        },
+        {
+          "text": "Name this city-state whose leaders include Lycurgus and Leonidas, a frequent rival of Athens.",
+          "hardness": -0.241,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2019 RMBAT, Packet 10"
+        }
+      ]
+    }
+  }
+}
