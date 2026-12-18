@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-25",
+  "category": "Mythology",
+  "tiers": {
+    "easy": {
+      "answer": "Zeus",
+      "answerlines": [
+        "<b><u>Zeus</u></b> (accept <b><u>Zeus at Olympia</u></b> or <b><u>Olympian Zeus</u></b>; accept <b><u>Jupiter</u></b> de Smyrne or <b><u>Jupiter</u></b> of Smyrna)",
+        "<b><u>Zeus</u></b> [accept <b><u>Jupiter</u></b>]",
+        "<b><u>Zeus</u></b>",
+        "<b><u>Zeus</u></b> (accept<b><u>Zeus</u></b>Pater)",
+        "<b><u>Zeus</u></b> [also accept <b><u>Jupiter</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "Sixteen statues of this god outside the stadium of the Ancient Olympics were known as Zanes.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 02"
+        },
+        {
+          "text": "This god nursed from the goat Amalthea.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2025 Rockford Quiz Bowl Novice, Packet 01"
+        },
+        {
+          "text": "After Chelone refused to attend his wedding, this deity turned Chelone into a tortoise.",
+          "hardness": 1.016,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 07"
+        },
+        {
+          "text": "A gold and ivory sculpture of this god by Phidias shows this god holding Nike in his right hand and sitting on a throne.",
+          "hardness": 0.896,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 02"
+        },
+        {
+          "text": "This deity transformed into an eagle to abduct both Aegina and the shepherd-boy Ganymede, who became this deity’s cupbearer on Mount Olympus.",
+          "hardness": 0.879,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2021 SCOP B, Packet 5"
+        },
+        {
+          "text": "This deity was suckled by Amalthea, a goat on Mount Ida, after Rhea interchanged him with a stone, which was eaten by his father Cronos.",
+          "hardness": 0.69,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 07"
+        },
+        {
+          "text": "Rhea gave Cronos a rock to swallow instead of this god, leading to his overthrow of the Titans.",
+          "hardness": 0.589,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 1"
+        },
+        {
+          "text": "This man was the victor in the Titanomachy (“TIE-tan-AHM-uh-kee”), and his children included Hermes and Athena.",
+          "hardness": 0.423,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2010 Collaborative Middle School Tournament, Packet 05"
+        },
+        {
+          "text": "A French artist added a raised arm holding a thunderbolt to a Smyrnan statue of what sky god, the head of the Greco-Roman pantheon?",
+          "hardness": 0.022,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 02"
+        },
+        {
+          "text": "Name this god who overthrew the titans to become the king of Olympus.",
+          "hardness": -0.136,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 07"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "fire",
+      "answerlines": [
+        "<b><u>fir</u>e</b> [accept <b><u>hearth</u></b> before “Gonggong”]",
+        "<b><u>fire</u></b> [accept equivalents, do not accept or prompt on “forge” or “smithing”] (The second line clues Agni.)",
+        "<b><u>fire</u></b>",
+        "<b><u>fire</u></b> [accept logical equivalents, like <b><u>flame</u></b>s]",
+        "<b><u>fire</u></b> (or <b><u>flame</u></b>s)"
+      ],
+      "clues": [
+        {
+          "text": "In Ainu mythology, a goddess of one of these phenomena challenges the goddess of water, Wakka-us-kamuy, to a sorcery duel after she seduces the former’s husband.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SWAMP, Packet 05"
+        },
+        {
+          "text": "In Chinese myth, Suiren discovered this element after observing woodpeckers drill trees.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 06"
+        },
+        {
+          "text": "Izanami died giving birth to a god of this domain, Kagu-tsuchi.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "In Hindu tradition, one god of this domain mediates the Yajna ceremony.",
+          "hardness": 0.899,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "In Norse myth, this phenomenon is associated with the region of Muspellsheimr and its ruler Surtr.",
+          "hardness": 0.785,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "During Ragnarok, Freyr will be killed by a jötunn from Muspelheim, which is a realm of this phenomenon.",
+          "hardness": 0.622,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 06"
+        },
+        {
+          "text": "Surtr wields a sword of this phenomenon.",
+          "hardness": 0.436,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 06"
+        },
+        {
+          "text": "It is associated with the god Agni, and in Greek mythology, a Titan who gave this to mankind had his liver pecked out daily by an eagle.",
+          "hardness": 0.386,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Name this phenomenon, embodied by a creature that is reborn from its own ashes, the phoenix.",
+          "hardness": -0.231,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Name this warm phenomenon that Prometheus stole for humans.",
+          "hardness": -0.286,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 06"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "birds",
+      "answerlines": [
+        "<b><u>bird</u></b>s [or <b><u>Aves</u></b>; accept <b><u>woodpecker</u></b>s on the first clue; accpet <b><u>crows</u></b> or <b><u>ravens</u></b> or <b><u>blackbird</u></b>s after the asterisk; accept <b><u>eagles</u></b> during the Garuda clause]",
+        "<b><u>bird</u></b>s [accept <b><u>raven</u></b>s before read; accept <b><u>crow</u></b>s; accept thunder<b><u>bird</u></b>s or <b><i><u>Wakinyan</u></i></b><i> Tanka</i> or <b><i><u>Animikii</u></i></b>]",
+        "<b><u>bird</u></b>s (accept all specific species such as <b><u>guinea fowl</u></b>, <b><u>nightingale</u></b>, <b><u>hoopoe</u></b>, <b><u>swallow</u></b>, Stymphalian <b><u>bird</u></b>s, <b><u>peacock</u></b>, <b><u>swan</u></b>, <b><u>vulture</u></b>, or <b><u>eagle</u></b>)",
+        "<b><u>bird</u></b>s [accept <b><u>Raven</u></b>s, <b><u>Hummingbird</u></b>s, <b><u>Thunderbird</u></b>s, <b><u>Crow</u></b>s]",
+        "<b><u>bird</u></b>s"
+      ],
+      "clues": [
+        {
+          "text": "After Meleager died, his sisters were so aggrieved they were transformed into these animals.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet 09"
+        },
+        {
+          "text": "Pictures of the “ba” or deceased soul in Egyptian art often resembled these.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2007 PACE NSC, Packet 04 final"
+        },
+        {
+          "text": "After Philomela sent a tapestry revealing her rape by Tereus to Procne, all three were transformed into varieties of these animals.",
+          "hardness": 1.002,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet 09"
+        },
+        {
+          "text": "In the myth of the cowherd and the weaver girl, a group of these creatures create a bridge that spans the Milky Way.",
+          "hardness": 0.893,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet Finals 1"
+        },
+        {
+          "text": "In the Ramayana, Jatayu takes the form of one of these animals.",
+          "hardness": 0.716,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet Finals 1"
+        },
+        {
+          "text": "A common story in the Pacific Northwest tells of a conflict which results in areas being unable to grow trees fought between a whale and one of these animals named after Thunder.",
+          "hardness": 0.599,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 8"
+        },
+        {
+          "text": "Zeus seduced Leda in the guise of one of these animals, and as punishment, Prometheus was chained to a rock and had his liver repeatedly eaten by one of these animals.",
+          "hardness": 0.414,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet 09"
+        },
+        {
+          "text": "Hou Yi shoots down nine of these animals that took the form of suns.",
+          "hardness": 0.207,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet Finals 1"
+        },
+        {
+          "text": "Name this class of animals which makes up half of a harpy and includes the phoenix.",
+          "hardness": -0.249,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2013 BHSAT, Packet 02"
+        },
+        {
+          "text": "The phoenix is a mythological example of what animal?",
+          "hardness": -0.297,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2023 HFT, Packet Finals 1"
+        }
+      ]
+    }
+  }
+}
