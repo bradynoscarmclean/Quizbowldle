@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-26",
+  "category": "Geography",
+  "tiers": {
+    "easy": {
+      "answer": "Black Sea",
+      "answerlines": [
+        "<b><u>Black</u></b> Sea",
+        "<b><u>Black Sea</u></b>",
+        "<b><u> Black</u></b> Sea"
+      ],
+      "clues": [
+        {
+          "text": "In ancient times, the southern shore of this sea was split between Pontus, Paphlagonia, and Bithynia.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2015 SCOP Novice 6, Packet 02"
+        },
+        {
+          "text": "The Empire of Trebizond was centered around this body of water that is north of the Pontic Alps.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 12"
+        },
+        {
+          "text": "This body of water connects to the Sea of Marmara through the Bosphorus, right next to the city of Istanbul.",
+          "hardness": 0.978,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 1"
+        },
+        {
+          "text": "The Golden Horn is located where this sea connects to the Sea of Marmara via the Bosphorus Strait.",
+          "hardness": 0.956,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 12"
+        },
+        {
+          "text": "The Strait of Kerch connects it to the oil-rich Sea of Azov, surrounding a peninsula home to Yalta and Sevastopol.",
+          "hardness": 0.846,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2015 SCOP Novice 6, Packet 02"
+        },
+        {
+          "text": "Important cities on this body of water include Sevastopol, Yalta, Odessa, and Istanbul.",
+          "hardness": 0.596,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2009 Fall Novice Tournament, Packet 06"
+        },
+        {
+          "text": "The Dniester, Dnieper, and Danube Rivers flow into the west shores of this sea.",
+          "hardness": 0.55,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2015 SCOP Novice 6, Packet 02"
+        },
+        {
+          "text": "The countries of Georgia and Ukraine are situated on this body of water, and Turkey has a northern coastline on it.",
+          "hardness": 0.381,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 12"
+        },
+        {
+          "text": "Located west of Russia, south of Ukraine and north of Turkey, name this colorful inland sea.",
+          "hardness": -0.027,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2009 Fall Novice Tournament, Packet 06"
+        },
+        {
+          "text": "Name this colorfully-named body of water in Eastern Europe.",
+          "hardness": -0.25,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 12"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "New Mexico",
+      "answerlines": [
+        "<b><u>New Mexico</u></b> [or <b><u>NM</u></b>]",
+        "<b><u>New Mexico</u></b> [or <b><u>Nuevo México</u></b>]",
+        "<b><u>New Mexico</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "This modern-day state’s Hawikuh settlement was mistaken for Cibola, the legendary site of seven cities of gold.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 03"
+        },
+        {
+          "text": "A national park in this state features a giant limestone chamber called the “Big Room.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 2 - MSQB Madness II"
+        },
+        {
+          "text": "Virgin Galactic spacecraft is launched from Spaceport America in this state’s city of Truth or Consequences.",
+          "hardness": 1.001,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 2 - MSQB Madness II"
+        },
+        {
+          "text": "Mary Austin and Ansel Adams produced a photobook titled after a settlement in this state home to the Tiwa people.",
+          "hardness": 0.948,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 03"
+        },
+        {
+          "text": "Jean-Baptiste Lamy’s building of this state’s Saint Francis Cathedral is fictionalized in Willa Cather’s novel Death Comes for the Archbishop.",
+          "hardness": 0.685,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 01"
+        },
+        {
+          "text": "The Zuni tribe have a reservation mainly located in this state, whose native artisans inspired an art colony at Taos.",
+          "hardness": 0.618,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 03"
+        },
+        {
+          "text": "This state’s Ghost Ranch became the home of Georgia O’Keeffe after the death of her husband.",
+          "hardness": 0.464,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 01"
+        },
+        {
+          "text": "The towns of Gallup and Taos are located in this state, whose city of Roswell is the target of UFO conspiracy theories.",
+          "hardness": 0.332,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 2 - MSQB Madness II"
+        },
+        {
+          "text": "Thick-walled adobe buildings are found in pueblos in this state, which contains the southeastern part of the Four Corners.",
+          "hardness": 0.28,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 03"
+        },
+        {
+          "text": "The oldest state capital in the U.S. is what state’s city of Santa Fe?",
+          "hardness": -0.272,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 01"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Mekong River",
+      "answerlines": [
+        "<b><u>Mekong</u></b> River",
+        "<b><u>Mekong</u></b> River [or <b><u>Lancang</u></b> River; accept <b><u>Mekong</u></b> River Commission; accept Wonders of the <b><u>Mekong</u></b>]",
+        "<b><u>Mekong</u></b> River [or <b><u>Méigōng</u></b> Hé or <b><u>Láncāng</u></b> Jiāng or <b><u>Megaung</u></b> Myit or Maenam <b><u>Khong</u></b> or Tônlé <b><u>Mékôngk</u></b> or Sông <b><u>Mê Kông</u></b> or Sông <b><u>Cửu Long</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "The Probarbus barb is one of the largest of this river’s record-setting number of unique large fish species.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2026 PACE NSC, Packet 04"
+        },
+        {
+          "text": "Colonial settlement along this river's upper course was historically impeded by the unnavigable Khone Pha Pheng (cone pah pehng) Falls.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 10"
+        },
+        {
+          "text": "In 2023, the NGO “Wonders of” this river attached an electronic tag to Boramy, a 661-pound stingray, the largest freshwater fish ever caught.",
+          "hardness": 1.096,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2026 PACE NSC, Packet 04"
+        },
+        {
+          "text": "This river’s Xayaburi (“sigh-ya-BOO-ree”) dam will include “fish elevators” to help movement of a giant catfish named for it.",
+          "hardness": 0.995,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 02"
+        },
+        {
+          "text": "The first European to find this river was Antonio de Faria, and there are floating markets on this river in Can Tho.",
+          "hardness": 0.871,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2018 James Blair Bowl, Packet 04"
+        },
+        {
+          "text": "The confluence of this river with the Ruak forms the drug-producing Golden Triangle.",
+          "hardness": 0.677,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 02"
+        },
+        {
+          "text": "This river meets the Nam Khan at the monastic city of Luang Prabang.",
+          "hardness": 0.559,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 02"
+        },
+        {
+          "text": "This river flows past the Tonlé Sap lake and through Vientiane (“vee-en-chan”) and Phnom Penh (“puh-NAHM PEN”) before meeting the South China Sea near Ho Chi Minh City.",
+          "hardness": 0.467,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2023 PACE NSC, Packet 02"
+        },
+        {
+          "text": "Name this river which forms an enormous delta in southern Vietnam.",
+          "hardness": -0.109,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2004 PACE NSC, Packet 06"
+        },
+        {
+          "text": "Name this river that flows through much of Southeast Asia.",
+          "hardness": -0.201,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 10"
+        }
+      ]
+    }
+  }
+}
