@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-27",
+  "category": "Science",
+  "tiers": {
+    "easy": {
+      "answer": "cosine",
+      "answerlines": [
+        "<b><u>cos</u></b>ine",
+        "<b><u>cos</u></b>ine [or law of <b><u>cos</u></b>ines]",
+        "<b><u>cosine</u></b>",
+        "<b><u>cosine</u></b> [do not accept or prompt on “sine”; do not accept “hyperbolic cosine”]",
+        "<b><u>cos</u></b>ine [accept <b><u>cos</u></b>ine of x, with x being any letter]"
+      ],
+      "clues": [
+        {
+          "text": "This function is squared in Malus's law and appears in a law relating the radiant intensity of Lambertian surfaces.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 04"
+        },
+        {
+          "text": "This function is used the Fourier transform of an even function, and a law named for this function provides a generalized form of the Pythagorean theorem.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 05"
+        },
+        {
+          "text": "This function’s output is 1 minus theta squared over 2 in its small angle approximation.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 05"
+        },
+        {
+          "text": "In computer science, a similarity metric named after this function can be used to find two vectors that are the most similar.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "A hyperbolic form of this function is defined for a variable x as one-half times quantity e to the x plus e to the minus x.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2011 Collaborative Middle School Tournament #2, Packet 06"
+        },
+        {
+          "text": "The Taylor series for this function begins with one minus x-squared-over-2-factorial plus x-to-the-fourth-over-four-factorial.",
+          "hardness": 0.894,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "This function names a law that is an extension of the Pythagorean theorem, and can be used to find the side lengths and angles of any triangle.",
+          "hardness": 0.686,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "This function’s derivative is negative sine, and it represents the x-coordinate in the unit circle.",
+          "hardness": 0.63,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 05"
+        },
+        {
+          "text": "Name this trigonometric function, which for a right triangle can be defined as dividing the length of the adjacent side by the length of the hypotenuse.",
+          "hardness": -0.027,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 10"
+        },
+        {
+          "text": "Name this trig function that sine is divided by to produce tangent.",
+          "hardness": -0.228,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2018 MVS RAMS, Packet 05"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "benzene",
+      "answerlines": [
+        "<b><u>benzene</u></b> [prompt on “C6H6” before mentioned]",
+        "<b><u>benzene</u></b>",
+        "<b><u>benzene</u></b> [accept <b><u>C6H6</u></b> before read]",
+        "<b><u>benzene</u></b> [prompt on <u> C6H6</u> before mentioned]",
+        "<b><u>benzene</u></b> [or <b><u>[6]annulene</u></b> or <b><u>cyclohexa-1,3,5-triene</u></b> or <b><u>1,3,5-cyclohexatriene</u></b>; prompt on <u>C6H6</u> before mention]"
+      ],
+      "clues": [
+        {
+          "text": "A form of this molecule is the precursor to aniline, and a reduction reaction transforms this compound into 1,4-cyclohexadiene.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 GSAC, Packet 04"
+        },
+        {
+          "text": "In the cumene process, this compound and propylene are converted into phenol with acetone as a byproduct.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SITH, Packet 03"
+        },
+        {
+          "text": "When this molecule undergoes a Birch reduction, it yields cyclohexadiene.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2009 GSAC, Packet 05"
+        },
+        {
+          "text": "This compound can be reacted with nitric acid and then hydrogen gas to form aniline.",
+          "hardness": 0.883,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 WHAQ, Packet 07"
+        },
+        {
+          "text": "Adding an amine (AY-meen) group to this molecule creates aniline (AN-uh-leen), while adding an OᐧH group creates phenol (FEE-nowl).",
+          "hardness": 0.792,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 Planetfall, Packet 03"
+        },
+        {
+          "text": "As a functional group, it is given the name “phenyl,” and reducing this molecule completely yields cyclohexane.",
+          "hardness": 0.618,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 05"
+        },
+        {
+          "text": "This chemical with delocalized pi electrons between its central atoms is the simplest aromatic compound.",
+          "hardness": 0.467,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 02"
+        },
+        {
+          "text": "With a structure famously described by August Kekulé, this substance’s alternating double bonds make it the simplest aromatic hydrocarbon.",
+          "hardness": 0.361,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 01"
+        },
+        {
+          "text": "This flammable petrochemical is responsible for the sweet smell of gasoline.",
+          "hardness": 0.268,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 02"
+        },
+        {
+          "text": "Name this cyclic aromatic hydrocarbon with formula Cᐧ6ᐧHᐧ6.",
+          "hardness": -0.302,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2023 Planetfall, Packet 03"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "xylem",
+      "answerlines": [
+        "<b><u>xylem</u></b>",
+        "<b><u>xylem</u> </b>",
+        "<u>Xylem</u>",
+        "<b><u>xylem</u></b> [do NOT accept or prompt on “phloem”]"
+      ],
+      "clues": [
+        {
+          "text": "The ends of this tissue are capped by scalariform plates, and it can develop in either endarch or exarch fashion.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 2 - Prelims 2"
+        },
+        {
+          "text": "One form of this tissue is formed from procambium, while a form of tylosis occurs with the occlusion of this tissue in woody plants.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 07"
+        },
+        {
+          "text": "Cells in this tissue are connected by pits which can be torus-margo shaped.",
+          "hardness": 1.035,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "This tissue can be arranged in patterns called centrarch, endarch, exarch, and mesarch.",
+          "hardness": 0.948,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 12"
+        },
+        {
+          "text": "Its primary and secondary types develop from the procambium and vascular cambium, respectively.",
+          "hardness": 0.815,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "Entry to this tissue’s endoderm is blocked by the Casparian strip.",
+          "hardness": 0.667,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 BHSAT, Packet 08"
+        },
+        {
+          "text": "Cohesion-tension theory describes how transpirational pull provides negative tension to drive ascent of this tissue’s namesake sap.",
+          "hardness": 0.556,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 BHSAT, Packet 08"
+        },
+        {
+          "text": "The Casparian strip filters out substances before they can enter this tissue.",
+          "hardness": 0.417,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 12"
+        },
+        {
+          "text": "Dead cells of this tissue form wood.",
+          "hardness": 0.221,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "Name these plant tissues that transports water and minerals, contrasted with the phloem.",
+          "hardness": -0.226,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2024 VAULT, Packet 05"
+        }
+      ]
+    }
+  }
+}
