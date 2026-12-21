@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-28",
+  "category": "Philosophy",
+  "tiers": {
+    "easy": {
+      "answer": "evil",
+      "answerlines": [
+        "<b><u>evil</u></b>",
+        "<b><u>evil</u></b> [do not accept “bad”]",
+        "<b><u>evil</u></b> [accept Beyond Good and <b><u>Evil</u></b> or the banality of <b><u>evil</u></b>]",
+        "<b><u>evil</u></b> [prompt on synonyms like “<b><u>bad</u></b>ness”]"
+      ],
+      "clues": [
+        {
+          "text": "Claudia Card responded to skepticism about this concept by claiming this concept arises from injustice.",
+          "hardness": 1.35,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 05"
+        },
+        {
+          "text": "This concept is defined in Spinoza’s Ethics as a “hindrance in the attainment” of useful things.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 11"
+        },
+        {
+          "text": "In Origins of Totalitarianism, a philosopher described this concept’s “radical” form as the loss of human freedom.",
+          "hardness": 1.182,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 05"
+        },
+        {
+          "text": "Hannah Arendt wrote a book about the banality of this concept, studying Adolf Eichmann’s trial for war crimes.",
+          "hardness": 1.01,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 11"
+        },
+        {
+          "text": "Augustine’s privation theory explains it as the absence of its counterpart.",
+          "hardness": 0.934,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 08"
+        },
+        {
+          "text": "The most famous skeptic of this concept claimed that it promotes the weak in spirit while suppressing the strong in his book On the Genealogy of Morality.",
+          "hardness": 0.847,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 05"
+        },
+        {
+          "text": "Leibniz asserted that we live in the best of all possible worlds in a work that attempts to solve its namesake problem.",
+          "hardness": 0.644,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Theodicies attempt to reconcile the existence of an omnipotent and benevolent deity with the existence of this concept.",
+          "hardness": 0.48,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Friedrich Nietzche wrote a critique of moral interpretation titled “Beyond Good and,” what opposite concept?",
+          "hardness": -0.002,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 05"
+        },
+        {
+          "text": "Name this concept, often contrasted with “good.”",
+          "hardness": -0.103,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 08"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Leviathan or The Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil",
+      "answerlines": [
+        "<b><u>Leviathan</u></b> or The Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil",
+        "<i><b><u>Leviathan</u></b></i> <i>or The Matter, Forme and Power of a Common Wealth Ecclesiasticall and Civil</i>",
+        "<i><b><u>Leviathan</u></b> or The Matter,</i> <i>Forme and Power of a Common Wealth</i> <i>Ecclesiasticall and Civil</i>"
+      ],
+      "clues": [
+        {
+          "text": "This work claims that appetite and aversion underlie all “Passions” of humans after dividing animal motion into “Vital” and “Voluntary” components.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 10"
+        },
+        {
+          "text": "This work asserts that the origin of knowledge can be traced to the influence of “external bodies.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 12"
+        },
+        {
+          "text": "One section in this work states that human action is based on the “passions,” while another divides justice into “commutative” and “distributive” types.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 04"
+        },
+        {
+          "text": "The four abuses of speech are presented in this work’s first book, which is presented like a geometric proof.",
+          "hardness": 0.994,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 12"
+        },
+        {
+          "text": "It lists judicial and law-making authority as two of the twelve principal rights of Commonwealths.",
+          "hardness": 0.904,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 10"
+        },
+        {
+          "text": "This work asserts that imagination is “nothing but decaying sense” and posits that a strong central government is needed to prevent disorder, which the author defined with the motto bellum omnium contra omnes.",
+          "hardness": 0.735,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 04"
+        },
+        {
+          "text": "Besides stating that absolute monarchy is the best of three types of government, a section titled “Of the Kingdom of Darkness” explains four causes of ignorance.",
+          "hardness": 0.589,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 10"
+        },
+        {
+          "text": "An idea central to this text is that people constantly strive to harm one another during the “war of every man against every man.”",
+          "hardness": 0.553,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 12"
+        },
+        {
+          "text": "Name this work of political philosophy which pushes for governments to be like a certain Biblical sea monster, written by Thomas Hobbes.",
+          "hardness": -0.165,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 12"
+        },
+        {
+          "text": "Name this work that favors an absolute monarchy, a work by Thomas Hobbes.",
+          "hardness": -0.247,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2011 GSAC, Packet 04"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "history",
+      "answerlines": [
+        "<b><u>history</u></b>",
+        "<b><u>history</u></b> [or philosophy of <b><u>history</u></b>; prompt on the <b><u>past</u></b>]",
+        "<b><u>history</u></b> [accept The Idea of <b><u>History</u></b> and The End of <b><u>History</u></b> and The Last Man; prompt on answers like the <u>past</u>]",
+        "<b><u>history</u></b> (accept specific fields of history; accept <b><u>historiography</u></b>)",
+        "<b><u>history</u></b> [accept the end of <b><u>history</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "One talk on this process noted that in ancient China, only “one was free.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2013 PACE NSC, Packet 14"
+        },
+        {
+          "text": "The “selectivity” of this field was criticized in an E.H. Carr book asking “What Is?”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet Finals 1"
+        },
+        {
+          "text": "Barbarism of reflection causes ricorso in an Italian theory of it presented in Vico's The New Science.",
+          "hardness": 1.142,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2013 PACE NSC, Packet 14"
+        },
+        {
+          "text": "Hegel argued that this concept is the ultimate judge of the actions of men, and wrote that Africa did not possess it until it was colonized.",
+          "hardness": 0.891,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 Prison Bowl, Packet 04"
+        },
+        {
+          "text": "One of the most notable journals in this field is based in the Bloomington campus of Indiana University and is abbreviated AHR, and the application of economics to this field is termed cliometrics.",
+          "hardness": 0.842,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet Finals 1"
+        },
+        {
+          "text": "The French Annales argued that the school focuses on the “long-term” study of this field, and Giambattista Vico’s The New Science subject of this field is cyclical.",
+          "hardness": 0.521,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2016 HFT, Packet Finals 1"
+        },
+        {
+          "text": "It’s not the dialectic, but The German Ideology introduced the materialist interpretation of this concept by Marx and Engels.",
+          "hardness": 0.413,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 09"
+        },
+        {
+          "text": "Thomas Carlyle's \"great man\" theory of this concept is opposed by academics who claim that people drive this concept forward.",
+          "hardness": 0.319,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 LHASA, Packet 08"
+        },
+        {
+          "text": "Francis Fukuyama predicted the end of what concept, which George Santayana thought people could be doomed to repeat?",
+          "hardness": -0.188,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 09"
+        },
+        {
+          "text": "Name this subject that studies past events.",
+          "hardness": -0.326,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 9"
+        }
+      ]
+    }
+  }
+}
