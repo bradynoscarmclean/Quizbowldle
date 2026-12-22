@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-29",
+  "category": "Fine Arts",
+  "tiers": {
+    "easy": {
+      "answer": "Las Meninas",
+      "answerlines": [
+        "Las <b><u>Meninas</u></b> (accept The <b><u>Maids of Honor</u></b>; accept The <b><u>Ladies-in-Waiting</u></b>)",
+        "<b><u>Las Meninas</u></b> (or <b><u>The Maids of Honor</u></b>)",
+        "Las <b><u>Meniñas</u></b> (accept The <b><u>Maids of Honor</u></b>)",
+        "<i>Las</i> <i><b><u>Meninas</u></b></i> [or <i>The</i> <i><b><u>Maids of Honour</u></b></i>; or <i>The</i> <i><b><u>Royal Family</u></b></i>]",
+        "<b><u>Las Meninas</u></b> [accept The <b><u>Maids of Honor</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "In this painting, a red cross was a late addition to the coat of a man working at an easel, who looks through the fourth wall at a king and queen who are reflected in a mirror.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 06"
+        },
+        {
+          "text": "This painting is analyzed in the preface to Michel Foucault’s The Order of Things.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2022 KICKOFF Novice, Packet 11N"
+        },
+        {
+          "text": "Juan del Mazo’s copies of two paintings by Peter Paul Rubens appear in the background of this painting.",
+          "hardness": 1.072,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2022 KICKOFF Novice, Packet 11N"
+        },
+        {
+          "text": "Two pictures hang above an open doorway, where a man in black stands.",
+          "hardness": 0.998,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 08"
+        },
+        {
+          "text": "The artist of this painting appears with a red cross on his chest while working at an easel.",
+          "hardness": 0.85,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2022 KICKOFF Novice, Packet 11N"
+        },
+        {
+          "text": "A mastiff is nudged by one of the two dwarves on the right of this painting, in which two servants in wide skirts attend a young, white-clothed princess.",
+          "hardness": 0.713,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 06"
+        },
+        {
+          "text": "The central figure stands near a dwarf, whose foot is on a sleeping dog.",
+          "hardness": 0.535,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 08"
+        },
+        {
+          "text": "The artist of this painting depicts himself next to an easel on the left of this painting.",
+          "hardness": 0.468,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet Replacement"
+        },
+        {
+          "text": "The daughter of Philip IV of Spain is depicted in what Diego Vel´azquez painting of the Infanta Margarita?",
+          "hardness": -0.033,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 06"
+        },
+        {
+          "text": "Name this Diego Velazquez painting depicting the Infanta Margarita and her title servants.",
+          "hardness": -0.154,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet Replacement"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Igor Stravinsky",
+      "answerlines": [
+        "Igor <b><u>Stravinsky</u></b> [or Igor Fyodorovich <b><u>Stravinsky</u></b>]",
+        "Igor <b><u>Stravinsky</u></b>",
+        "Igor <b><u>Stravinsky</u></b> [or Igor Fyodorvich <b><u>Stravinsky</u></b>] (the first like clues <i>Petrushka</i>)"
+      ],
+      "clues": [
+        {
+          "text": "In a ballet by this composer, C major and F sharp major triads portray the title character, who is killed by the Moor.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 MSQB Madness, Packet Packet 2 - MSQB Madness II"
+        },
+        {
+          "text": "One work by this composer begins with a solo melody of long C, followed by sixteenth notes B, G, E, B, then a long A. One work by this composer includes a 7/4 Finale that follows a solo bassoon Berceuse (“bear-seews”).",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 KICKOFF, Packet 01"
+        },
+        {
+          "text": "In a ballet by this composer, syncopated woodwinds play the phrase “B, C, A, B, C-A,” the last notes of which are picked up by tubas.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 SHOW-ME, Packet 14"
+        },
+        {
+          "text": "This composer of The Soldier’s Tale omitted violins and clarinets from a choral symphony he wrote for the Boston Symphony Orchestra’s 50th anniversary.",
+          "hardness": 0.981,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 02"
+        },
+        {
+          "text": "The Soldier’s Tale was produced during this composer’s neoclassical period, during which he also createdSymphony of Psalms.",
+          "hardness": 0.846,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 WHAQ, Packet 03"
+        },
+        {
+          "text": "This composer portrayed the title character of another ballet using two simultaneous major triads a tritone apart.",
+          "hardness": 0.681,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 LOGIC, Packet 13"
+        },
+        {
+          "text": "This composer of the Symphony of Psalms wrote a ballet in which the sorcerer Koschei (“kuh-SHAY”) is put to sleep by the “Infernal Dance” of the title creature.",
+          "hardness": 0.598,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 02"
+        },
+        {
+          "text": "This composer wrote two acts titled “The Adoration of the Earth” and “The Sacrifice” for a ballet that begins with a bassoon playing way too high for its own good.",
+          "hardness": 0.419,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 06"
+        },
+        {
+          "text": "A riot erupted at the 1913 Paris premiere of a work by this composer whose two sections are “The Adoration of the Earth” and “The Sacrifice.”",
+          "hardness": 0.347,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 02"
+        },
+        {
+          "text": "Name this composer of The Firebird, and a piece that induced riots on premiere, The Rite of Spring.",
+          "hardness": -0.228,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 06"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Marc Chagall",
+      "answerlines": [
+        "Marc <b><u>Chagall</u></b>",
+        "Marc <b><u>Chagall</u></b> [accept Moishe <b><u>Shagal</u></b>]",
+        "Marc <b><u>Chagall</u></b> (shuh-GALL) [or Marc Zakharovich <b><u>Chagall</u></b>; or Moishe <b><u>Shagal</u></b>] (The two unnamed paintings are <i>Bella with White Color</i> and <i>White Crucifixion</i>.)"
+      ],
+      "clues": [
+        {
+          "text": "Though he is not Pablo Picasso, this man's later career saw him produce many lithographs inspired by the circus.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 24 Tie Breaker III"
+        },
+        {
+          "text": "This artist traveled to Palestine to complete a series of etchings based on the Old Testament commissioned by Ambroise Vollard.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 04"
+        },
+        {
+          "text": "A man plays a violin while sitting on a large chicken as two people float by in his The Marriage on the Eiffel Tower.",
+          "hardness": 1.11,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 8"
+        },
+        {
+          "text": "In another work, this artist included depictions of the persecution of Jews around the central figure, who wears a prayer shawl.",
+          "hardness": 1.001,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Scottie, Packet 01"
+        },
+        {
+          "text": "The title woman looms over a forest-like landscape in his Bella with White Collar and he designed stained glass windows for the Metz Cathedral.",
+          "hardness": 0.829,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 02 REVISED"
+        },
+        {
+          "text": "This artist showed the Eiffel Tower in the background of a self-portrait depicting him with “Seven Fingers,” and a synagogue burns in the background of his White Crucifixion.",
+          "hardness": 0.724,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2017 HFT, Packet 03"
+        },
+        {
+          "text": "He painted over the words “Ich bin Jude” and included Nazi soldiers in a 1938 painting where a menorah rests under the feet of Jesus, his White Crucifixion.",
+          "hardness": 0.592,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 8"
+        },
+        {
+          "text": "In another painting by this artist, a row of colorful houses end with a yellow church, while a milkmaid appears on the cheek of a goat whose eyes are locked with a green man.",
+          "hardness": 0.478,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Glasgow Scottie, Packet 06"
+        },
+        {
+          "text": "A man with a scythe and an upside-down violinist feature in another painting, which is dominated by a sheep’s face and a green human face.",
+          "hardness": 0.406,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 02 REVISED"
+        },
+        {
+          "text": "Name this Russian-born Jewish artist of I and the Village.",
+          "hardness": -0.196,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 8"
+        }
+      ]
+    }
+  }
+}
