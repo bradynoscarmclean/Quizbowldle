@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-30",
+  "category": "Social Science",
+  "tiers": {
+    "easy": {
+      "answer": "personality",
+      "answerlines": [
+        "<u>personality</u>",
+        "<b><u>personality</u></b>",
+        "<b><u>personality</u></b> [or borderline <b><u>personality</u></b> disorder; or “<b><u>personality</u></b> writ large”]"
+      ],
+      "clues": [
+        {
+          "text": "Raymond Cattell found 16 factors that determine this concept, which the University of Minnesota measured with a “multiphasic inventory.”",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 07"
+        },
+        {
+          "text": "Gordon Allport attempted to quantify this concept by classifying 4500 adjectives into types of influences on this concept.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 01"
+        },
+        {
+          "text": "Raymond Cattell divided it into 16 primary traits that could be measured.",
+          "hardness": 1.095,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 02"
+        },
+        {
+          "text": "INTJ and ESPF are opposite “types” of this thing, according to a doubly-eponymous indicator of this concept.",
+          "hardness": 1.035,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 01"
+        },
+        {
+          "text": "The MMPI is a standard test on adults to determine this quality, and inkblots are used to projectively measure it it during the Rorschach Test.",
+          "hardness": 0.945,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 02"
+        },
+        {
+          "text": "One test classifies this concept into dichotomies such as intuitive or sensing and perception or judging, while another asks subjects to describe asymmetric inkblots.",
+          "hardness": 0.591,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 07"
+        },
+        {
+          "text": "Tests for it often include categories like “neuroticism” and “introversion.”",
+          "hardness": 0.501,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 02"
+        },
+        {
+          "text": "Ruth Benedict called culture “this concept writ large.”",
+          "hardness": 0.432,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 01"
+        },
+        {
+          "text": "“Type A” and “Type B” can describe what patterns of belief and behavior that make humans individuals?",
+          "hardness": -0.064,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 02"
+        },
+        {
+          "text": "The Myers-Briggs and Rorschach test measure what generalization of an individual’s behavior?",
+          "hardness": -0.11,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 07"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Laffer curve",
+      "answerlines": [
+        "<b><u>Laffer</u></b> curve",
+        "<b><u>Laffer</u></b> Curve",
+        "<b><u>Laffer Curve</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "This concept traces its roots to the writings of 14th-century philosopher Ibn Khaldun.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 GLRAC, Packet 4"
+        },
+        {
+          "text": "This economic concept was first rigorously defined by ibn Khaldun, although its use in recent years was probably inspired more by the fiscal theories of Andrew Mellon.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 RMBCT, Packet 07"
+        },
+        {
+          "text": "Hauser’s law is often used as supporting evidence for advocates of this diagram, whose name was coined by the author of The Way the World Works.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 BATE, Packet 10"
+        },
+        {
+          "text": "This model was discussed in the book The Way the World Works, a work by the coiner of its name, Jude Wanniski, and it is associated with a school of thought advocated by Robert Mundell called supply-side economics.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2009 GSAC, Packet Tiebreaker Round"
+        },
+        {
+          "text": "This concept was first made popular during a meeting with Dick Cheney and Donald Rumsfeld, where its supply-side proponent sketched it on a napkin.",
+          "hardness": 0.728,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 RMBCT, Packet 07"
+        },
+        {
+          "text": "This concept was popularized after it was drawn on a napkin during a meeting in 1974 by its namesake author.",
+          "hardness": 0.594,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 GLRAC, Packet 4"
+        },
+        {
+          "text": "This graph typically takes the form of a negatively sloped parabola and was cited as evidence by advocates of supply side economics.",
+          "hardness": 0.508,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 BATE, Packet 10"
+        },
+        {
+          "text": "It holds that at both zero percent and one hundred percent taxation, the government would make zero revenue and is often used by conservative policymakers to justify tax cuts.",
+          "hardness": 0.482,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 RMBCT, Packet 07"
+        },
+        {
+          "text": "At its extremes, it shows that 0 and 100 percent tax rates are equally inefficient.",
+          "hardness": 0.308,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 BATE, Packet 10"
+        },
+        {
+          "text": "Name this economic concept that illustrates the relationship between tax rates and government revenue.",
+          "hardness": -0.209,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 GLRAC, Packet 4"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Jean Piaget",
+      "answerlines": [
+        "Jean <b><u>Piaget</u></b>",
+        "Jean <b><u>Piaget</u> </b>",
+        "Jean <b><u>Piaget</u></b> (pyah-ZHEY)",
+        "Jean <b><u>Piaget</u></b> (“pya-ZHEY”)"
+      ],
+      "clues": [
+        {
+          "text": "This theorist distinguished primary, secondary, and tertiary circular reactions from reflexes.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 17 - TB 1"
+        },
+        {
+          "text": "According to this psychologist, magical beliefs are most commonly formed prior to the elimination of egocentrism and adoption of sociocentrism.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 CREEK, Packet 10"
+        },
+        {
+          "text": "This thinker disagreed with Lev Vgotsky on whether or not humans eventually transitioned to “inner speech.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 2"
+        },
+        {
+          "text": "Barbel Inhelder and this psychologist studied the prevalence of egocentrism through an experiment in which subjects were asked to reconstruct a model of three mountains.",
+          "hardness": 1.021,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 2"
+        },
+        {
+          "text": "This person noted that morals are created from peer interactions as they move from egocentric to sociocentric modes of thought in his book The Moral Judgement of the Child.",
+          "hardness": 0.893,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 13"
+        },
+        {
+          "text": "This man coined the terms “assimilation” and “accommodation” to explain how people incorporate information into schemata, or clusters of concepts.",
+          "hardness": 0.708,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 HERMES, Packet 08"
+        },
+        {
+          "text": "His most famous model includes understanding of conservation years after grasping that things which disappear from view have object permanence.",
+          "hardness": 0.534,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2011 PACE NSC, Packet 17 - TB 1"
+        },
+        {
+          "text": "One demonstration of this psychologist’s most famous model involves asking an infant to determine whether a tall and thin glass or a short and wide glass contains more water.",
+          "hardness": 0.481,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 2"
+        },
+        {
+          "text": "Inspiring the creation of open education name this Swiss psychologist that proposed a four stage theory for children’s cognitive thinking.",
+          "hardness": -0.033,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 13"
+        },
+        {
+          "text": "Pre·operational and sensori·motor are two of the stages in the theory of cognitive development of what Swiss psychologist?",
+          "hardness": -0.185,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2009 Prison Bowl, Packet 07"
+        }
+      ]
+    }
+  }
+}
