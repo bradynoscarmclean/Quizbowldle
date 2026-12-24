@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-31",
+  "category": "Literature",
+  "tiers": {
+    "easy": {
+      "answer": "Dracula",
+      "answerlines": [
+        "<i><b><u> Dracula</u></b></i>",
+        "<b><u>Dracula</u></b>",
+        "Dracula"
+      ],
+      "clues": [
+        {
+          "text": "A journal in this novel speculates that a chapel in Carfax received boxes of dirt from the Demeter, a ship whose crew disappeared at the hands of a wolf-like creature.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 10"
+        },
+        {
+          "text": "At the beginning of this novel, the captain of the Demeter writes about the disappearance of the entire crew and seeing a large dog-like creature.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 SCOP MS 7, Packet 4"
+        },
+        {
+          "text": "One character in this novel is described by children as a “bloofer lady” and is engaged to a man who later becomes Lord Godalming.",
+          "hardness": 1.118,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 SCOP Novice 3, Packet R"
+        },
+        {
+          "text": "In this novel, Lord Godalming courts Lucy, who eventually succumbs to the title character.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 07"
+        },
+        {
+          "text": "Mina’s visit to her friend Lucy is interrupted when a ship runs aground in this novel.",
+          "hardness": 0.783,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2012 Collaborative Middle School Tournament #3, Packet 07"
+        },
+        {
+          "text": "A professor in this novel packs a paste of communion wafers around the door of Lucy Westenra’s tomb and in the boxes of earth that the title character transports to England from Transylvania.",
+          "hardness": 0.724,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SCOP MS 11, Packet Replacements"
+        },
+        {
+          "text": "The Texan, Quincy, is killed while stabbing the antagonist in the heart.",
+          "hardness": 0.669,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 SCOP Novice 3, Packet R"
+        },
+        {
+          "text": "Jonathan Harker visits a castle in the Carpathians owned by the title character of this novel, who is hunted by Abraham Van Helsing.",
+          "hardness": 0.433,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 09"
+        },
+        {
+          "text": "This begins the plot of what novel in which the titular character is pursued and killed by a team led by Professor Van Helsing, a work of Bram Stoker?",
+          "hardness": -0.02,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2011 Fall Kickoff Tournament (FKT), Packet Extra Packet 1"
+        },
+        {
+          "text": "Name this novel by Bram Stoker about a Transylvanian vampire.",
+          "hardness": -0.204,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2017 SCOP MS 7, Packet 4"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Sylvia Plath",
+      "answerlines": [
+        "Sylvia <b><u>Plath</u></b>",
+        "Sylvia <b><u>Plath</u></b> [or Victoria <b><u>Lucas</u></b>]",
+        "Sylvia <b><u>Plath</u></b> (The second line clues “Ariel.”)"
+      ],
+      "clues": [
+        {
+          "text": "This author wrote that “I am aware of my heart: it opens and closes” in a poem titled for flowers in a hospital recovery room.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 IQBT Regular Season Set #3, Packet 09"
+        },
+        {
+          "text": "A poem by this author attests, “I have lived like a foot/For thirty years, poor and white/Barely daring to breathe or Achoo.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BISB, Packet 03"
+        },
+        {
+          "text": "This author wrote that “Perfection is terrible, it cannot have children” in one poem, while another describes skin “bright as a Nazi lampshade.”",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 LIST, Packet 10"
+        },
+        {
+          "text": "In a poem by this author, the speaker addresses a figure with a “brute heart” who has “a cleft in chin instead of foot.”",
+          "hardness": 0.964,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 06"
+        },
+        {
+          "text": "One author included this poet as the subject of his Birthday Letters.",
+          "hardness": 0.854,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 GSAC, Packet 10"
+        },
+        {
+          "text": "Her only short story collection, Johnny Panic and the Bible of Dreams, was published posthumously, and one of her poems contains the lines “I am nobody; I have nothing to do with explosions”.",
+          "hardness": 0.822,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 DCCAT, Packet 01"
+        },
+        {
+          "text": "This author of “The Colossus” claims to “eat men like air” in one work, while in another, the speaker describes “a man in black with a Meinkampf look” before declaring “you bastard, I’m through.”",
+          "hardness": 0.58,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 10"
+        },
+        {
+          "text": "This author commands that “you do not do, you do not do” of a “bastard” with a “fat black heart” in one poem.",
+          "hardness": 0.369,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SITH, Packet 03"
+        },
+        {
+          "text": "This author of “Lady Lazarus” and “Daddy” created a character who interns at the Ladies’ Day magazine in New York City, Esther Greenwood.",
+          "hardness": 0.282,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 GSAC, Packet 10"
+        },
+        {
+          "text": "Name this author who depicted Esther Greenwood in The Bell Jar and wrote the poem “Daddy.”",
+          "hardness": -0.243,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2021 CALISTO 2, Packet 06"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Federico Garcia Lorca",
+      "answerlines": [
+        "Federico <b><u>Garcia Lorca</u></b> [prompt on partial; poems are \"City That Does Not Sleep,\" \"Lament for Ignacio Sanchez Mejias,\" \"Romance Sonambulo\" in order ]",
+        "Federico Garcia <b><u>Lorca</u></b> (accept <b><u>Garcia Lorca</u></b>)",
+        "Federico Garcia <b><u>Lorca</u></b>",
+        "Federico <b><u>Garcia Lorca</u></b> [prompt on partial answer]",
+        "Federico García <b><u>Lorca</u></b> [or Federico del Sagrado Corazón de Jesús García <b><u>Lorca</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "One of this author’s works begins “In the sky there is nobody asleep.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "The speaker of a poem by this author shouts “Careful!” three times after claiming “Life is not a dream.\"",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 SCALE, Packet 06"
+        },
+        {
+          "text": "This poet described a boy as “brown as a green moon” who holds a “willow rod,” in a poem about “The Taking of Little Tony” on the highway.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 BHSAT, Packet 02"
+        },
+        {
+          "text": "This writer’s experiences on the Cuban gay scene led him to write The Public.",
+          "hardness": 1.023,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2022 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "One of this author's poems repeatedly uses the same color to describe \"flesh,\" \"hair,\" \"wind,\" and \"branches.\"",
+          "hardness": 0.958,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 20 - TB B"
+        },
+        {
+          "text": "This author of The Butterfly's Evil Spell wrote a play whose title character declares that her daughter Adela died a virgin despite Adela's liasons with Pepe.",
+          "hardness": 0.727,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 11"
+        },
+        {
+          "text": "He wrote about Adela, who attempts to elope with her sister Angustias’s fiance and escape from her four sisters in a play whose speaking roles are all female.",
+          "hardness": 0.581,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2014 BHSAT, Packet 01"
+        },
+        {
+          "text": "In one of his plays, the title woman wipes makeup off her daughter’s face after ordering her to wear clothes of mourning, and in another, the Groom and Leonardo Felix kill each other in a forest.",
+          "hardness": 0.543,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2019 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "Leonardo Felix and the Groom kill each other in the first play in this writer’s Rural Trilogy, which he completed just before his assassination in the Spanish Civil War.",
+          "hardness": 0.404,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2022 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "What Spanish author's \"Rural Trilogy\" includes Blood Wedding?",
+          "hardness": -0.194,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 20 - TB B"
+        }
+      ]
+    }
+  }
+}
