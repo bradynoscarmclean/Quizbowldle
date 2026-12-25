@@ -1,0 +1,279 @@
+{
+  "date": "2027-01-01",
+  "category": "Religion",
+  "tiers": {
+    "easy": {
+      "answer": "Baha'i Faith",
+      "answerlines": [
+        "<b><u>Bahá’i</u></b> Faith",
+        "<b><u>Baha’i</u></b> Faith (accept <b><u>Bahai</u></b>sm)",
+        "<b><u>Baha’i</u></b> Faith [or <b><u>Bahaiism</u></b>]",
+        "<u>Baha’i</u> Faith (or <u>Bahaism</u>)"
+      ],
+      "clues": [
+        {
+          "text": "This religion’s Kitab-i-Iqan relates this religion’s teachings to both Islam and Christianity, and is better known as the Book of Certitude.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 09"
+        },
+        {
+          "text": "The founder of this religion spend over a decade imprisoned in Acre.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 11"
+        },
+        {
+          "text": "This religion’s Hands of the Cause led its Ten Year Crusade, and its Covenant-Breakers are excommunicated members.",
+          "hardness": 1.113,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 11"
+        },
+        {
+          "text": "This religion’s founder wrote a text which included a final section describing a place “of True Poverty and Absolute Nothingness”; that text is entitled The Seven Valleys.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 11 - USE FOR FINAL IF POSSIBLE"
+        },
+        {
+          "text": "Shoghi Effendi was Guardian of this religion in the twentieth century.",
+          "hardness": 0.921,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 09"
+        },
+        {
+          "text": "Practitioners of this religion adhere to a calendar featuring nineteen day months and notable locations of this religion include the Lotus Temple in Delhi and the Universal House of Justice in Haifa, Israel.",
+          "hardness": 0.81,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 11 - USE FOR FINAL IF POSSIBLE"
+        },
+        {
+          "text": "The Seven Valleys and the Book of Certitude are books of this religion, whose followers fast for a 19-day month.",
+          "hardness": 0.736,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 11"
+        },
+        {
+          "text": "This religion believes in the unity of all faiths, and its Manifestations of God include Zoroaster, Krishna, Christ, Mohammad, and the Bab.",
+          "hardness": 0.585,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2011 SCOP Novice 2, Packet 09"
+        },
+        {
+          "text": "Buddha, Jesus, Muhammad, and the Bab are manifestations of God according to this religion.",
+          "hardness": 0.504,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 11"
+        },
+        {
+          "text": "Preaching the central idea of the many manifestations of God, this religion’s main text is the Book of Certitude.",
+          "hardness": 0.459,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 11 - USE FOR FINAL IF POSSIBLE"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Book of Genesis",
+      "answerlines": [
+        "Book of <b><u>Genesis</u></b>",
+        "Book of <b><u>Genesis</u></b> [prompt on <u>Bible</u> before \"biblical\"]",
+        "Book of <b><u>Genesis</u></b> (I guess prompt on the <u>Bible</u> until mention)"
+      ],
+      "clues": [
+        {
+          "text": "One woman in this book is seduced by Abimelech, the king of Gerar, but escapes by pretending to be her husband’s sister.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 MSQB Madness, Packet 2"
+        },
+        {
+          "text": "One man in this book weds the maids Bilhah and Zilpah because his other two wives are infertile.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 GSAC, Packet 06"
+        },
+        {
+          "text": "In one part of this work, an all-day wrestling match is won only when a divine participant magically cuts his opponent’s thigh sinews.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 01"
+        },
+        {
+          "text": "This book, which is called Bereshit (\"Bear-a-sheet\") in Hebrew, sees a man obtain his twin brother’s birthright by dressing in furs.",
+          "hardness": 0.97,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 MSQB Madness, Packet 2"
+        },
+        {
+          "text": "A character in this book is unable to find one righteous man, leading to the destruction of Sodom and Gomorrah, as well as the wife of Lot being turned into a pillar of salt.",
+          "hardness": 0.725,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 GSAC, Packet 06"
+        },
+        {
+          "text": "This book is the first to mention Shem, Japheth, and Ham, the sons of a man who is brought an olive branch by a dove.",
+          "hardness": 0.604,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 Prison Bowl, Packet 07"
+        },
+        {
+          "text": "A cherubim and a flaming sword guard a location in this book, whose first chapter repeats the phrase “God saw that it was good,” while its second describes two people eating from the Tree of the Knowledge of Good and Evil.",
+          "hardness": 0.468,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        },
+        {
+          "text": "The first verse of this book’s first chapter states that “In the beginning God created the heaven and the earth” before describing Adam and Eve in the Garden of Eden.",
+          "hardness": 0.396,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 Prison Bowl, Packet 07"
+        },
+        {
+          "text": "Seth is born in this book after God curses Cain for murdering Abel.",
+          "hardness": 0.365,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2025 SQUIRREL, Packet 04"
+        },
+        {
+          "text": "Name this first book of the Bible that includes the Creation narrative.",
+          "hardness": -0.27,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Holi",
+      "answerlines": [
+        "<b><u>Holi</u></b> [accept <b><u>Phagwah</u></b>, <b><u>Dol Jatra</u></b>, <b><u>Basanta Utsav</u></b>, or <b><u>Dhuli</u><u>Vandan</u></b>a]",
+        "<b><u>Holi</u></b>",
+        "<b><u>Holi</u></b> [accept <b><u>Phagwah</u></b>]",
+        "<b><u>Holi</u></b> [accept <b><u>Holika Dahan</u></b>; prompt on <u>Festival of Love</u> or <u>Festival of Spring</u> or <u>Festival of Colors</u> or <u>Festival of Equality</u>; reject \"Holika\" alone]",
+        "<b><u>Holi</u></b> [or <b><u>Dolyatra</u></b>; or <b><u>Basanta Utsav</u></b>; or <b><u>Dhuli Vandana</u></b>; or <b><u>Dhulhendi</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "Note to moderator: read the answerline carefully.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2025 PACE NSC, Packet 11"
+        },
+        {
+          "text": "In some places, men celebrate this holiday by making human pyramids in an attempt to reach a pot of butter.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 BHSAT, Packet 04"
+        },
+        {
+          "text": "It’s not in the summer, but in one form of celebration during this holiday, people form human pyramids to reach and break a pot of butter.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "Among the legends associated with this holiday are the murder of a she-demon with poisonous breast milk and the love between Rati and Kama.",
+          "hardness": 0.939,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "The main event of this holiday occurs on a full moon during the month of Phalguna.",
+          "hardness": 0.7,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 6"
+        },
+        {
+          "text": "This holiday recalls how a demon king, immune to both astra and shastra, was killed by the claws of the half-lion Narasimha. Bonfires set on the eve of this holiday commemorate the saving of the demon king’s son, Prahlad.",
+          "hardness": 0.621,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 BHSAT, Packet 04"
+        },
+        {
+          "text": "Prahlada survived on a pyre while this holiday’s namesake demoness burned to death due to her devotion to Vishnu.",
+          "hardness": 0.529,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 12"
+        },
+        {
+          "text": "Vishnu's avatar Krishna plays pranks on the gopis, who react by throwing abir, this holiday’s famed colored powder.",
+          "hardness": 0.353,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 12"
+        },
+        {
+          "text": "During this holiday, one might find people filling water balloons and water guns with pigments and attempting to spray each other.",
+          "hardness": 0.291,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 6"
+        },
+        {
+          "text": "Name this spring festival of Hinduism.",
+          "hardness": -0.221,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2010 PACE NSC, Packet 12"
+        }
+      ]
+    }
+  }
+}
