@@ -1,0 +1,280 @@
+{
+  "date": "2027-01-02",
+  "category": "Mythology",
+  "tiers": {
+    "easy": {
+      "answer": "Achilles",
+      "answerlines": [
+        "<b><u>Achilles</u></b>",
+        "<b><u>Achilles</u></b> [accept <b><u>Achilleus</u></b>]",
+        "<b><u>Achilles</u></b> (accept <b><u>Achilleus</u></b>)"
+      ],
+      "clues": [
+        {
+          "text": "An invocation to sing of this character's \"rage\" opens one work.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 SCOP Novice, Packet 04"
+        },
+        {
+          "text": "This man was hid in the court of Lycomedes, where he had an affair with Deidamia that resulted in the birth of Neoptolemus.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 10"
+        },
+        {
+          "text": "The parents of this hero were Thetis and Peleus.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2015 SAGES, Packet 01"
+        },
+        {
+          "text": "He grew angry after his intended concubine, Briseis was stolen by Agamemnon.",
+          "hardness": 0.94,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 05"
+        },
+        {
+          "text": "During the Trojan War, this hero was eventually shot by Paris.",
+          "hardness": 0.831,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2015 SAGES, Packet 01"
+        },
+        {
+          "text": "Agamemnon took Briseis (BRY-see-iss) from this figure, which caused him to refuse Agamemnon’s commands to fight until his friend, Patroclus, died.",
+          "hardness": 0.707,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2011 Collaborative Middle School Tournament #2, Packet 07"
+        },
+        {
+          "text": "This son of Peleus avenged his friend Patroclus by killing Hector and dragging his mutilated corpse around.",
+          "hardness": 0.586,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 05"
+        },
+        {
+          "text": "As revenge for that death, this hero killed Hector.",
+          "hardness": 0.353,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2011 Collaborative Middle School Tournament #2, Packet 07"
+        },
+        {
+          "text": "Paris killed what enemy of Hector, a Greek warrior with a weak heel?",
+          "hardness": -0.121,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 10"
+        },
+        {
+          "text": "Name this mighty Greek soldier who fought in the Trojan War.",
+          "hardness": -0.234,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 05"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Jason",
+      "answerlines": [
+        "<b><u>Jason</u></b>",
+        "<b><u>Jason</u></b> [or <b><u>Iason</u></b>]",
+        "<b><u>Jason</u></b> [or <b><u>Iásōn</u></b>]",
+        "<b><u>Jason</u></b> [or <b><u>Iasion</u></b>]",
+        "<b><u>Jason</u></b> [accept <b><u>Easun</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This mythological figure is sometimes believed to have founded Ljubljana, the capital of Slovenia, after slaying a dragon there on his way home from his most famous quest.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 LIST, Packet 09"
+        },
+        {
+          "text": "This legendary founder of the city of Ljubljana in Slovenia was sent to be raised by Chiron after this man’s father Iolcus was killed.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 11"
+        },
+        {
+          "text": "This man’s two children were killed in Corinth after his bride Glauke was also killed.",
+          "hardness": 0.979,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BASK, Packet 05"
+        },
+        {
+          "text": "This man led an expedition which was guided by a prophetic piece of wood taken from Zeus’s grove at Dodona.",
+          "hardness": 0.84,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 BASK, Packet 05"
+        },
+        {
+          "text": "Hercules left this man’s side after Hylas drowned, and this man fell in love with the daughter of Aeetes, who helped him deal with the Khalkotauroi and men who sprung up from dragon’s teeth.",
+          "hardness": 0.758,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 LIST, Packet 09"
+        },
+        {
+          "text": "This man was tasked with plowing a field with fire-breathing oxen, and, while he's not Cadmus, an army of warriors sprouted after this man sowed the teeth of a dragon into a field.",
+          "hardness": 0.639,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2015 VTACO, Packet 06"
+        },
+        {
+          "text": "This man murdered Apsyrtus and was absolved of that crime by Circe.",
+          "hardness": 0.551,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 12"
+        },
+        {
+          "text": "In Colchis (“KOL-kiss”), this figure retrieved an object hanging from a tree next to a dragon put to sleep by his wife Medea.",
+          "hardness": 0.421,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 Satellite, Packet 11"
+        },
+        {
+          "text": "Aeëtes had him plow a field with fire-breathing oxen and sow that field with dragon teeth, which he succeeded in doing with help from Medea.",
+          "hardness": 0.33,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 BELLOCO, Packet 12"
+        },
+        {
+          "text": "Name this Greek hero who commanded the Argo and retrieved the Golden Fleece.",
+          "hardness": -0.256,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2015 BASK, Packet 05"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Mahabharata",
+      "answerlines": [
+        "<i><b><u>Mahabharata</u></b></i> [or <i><b><u>Mahabharat</u></b></i> or <i><b><u>Mahabharatam</u></b></i>]",
+        "<i><b><u>Mahabharat</u></b>a</i>[or<i><b><u>Mahabharat</u></b>am</i>; prompt on<i><u>BhagavadGita</u></i>or<i><u>Gita</u></i>before read.]<b>",
+        "<b><u>Mahabharata</u></b> [do not accept or prompt on “Bhagavad Gita” as no clue references it]",
+        "the <i><b><u>Mahabharata</u></b></i> [do not accept or prompt on “Bhagavad Gita”]",
+        "<b><u>Mahabharata</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "A queen in this literary work chooses to wear a blindfold in order to empathize with the suffering of her blind husband.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 05"
+        },
+        {
+          "text": "In this work, a king ascends to heaven after being visited by deities disguised as a pigeon and a hawk.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Scottie, Packet 02"
+        },
+        {
+          "text": "It’s not the Bible, but when a sun god in this work blesses a girl with a child, she abandons the boy on a basket in a river out of shame at her teenage pregnancy.",
+          "hardness": 1.085,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 05"
+        },
+        {
+          "text": "Near the end of this poem, a stray dog joins a family that is climbing a mountain to heaven.",
+          "hardness": 0.959,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2021 PACE NSC, Packet 11 - TB 2"
+        },
+        {
+          "text": "The clothes of another woman in this work magically grow longer as a villainous king tries to disrobe her in court after she is wagered in a game of dice.",
+          "hardness": 0.712,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 05"
+        },
+        {
+          "text": "In this work, Sanjayaadvises a king whose son cheats away a kingdom from hiscousin with a rigged game of dice.",
+          "hardness": 0.574,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2025 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "In this text, the archery teacher Dronacharya is killed after a hero who never lied bluffed that his son was dead.",
+          "hardness": 0.45,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 2"
+        },
+        {
+          "text": "In this text, the Vishnu Sahasranama is recited to Yudhistira by Bhishma, who is immobilized on a bed of arrows.",
+          "hardness": 0.348,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 LHASA, Packet 08"
+        },
+        {
+          "text": "In this text, Arjuna fights for the Pandavas against the Kauravas.",
+          "hardness": 0.204,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 LHASA, Packet 08"
+        },
+        {
+          "text": "Identify this Hindu epic which depicts the Kurukshetra War between the Pandavas and Kauravas.",
+          "hardness": -0.258,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 2"
+        }
+      ]
+    }
+  }
+}
