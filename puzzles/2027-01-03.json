@@ -1,0 +1,281 @@
+{
+  "date": "2027-01-03",
+  "category": "History",
+  "tiers": {
+    "easy": {
+      "answer": "Franklin Delano Roosevelt",
+      "answerlines": [
+        "<b><u>F</u></b>ranklin Delano <b><u>Roosevelt</u></b> (accept <b><u>FDR</u></b>; prompt on “Roosevelt” alone)",
+        "<b><u>F</u></b>ranklin Delano <b><u>Roosevelt</u></b> (accept <b><u>FDR</u></b>; prompt on Roosevelt)",
+        "<b><u>F</u></b>ranklin Delano <b><u>Roosevelt</u></b> [or <b><u>F.D.R</u></b>; prompt on <u>Roosevelt</u>]",
+        "<b><u>F</u></b>ranklin Delano <b><u>Roosevelt</u></b> (accept <b><u>FDR</u></b>; prompt on “Roosevelt”)",
+        "<b><u>F</u></b>ranklin Delano <b><u>Roosevelt</u></b> [prompt on <b><u>Roosevelt</u></b>; accept <b><u>FDR</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This president’s policies were frequently blocked by the “Four Horsemen,” a conservative block of the Supreme Court, and he failed in a controversial attempt to “pack” more justices on the Court.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 06"
+        },
+        {
+          "text": "One of this president’s advisors, Harry Hopkins, served as a member of his Brain Trust.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 08"
+        },
+        {
+          "text": "After the Supreme Court struck down the National Industrial Recovery Act, this president proposed “packing” the Court.",
+          "hardness": 1.091,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 MOQBA Novice, Packet Packet 08"
+        },
+        {
+          "text": "A five-to-four decision upheld this president’s National Labor Relations Board, but when other programs were blocked, this man considered packing the court.",
+          "hardness": 0.903,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2021 SCOP B, Packet 8"
+        },
+        {
+          "text": "The Tennessee Valley Authority was one piece of New Deal legislation that was not overturned by the Court.",
+          "hardness": 0.759,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2010 Collaborative Middle School Tournament, Packet 02"
+        },
+        {
+          "text": "Justice Owen Roberts participated in the “switch in time that saved nine,” a move that avoided this man’s court-packing scheme.",
+          "hardness": 0.683,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 SCOP Novice 8, Packet 09"
+        },
+        {
+          "text": "This president hosted Fireside Chats, during one of which he declared “We have nothing to fear but fear itself.”",
+          "hardness": 0.563,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2016 PLATO, Packet 07"
+        },
+        {
+          "text": "The Works Progress Administration, the Tennessee Valley Authority, and the creation of Social Security were among the planks of the New Deal platform of what US president who served four terms beginning in the Great Depression?",
+          "hardness": 0.183,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2021 SCOP B, Packet 8"
+        },
+        {
+          "text": "Name this president who expanded the federal government through his New Deal policies while suffering from polio.",
+          "hardness": -0.014,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2018 SCOP Novice 9, Packet 06"
+        },
+        {
+          "text": "Who is the only President of the United States to be elected to more than two terms in office?",
+          "hardness": -0.172,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2010 Collaborative Middle School Tournament, Packet 02"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Justinian I",
+      "answerlines": [
+        "<b><u> Justinian</u></b> I [or <b><u>Justinian</u></b> the Great]",
+        "<b><u>Justinian I</u></b> [accept <b><u>Justinian the Great</u></b>; prompt on “Justinian”]",
+        "<b><u>Justinian</u></b> <b><u>I</u></b> (or <b><u>Justinian</u></b> the <b><u>Great</u></b>; prompt on “Justinian”)",
+        "<b><u>Justinian</u></b> I (or <b><u>Justinian</u></b> the Great)",
+        "<b><u>Justinian</u></b> I [or <b><u>Justinian</u></b> the Great]"
+      ],
+      "clues": [
+        {
+          "text": "A building constructed by this ruler was the subject of a poem by Paul the Silentiary.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 WHAQ, Packet 10"
+        },
+        {
+          "text": "One of this man’s generals won the Battle of Tricamarum, thereby forcing Gelimer and the Vandals out of northern Africa; that general later captured the Ostrogothic capital at Ravenna.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2014 LIST, Packet 05"
+        },
+        {
+          "text": "This leader was described as a demonic figure with a detachable head in Procopius’ Secret History.",
+          "hardness": 1.013,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 WHAQ, Packet 10"
+        },
+        {
+          "text": "Two of this leader’s generals began the Hippodrome massacre after dissenters, the Blues and the Greens, proclaimed Hypatius sole emperor.",
+          "hardness": 0.926,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 06"
+        },
+        {
+          "text": "He supported the former general, a eunuch named Narses who distrusted John the Cappadocian, while mostly ignoring the latter general Belisarius; he sent those two men to stop Hypatius and put down rowdy chariot-racing fans in the Nika riots.",
+          "hardness": 0.769,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2010 Ben Cooper, Packet 02"
+        },
+        {
+          "text": "Pope Silverius was deposed during this man’s reign by his general Belisarius, who also defeated the Vandals and Ostrogoths, reclaiming Sicily and the Italian peninsula.",
+          "hardness": 0.69,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 14"
+        },
+        {
+          "text": "This ruler passed laws in favor of actresses and making rape punishable by death at the urging of his influential wife.",
+          "hardness": 0.514,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2011 OLEFIN, Packet 09"
+        },
+        {
+          "text": "The Hagia Sophia was constructed under the reign of this man after destruction caused by the Nika riots.",
+          "hardness": 0.369,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 14"
+        },
+        {
+          "text": "Name this husband of Theodora who instituted the Corpus Juris Civilis and ordered the construction of the Hagia Sophia in the Byzantine Empire.",
+          "hardness": -0.107,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2012 BDAT, Packet 06"
+        },
+        {
+          "text": "Theodora was the wife of – – what Byzantine emperor who established a law code?",
+          "hardness": -0.226,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 BASQT, Packet 14"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Quebec",
+      "answerlines": [
+        "<b><u>Quebec</u></b>",
+        "<b><u>Quebec</u> </b>",
+        "<b><u>Québec</u></b>",
+        "<b><u>Quebec</u></b> [prompt on answers involving <u>Canada</u> until “province”; prompt on <u>New France</u> until “certain”]"
+      ],
+      "clues": [
+        {
+          "text": "The Clarity Act was passed in response to actions taken by this polity.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "One politician from this region, Henri Bourassa, agitated against the “blood tax” conscription policy of Robert Borden.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 04"
+        },
+        {
+          "text": "The National Union party in this territory received a surge in support after the introduction of conscription.",
+          "hardness": 1.04,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "The Asbestos strike preceded a shift in the role of the Catholic Church in this region’s Quiet Revolution.",
+          "hardness": 0.957,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Prison Bowl, Packet 04"
+        },
+        {
+          "text": "This region was the location of the Oka Crisis, and its namesake Liberal Party’s victory in the election of 1960 kicked off a series of reforms which included a public hospital network and welfare, the Quiet Revolution.",
+          "hardness": 0.82,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Scottie, Packet 09"
+        },
+        {
+          "text": "A state-run hydropower company in this region was once overseen by future leader RenéLévesque (“re-NAY lay-VEHK”).",
+          "hardness": 0.666,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2025 Prison Bowl, Packet 06"
+        },
+        {
+          "text": "Its populace voted in 1980 and 1995 on referendums brought by its provincial “Parti”, and a namesake “Bloc” represents it federally.",
+          "hardness": 0.551,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2013 BHSAT, Packet 04"
+        },
+        {
+          "text": "This polity went through intense change in the “Quiet Revolution,” and the “October Crisis” led to the invocation of the War Measures Act by Pierre Trudeau.",
+          "hardness": 0.368,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Prison Bowl, Packet 05"
+        },
+        {
+          "text": "Supporters of this region’s independence movement kidnapped James Cross and Pierre Laporte, leading to the signing of the War Measures Act by Pierre Trudeau.",
+          "hardness": 0.327,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DUOS, Packet Packet 7"
+        },
+        {
+          "text": "What French-speaking Canadian province is home to Montreal?",
+          "hardness": -0.288,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2023 CREEK, Packet 10"
+        }
+      ]
+    }
+  }
+}
