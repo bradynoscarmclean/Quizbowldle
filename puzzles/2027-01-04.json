@@ -1,0 +1,276 @@
+{
+  "date": "2027-01-04",
+  "category": "Geography",
+  "tiers": {
+    "easy": {
+      "answer": "Greece",
+      "answerlines": [
+        "<b><u>Greece</u></b> [accept <b><u>Hellenic Republic</u></b>]",
+        "<b><u> Greece</u></b> (or the <b><u> Hellenic Republic</u></b> )",
+        "<b><u>Greece</u></b> [or the <b><u>Hellenic</u></b> Republic or <b><u>Hellas</u></b> or <b><u>Ellada</u></b> or <b><u>Ellinikí Dimokratía</u></b>]"
+      ],
+      "clues": [
+        {
+          "text": "This country is home to Navagio Beach, known for the shipwrecked vessel on its sand, which is a popular site for BASE jumping.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 7"
+        },
+        {
+          "text": "An island in this country is a remnant of a caldera and home to the city of Oia, which is famous for its white buildings with blue domes.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 08"
+        },
+        {
+          "text": "This country's Dodecanese island group actually consists of fifteen islands.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 02"
+        },
+        {
+          "text": "On the shores of the Thermaic Gulf is this country’s second largest city, Thessaloniki.",
+          "hardness": 0.948,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 7"
+        },
+        {
+          "text": "The Peloponnese peninsula is separated from the rest of this country by the Corinth Canal.",
+          "hardness": 0.589,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 7"
+        },
+        {
+          "text": "Many migrants to Europe try to reach this country's islands of Kos and Lesbos. Rhodes and Crete are islands in this country, whose capital contains the Parthenon.",
+          "hardness": 0.545,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 02"
+        },
+        {
+          "text": "The regions of Attica and Thessaly are located in this country.",
+          "hardness": 0.456,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 08"
+        },
+        {
+          "text": "What country with many islands dotted around the Aegean (uh-JEE-un) Sea has a capital at Athens?",
+          "hardness": -0.036,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2020 TAILS, Packet TAILS Packet 7"
+        },
+        {
+          "text": "Name this country, home to Mount Olympus.",
+          "hardness": -0.276,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 08"
+        },
+        {
+          "text": "What country is led from Athens?",
+          "hardness": -0.28,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2020 ERIS, Packet 02"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Borneo",
+      "answerlines": [
+        "<b><u>Borneo</u></b> (accept <b><u>Kalimantan</u></b> before mention)",
+        "<b><u>Borneo</u></b>",
+        "<b><u>Borneo</u></b> [accept <b><u>Kalimantan</u></b> until read]"
+      ],
+      "clues": [
+        {
+          "text": "A part of this island was once ruled by the “white rajas” of the Brooke family, and this island’s Crocker Range National Park is a critical habitat for several of its endangered species.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        },
+        {
+          "text": "This region's Kapuas River is the longest river in its country, and this region also contains Mount Kinabalu, which is this region's highest point.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 12"
+        },
+        {
+          "text": "This island includes the protected Danum Valley, as well as a particular type of tropical lowland peat swamp drained and burned by the region's government.",
+          "hardness": 1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2009 GSAC, Packet 05"
+        },
+        {
+          "text": "This island’s Dayak people live in a state whose capital is the port of Kuching.",
+          "hardness": 0.86,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        },
+        {
+          "text": "This location is home to Clearwater Cave, as well as the incredibly biodiverse Deer Cave, which was once believed to be the largest cave system in the world.",
+          "hardness": 0.751,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 12"
+        },
+        {
+          "text": "This island’s city of Nusantara, the future capital of one country, is in the region of Kalimantan.",
+          "hardness": 0.542,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 12"
+        },
+        {
+          "text": "It is separated from the island of Sulawesi by the Makassar Strait, and one country administers the territory of Labuan, as well as the states of Sabah and Sarawak, on this island.",
+          "hardness": 0.485,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2013 GSAC, Packet 12"
+        },
+        {
+          "text": "A country located on this island is ruled by Sultan Hassanal Bolkiah, one of the richest men in the world, and another country that shares this island officially calls it Kalimantan.",
+          "hardness": 0.399,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 08"
+        },
+        {
+          "text": "Half of this island’s orangutan population has been killed due to deforestation.",
+          "hardness": 0.351,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 12"
+        },
+        {
+          "text": "Name this third-largest island in the world, home to parts of Malaysia, Indonesia, and Brunei.",
+          "hardness": -0.199,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2024 SITH, Packet 12"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Atlas Mountains",
+      "answerlines": [
+        "<b><u>Atlas</u></b> Mountains [accept <b><u>Tell Atlas</u></b> until \"Anti-\"]",
+        "<b><u>Atlas</u></b> Mountains",
+        "<u>Atlas</u> Mountains"
+      ],
+      "clues": [
+        {
+          "text": "This mountain range is home to the shortest known viper, which grows to be just over a foot long, and to a species of gazelle named for naturalist George Cuvier.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 06"
+        },
+        {
+          "text": "Inhabitants of this mountain range call themselves the Shleuh.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2002 PACE NSC, Packet 07"
+        },
+        {
+          "text": "Its landmarks include Dades Gorge and Mount Chelia.",
+          "hardness": 0.901,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2002 PACE NSC, Packet 07"
+        },
+        {
+          "text": "A lion native to this mountain range was hunted to extinction for use in gladiatorial combat and was called the Barbary Lion.",
+          "hardness": 0.807,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 Scottie, Packet 07"
+        },
+        {
+          "text": "The Cuvier’s gazelle has its habitat in this mountain range.",
+          "hardness": 0.73,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 07"
+        },
+        {
+          "text": "The Ourika and Draa Rivers flow through part of this range, which is separated by the Sebou River from the Rif region to its northwest.",
+          "hardness": 0.557,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 06"
+        },
+        {
+          "text": "Marrakech is in the foothills of this range, where people speak both Arabic and Berber languages.",
+          "hardness": 0.463,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 BHSAT, Packet 04 REVISED"
+        },
+        {
+          "text": "The highlands south of this range contain the city of Marrakesh, which was founded by Berbers.",
+          "hardness": 0.324,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 06"
+        },
+        {
+          "text": "The “Tell” and “Aurès” subranges are part of what mountain range mainly inhabited by Berbers, located in the Maghreb of Northern Africa?",
+          "hardness": -0.121,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 07"
+        },
+        {
+          "text": "Name this mountain range which stretches across northern Africa from Morocco to Tunisia.",
+          "hardness": -0.206,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2023 Scottie, Packet 07"
+        }
+      ]
+    }
+  }
+}
