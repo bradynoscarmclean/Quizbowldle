@@ -1,0 +1,282 @@
+{
+  "date": "2027-01-05",
+  "category": "Science",
+  "tiers": {
+    "easy": {
+      "answer": "Fungi",
+      "answerlines": [
+        "<b><u>Fungi</u></b> [or <b><u>fungus</u></b>]",
+        "<b><u>Fungi</u></b> [or <b><u>Fungus</u></b>]",
+        "<u>fungi</u> (accept <u>fungus</u>)",
+        "<b><u>fungi</u></b> [or <b><u>fungus</u></b>]",
+        "<b><u>fungi</u></b> (accept<b><u>fungus</u></b>; prompt on \"mushroom\"before it is read by asking the player to be less specific)"
+      ],
+      "clues": [
+        {
+          "text": "Megalo⋅myrmexants and some termites have been seento \"grow\" this type of organism as a food source.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2025 Rockford Quiz Bowl Novice, Packet 09"
+        },
+        {
+          "text": "Mycorrhizae are a mutualistic relationship between organisms of this kingdom and plants.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2021 CERES, Packet 12"
+        },
+        {
+          "text": "They are classified as either septate or coenocytic, based on whether or not cytoplasmic division occurs.",
+          "hardness": 0.891,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 04"
+        },
+        {
+          "text": "This group of organisms can reproduce asexually by the production of conidia.",
+          "hardness": 0.875,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 03"
+        },
+        {
+          "text": "Their cells are called coenocytic (SEE-no-SIT-ic) when they are not separated by septa.",
+          "hardness": 0.718,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 03"
+        },
+        {
+          "text": "This kingdom includes the model organism Saccharomyces cerevisiae.",
+          "hardness": 0.542,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 03"
+        },
+        {
+          "text": "A symbiotic relationship between them and plants is called mycorrhizae.",
+          "hardness": 0.491,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 04"
+        },
+        {
+          "text": "Members of this kingdom produce mycelia, which are made up of many hyphae.",
+          "hardness": 0.407,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 03"
+        },
+        {
+          "text": "The poisonous \"death cap\" is also in what kingdom of life that includes truffles and mushrooms?",
+          "hardness": -0.043,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2025 Rockford Quiz Bowl Novice, Packet 09"
+        },
+        {
+          "text": "Name this taxonomical kingdom which contains mushrooms.",
+          "hardness": -0.17,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 04"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "two",
+      "answerlines": [
+        "<b><u>two</u></b> [or <b><u>2</u></b>; accept <b><u>2-plus</u></b> or <b><u>plus-2</u></b> or <b><u>positive 2</u></b>]",
+        "<b><u>Two</u></b> [or <b><u>2</u></b>]",
+        "<b><u>Two</u></b>",
+        "<b><u>two</u></b> (accept word forms like <b><u>second</u></b>)",
+        "<b><u>two</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "An orbital with this quantum number for orbital angular momentum has five different possible values for the quantum number for magnetic angular momentum.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 10"
+        },
+        {
+          "text": "A theorem states that all simple polygons except triangles have at least this many ears, and the third term in Conway’s look-and-say sequence begins with this digit.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 1"
+        },
+        {
+          "text": "The order of the symmetric group is always this number times the order of the alternating group.",
+          "hardness": 1.058,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 RAFT, Packet 04"
+        },
+        {
+          "text": "In an ortho-substitution pattern, the positions of the substituents on an aromatic hydrocarbnon are given by 1 and this number.",
+          "hardness": 0.925,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 20_Finals2"
+        },
+        {
+          "text": "Elements with an atomic number (emphasize) higher than this number count towards a star’s metallicity.",
+          "hardness": 0.777,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2026 SHOW-ME, Packet 12"
+        },
+        {
+          "text": "This is the number of angular nodes in a d orbital, so the d orbital’s azimuthal quantum number is equal to this value.",
+          "hardness": 0.573,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 20_Finals2"
+        },
+        {
+          "text": "A system of this number of black holes created the first gravitational wave signal detected by LIGO.",
+          "hardness": 0.466,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2026 SHOW-ME, Packet 12"
+        },
+        {
+          "text": "This number is equal to the sum of one plus one half plus one fourth up until infinity, and it is the number of solutions to a quadratic equation.",
+          "hardness": 0.342,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 1"
+        },
+        {
+          "text": "The number of neutrons found in an alpha particle is — —what value that also is the number of atoms in molecular oxygen?",
+          "hardness": -0.192,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2017 POMMSS, Packet 20_Finals2"
+        },
+        {
+          "text": "How many points are needed to define a line?",
+          "hardness": -0.301,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2022 SHOW-ME, Packet 08"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "diffusion",
+      "answerlines": [
+        "<b><u>diffusion</u></b> [prompt on <u>mass transport</u> or <u>passive transport</u>]",
+        "<b><u>diffusion</u></b> [prompt on <b><u>osmosis</u></b> before it is read]",
+        "<b><u>diffusion</u></b> [prompt on <b><u>effusion</u></b>]",
+        "<b><u>diffusion</u></b> (prompt on “effusion” until “semiconductors” is read)",
+        "<b><u>diffusion</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "It's not a chemical reaction, but the temperature dependence of this process in a solid can be modeled using the Eyring equation and transition state theory.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2016 PACE NSC, Packet 02"
+        },
+        {
+          "text": "This process can be modeled by the simplest case of the three-dimensional Langevin dynamics.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2014 HFT, Packet 01"
+        },
+        {
+          "text": "A coefficient important to describing this process takes into account tortuosity, porosity, and hindrance.",
+          "hardness": 1.042,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2012 PACE NSC, Packet 11"
+        },
+        {
+          "text": "This phenomenon is used to introduce interstitial defects into crystals, such as carbon substitution for steel.",
+          "hardness": 0.947,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2014 PACE NSC, Packet 14"
+        },
+        {
+          "text": "The namesake differential equation describing this process reduces to the heat equation when its coefficient is zero, and another law governing it relates flux to the gradient of the concentration field.",
+          "hardness": 0.849,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2009 PACE NSC, Packet 08"
+        },
+        {
+          "text": "Used in doping semiconductors, it is governed by two laws named after Adolf Fick.",
+          "hardness": 0.76,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2009 Prison Bowl, Packet 08"
+        },
+        {
+          "text": "This process controls the rate of catalytic reactions with very high turnover numbers.",
+          "hardness": 0.645,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2014 PACE NSC, Packet 14"
+        },
+        {
+          "text": "This phenomenon is described by Fick’s laws and can be modeled in fluids by Brownian motion.",
+          "hardness": 0.387,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2015 Prison Bowl, Packet 10"
+        },
+        {
+          "text": "When a solvent moves, rather than a solute, this process is called osmosis.",
+          "hardness": 0.252,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2014 BHSAT, Packet 09"
+        },
+        {
+          "text": "Name this process in which particles migrate to regions of lower concentration.",
+          "hardness": -0.261,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2014 BHSAT, Packet 09"
+        }
+      ]
+    }
+  }
+}
