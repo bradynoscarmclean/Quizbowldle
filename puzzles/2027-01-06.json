@@ -1,0 +1,280 @@
+{
+  "date": "2027-01-06",
+  "category": "History",
+  "tiers": {
+    "easy": {
+      "answer": "Canada",
+      "answerlines": [
+        "<b><u>Canada</u></b>",
+        "<b><u>Canada</u></b> (accept Upper <b><u>Canada</u></b>; accept <b><u>Ontario</u></b>; prompt on British “North America”)",
+        "<b><u> Canada</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "One leader of this country when asked how far he would go to maintain order responded well, just watch me.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet R"
+        },
+        {
+          "text": "In 1942, this country raised war funds by carrying out “If Day,” a simulated Nazi occupation.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 10"
+        },
+        {
+          "text": "The Durham Report was written in response to an 1837 rebellion led by Louis-Joseph Papineau in this country.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 05"
+        },
+        {
+          "text": "This country’s four divisions of troops were supported by the British at the Battle of Vimy Ridge in World War I, and its Queen’s Own Rifles landed on Juno Beach during the D-Day invasion.",
+          "hardness": 0.91,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 10"
+        },
+        {
+          "text": "After giving that statement that leader invoked the use of the War Measures Act to bring an end to the October Crisis.",
+          "hardness": 0.853,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet R"
+        },
+        {
+          "text": "This country formed its namesake Dominion in 1867, and John A. Macdonald was its first Prime Minister.",
+          "hardness": 0.685,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 05"
+        },
+        {
+          "text": "In this country’s namesake caper it participated in a joint operation with the CIA to rescue six American Diplomats from Iran.",
+          "hardness": 0.57,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2014 SCOP Novice 5, Packet R"
+        },
+        {
+          "text": "1997 saw the establishment of this country’s Nunavut territory, while voters in one of its provinces defeated a 1995 referendum on Quebec secession.",
+          "hardness": 0.501,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 05"
+        },
+        {
+          "text": "The Halifax explosion killed roughly two thousand people in what country’s province of Nova Scotia?",
+          "hardness": -0.067,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2019 SCOP Novice 10, Packet 10"
+        },
+        {
+          "text": "What country, governed in the 1980s by Pierre Trudeau, is governed from Ottawa?",
+          "hardness": -0.212,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2023 Sentinel CYBER 1A, Packet 06"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "Mauryan Empire",
+      "answerlines": [
+        "<b><u>Maurya</u></b>n empire [or <b><u>Maurya</u></b>n dynasty]",
+        "<b><u>Maurya</u></b>n Empire",
+        "<b><u>Mauryan</u></b> Empire (do not accept or prompt on “Gupta Empire”)",
+        "<b><u>Mauryan</u></b> Empire",
+        "<b><u>Maurya</u></b>n Empire [or <b><u>Maurya</u></b>n Dynasty]"
+      ],
+      "clues": [
+        {
+          "text": "The last ruler of this empire, Brihadratha, was assassinated by his commander Pushyamitra, the founder of the Shunga dynasty.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 03"
+        },
+        {
+          "text": "During the fall of this empire, its northwest was conquered by Demetruis, a Greco-Bactrian ruler.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2021 AQBL February Set, Packet 05"
+        },
+        {
+          "text": "A future ruler of this empire was poisoned in his mother’s womb and received his name from a blue mark on his forehead.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020-2021 Matt Cvijanovich Memorial Tournament, Packet 02"
+        },
+        {
+          "text": "This empire overthrew the Magadhan Kingdom, and the Arthashastra was compiled by Chanakya during this its early years.",
+          "hardness": 0.982,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 MBAT, Packet 02"
+        },
+        {
+          "text": "A ruler of this empire, who was visited by the ambassador Megasthenes, was advised by Kautilya, who wrote a guide to statecraft called the Arthashastra.",
+          "hardness": 0.953,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 Maryland Fall, Packet 03"
+        },
+        {
+          "text": "After defeating Seleucus I, this empire traded 500 elephants for land.",
+          "hardness": 0.66,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 10"
+        },
+        {
+          "text": "This empire’s first emperor’s advisor, Chanakya, wrote the Arthashatra, a treatise on political science.",
+          "hardness": 0.624,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 Saucy Invitational, Packet 04"
+        },
+        {
+          "text": "An advisor to the first two rulers of this empire wrote a treatise on statesmanship called the Arthashastra.",
+          "hardness": 0.477,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2018 HFT, Packet 03"
+        },
+        {
+          "text": "This empire once ruled by Pataliputra greatly spread Buddhism throughout Asia following the Kalinga war.",
+          "hardness": 0.294,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 TAPIR, Packet 10"
+        },
+        {
+          "text": "Name this empire ruled founded by Chandragupta and brought to its greatest extent by Ashoka.",
+          "hardness": -0.233,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2020 HC History, Packet Finals"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "War of the Triple Alliance",
+      "answerlines": [
+        "War of the <b><u>Triple Alliance</u></b>",
+        "War of the <b><u>Triple Alliance</u></b> [prompt on “<b><u>Paraguayan</u></b> War”]",
+        "War of the <b><u>Triple Alliance</u></b> [accept <b><u>Paraguayan</u></b> War before mention]",
+        "War of the <b><u>Triple Alliance</u></b> [or <b><u>Paraguayan</u></b> War]",
+        "War of the <u>Triple Alliance</u> (accept Paraguayan War before “Paraguay” is read)"
+      ],
+      "clues": [
+        {
+          "text": "Late in this war, a sergeant and two “legionnaires” formed a provisional triumvirate government following the Pikysyry (“pee-kee-see-ree”) campaign.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2026 PACE NSC, Packet 02"
+        },
+        {
+          "text": "During this conflict, the Battle of Piribebuy took place during the Campaign of the Hills against a nation which became the leading producer of yerba mate crop after it.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 09"
+        },
+        {
+          "text": "The capture of the Humaitá fortress was a turning point of this war.",
+          "hardness": 1.025,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 03"
+        },
+        {
+          "text": "In one country, Children’s Day is celebrated in remembrance of the massacre of child soldiers at this war’s Battle of Acosta Ñu.",
+          "hardness": 0.978,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 10"
+        },
+        {
+          "text": "This conflict was instigated by intervention in an election between the Blancos and Colorados.",
+          "hardness": 0.851,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 09"
+        },
+        {
+          "text": "One side’s capital was captured by the duke of Caxias.",
+          "hardness": 0.696,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2010 Prison Bowl, Packet 09"
+        },
+        {
+          "text": "This conflict began after one country interfered in a civil war between the Blancos and Colorados.",
+          "hardness": 0.529,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2020 STASH, Packet 06"
+        },
+        {
+          "text": "During this war, the Siege of Humaita was led by the Duke of Caxias and Bartolomé Mitre.",
+          "hardness": 0.434,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 10"
+        },
+        {
+          "text": "Eliza Lynch was the mistress of a leader in this war whose nation lost 90% of its male population.",
+          "hardness": 0.325,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 DART, Packet 03"
+        },
+        {
+          "text": "Name this bloody South American war between three South American countries and Paraguay.",
+          "hardness": -0.235,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2021 DART, Packet 03"
+        }
+      ]
+    }
+  }
+}
