@@ -1,0 +1,281 @@
+{
+  "date": "2027-01-08",
+  "category": "Fine Arts",
+  "tiers": {
+    "easy": {
+      "answer": "New York City",
+      "answerlines": [
+        "<b><u>New York</u></b> City [accept <b><u>NYC</u></b>]",
+        "<b><u>New York</u></b> City",
+        "<u>New York</u> City (or <u>New York</u>, New York)",
+        "<b><u>New York</u></b> City (accept <b><u>NY</u></b>C)"
+      ],
+      "clues": [
+        {
+          "text": "It’s not London, but a park in this city contains a statue of the dog Balto as well as one of Cleopatra’s Needles.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 10"
+        },
+        {
+          "text": "Agnes Denes planted and harvested a “Wheatfield” in the middle of this city in 1982.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2016 Pennsylvania Novice, Packet 04"
+        },
+        {
+          "text": "This city’s Aeolian Hall was the site of Rhapsody in Blue’s 1924 premiere.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2020 SCOP MS 10, Packet 05"
+        },
+        {
+          "text": "A museum in this city named for Solomon R. Guggenheim features a white spiraling ramp and was designed by Frank Lloyd Wright.",
+          "hardness": 0.981,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 09"
+        },
+        {
+          "text": "The Four Seasons Restaurant in this city can be found in a skyscraper built in the International style, the Seagram Building.",
+          "hardness": 0.766,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 09"
+        },
+        {
+          "text": "Emma Lazarus’ poem “The New Colossus” appears at the base of a statue gifted by France in this city’s harbor; that statue features broken chains below a crowned woman holding a torch and now appears green due to oxidation.",
+          "hardness": 0.657,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2023 MOQBA Novice, Packet 10"
+        },
+        {
+          "text": "An Art Deco-style building in this city passed another one named for an automobile manufacturer to claim the title of tallest in the world.",
+          "hardness": 0.552,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2022 SANDS, Packet 09"
+        },
+        {
+          "text": "The Metropolitan Opera is at Lincoln Center is in this city where the Fearless Girl statue faces Charging Bull.",
+          "hardness": 0.477,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 12"
+        },
+        {
+          "text": "Name this city, home to the One World Trade Center and the Empire State Building.",
+          "hardness": -0.116,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2012 Fall Kickoff Tournament (FKT), Packet 09"
+        },
+        {
+          "text": "The Chrysler Building and Wall Street are in what city?",
+          "hardness": -0.154,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 12"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "piano",
+      "answerlines": [
+        "<b><u>piano</u></b>",
+        "<b><u>piano</u></b> [or <b><u>piano</u></b>forte]",
+        "<b><u>piano</u></b> [accept <b><u>keyboard</u></b> before mention]",
+        "the <b><u>piano</u></b> [accept <b><u>pianoforte</u></b>]",
+        "<b><u>piano</u></b> [accept <b><u>keyboard</u></b> before mentioned, accept <b><u>electric keyboard</u></b> before “big band leader”]"
+      ],
+      "clues": [
+        {
+          "text": "One player of this instrument recorded The Legendary Sessions with Chet Baker, featuring tracks like “If You Could See Me Now”.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 ATHENA II, Packet 10"
+        },
+        {
+          "text": "One performer of this instrument recorded the jazz standard “Spain” on the album Light as a Feather with his ensemble Return to Forever.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2017 LIST, Packet 8"
+        },
+        {
+          "text": "A concerto for this non-clarinet instrument was called a composer’s “Eroica” by Alfred Einstein, who claimed Johann André finished another concerto for it.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2026 SHOW-ME, Packet 10"
+        },
+        {
+          "text": "“Unsquare Dance” was written in 7/4 time by a player of this instrument known for his unorthodox time signatures.",
+          "hardness": 0.947,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 RAFT, Packet 06"
+        },
+        {
+          "text": "“Blue Monk,” “Straight, No Chaser,” and “Satin Doll” were written by Thelonius Monk, who also played this instrument.",
+          "hardness": 0.676,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2022 Saucy Invitational, Packet 01"
+        },
+        {
+          "text": "One player of this instrument is best known for “Watermelon Man”.",
+          "hardness": 0.569,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 ATHENA II, Packet 10"
+        },
+        {
+          "text": "One player of this instrument composed “Straight, No Chaser” and “‘Round Midnight”, and another player of this instrument who collaborated with Paul Desmond recorded “Take Five”.",
+          "hardness": 0.462,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2019 ATHENA II, Packet 10"
+        },
+        {
+          "text": "The “Rondo alla turca” appears in the last movement of the 11th sonata for this instrument by Mozart, who also composed 27 concertos for it.",
+          "hardness": 0.313,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2026 SHOW-ME, Packet 10"
+        },
+        {
+          "text": "Herbie Hancock, Dave Brubeck, and Thelonious Monk were players of what instrument with black and white keys?",
+          "hardness": -0.211,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2019 ATHENA II, Packet 10"
+        },
+        {
+          "text": "Name this instrument that is composed of black and white keys.",
+          "hardness": -0.262,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2022 Saucy Invitational, Packet 01"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "Arnold Schoenberg",
+      "answerlines": [
+        "Arnold <b><u>Schoenberg</u> </b>",
+        "Arnold <b><u>Schoenberg</u></b> [SHURN-behrg]",
+        "Arnold <b><u>Schoenberg</u></b>",
+        "Arnold <b><u>Schoenberg</u></b> [or Arnold Franz Walter <b><u>Schönberg</u></b>]",
+        "Arnold <u>Schoenberg</u>"
+      ],
+      "clues": [
+        {
+          "text": "This composer wrote a work that describes a sergeant barking at his soldiers to count faster.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2014 PACE NSC, Packet 15"
+        },
+        {
+          "text": "In a cantata by this composer, the “Wood Dove’s Song” recounts the death of Tove and King Waldemar’s grief.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 11"
+        },
+        {
+          "text": "This composer used a “motto” theme of fourths with cadences in F and E Major in one work, and in another, an ascending C-G#-B-E-A “Farben” chord is used in an eponymous section that precedes “Peripatie” and “Das obligate Rezitativ”.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 Academic Practice Bee, Packet 06"
+        },
+        {
+          "text": "This composer wrote the first movement of the Genesis Suite, and he quoted Deuteronomy 6:7 at the end of his piece A Survivor from Warsaw.",
+          "hardness": 1.042,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 RAVE, Packet 12"
+        },
+        {
+          "text": "This creator of the Farben chord, which was used in one of his Five Pieces for Orchestra, also wrote Kammersymphonie.",
+          "hardness": 0.896,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 11"
+        },
+        {
+          "text": "This man based one work on a character created by Albert Giraud, and that composition incorporated the same techniques as his Gurrelieder.",
+          "hardness": 0.672,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2012 RAVE, Packet 12"
+        },
+        {
+          "text": "The Skandalkonzert conducted by this man featured music from his students Anton Webern and Alban Berg.",
+          "hardness": 0.598,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 11"
+        },
+        {
+          "text": "The composer of a tone poem based on Richard Dehmel’s Transfigured Night, he based his most famous work on 21 Albert Giraud poems about a commedia dell’arte character.",
+          "hardness": 0.476,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2011 Prison Bowl, Packet 14"
+        },
+        {
+          "text": "Twenty-one poems are sung by soprano in the Sprechstimme style in a work by this composer of Gurre-Lieder.",
+          "hardness": 0.305,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2023 SCURVY, Packet 11"
+        },
+        {
+          "text": "Name this Austrian proponent of twelvetone music, the composer of Pierrot Lunaire and Transfigured Night.",
+          "hardness": -0.21,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 4,
+          "source": "2012 RAVE, Packet 12"
+        }
+      ]
+    }
+  }
+}
