@@ -1,0 +1,275 @@
+{
+  "date": "2027-01-09",
+  "category": "Social Science",
+  "tiers": {
+    "easy": {
+      "answer": "taxes",
+      "answerlines": [
+        "<b><u>tax</u></b>es (do not accept “tariff”)",
+        "<b><u>tax</u></b>es [accept any other answer involving <b><u>tax</u></b>es]",
+        "<b><u>tax</u></b>es [or <b><u>tax</u></b>ation]",
+        "<u>Tax</u>es"
+      ],
+      "clues": [
+        {
+          "text": "The OMB estimates the opportunity cost of these constructs to be 25 cents per dollar.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 12"
+        },
+        {
+          "text": "Vertical and horizontal fairness are considered when establishing these policies.",
+          "hardness": 1.103,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 12"
+        },
+        {
+          "text": "In the fifth book of The Wealth of Nations, Adam Smith discusses flooding in the Swiss canton of Unterwald in a section devoted to this topic.",
+          "hardness": 1.1,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Kickoff Tournament (FKT), Packet Steven"
+        },
+        {
+          "text": "Henry George is best known for advocating elimination of all but one of these entities of the ad valorem variety.",
+          "hardness": 0.966,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 02"
+        },
+        {
+          "text": "Its Spahn and Tobin forms are related to currency exchange, and along with “political economy” it is the titular topic of a David Ricardo work introducing the law of comparative advantage.",
+          "hardness": 0.853,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2010 Fall Kickoff Tournament (FKT), Packet Steven"
+        },
+        {
+          "text": "At the 1988 RNC, George H.W. Bush promised no new ones of these, and Benjamin Franklin stated that nothing is certain except death and these.",
+          "hardness": 0.809,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 09"
+        },
+        {
+          "text": "Activities that produce negative externality are often subject to the Pigovian form of this entity, which is plotted against government revenue on the Laffer curve.",
+          "hardness": 0.747,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 02"
+        },
+        {
+          "text": "The Laffer curve argues that increasing these may decrease government revenue.",
+          "hardness": 0.396,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 2,
+          "source": "2017 Darien DEFT, Packet 12"
+        },
+        {
+          "text": "All but five U.S. states currently impose the sales form of what economic entity which is often levied on property and income to raise money for government?",
+          "hardness": 0.03,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 2,
+          "source": "2013 Fall Kickoff Tournament (FKT), Packet 02"
+        },
+        {
+          "text": "Name these financial charges that fund the government.",
+          "hardness": -0.233,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 1,
+          "source": "2017 HIGS, Packet 09"
+        }
+      ]
+    },
+    "medium": {
+      "answer": "learning",
+      "answerlines": [
+        "<b><u>learn</u></b>ing [prompt on <u>conditioning</u> or classical <u>condition</u>ing or operant <u>condition</u>ing before mention with “What broader process is it part of?”; prompt on <u>teach</u>ing or <u>education</u>]",
+        "<b><u>learning</u></b> (accept synonyms, accept <b><u>education</u></b>, anti-prompt on <u>memorization</u>)",
+        "<b><u>learning</u></b> [accept <b><u>conditioning</u></b> until “latent”; prompt on <u>conditioning</u> after “latent” and before “conditioning”]"
+      ],
+      "clues": [
+        {
+          "text": "This process occurs based on how a person interacts with a group relative to artifacts in Kenneth Gergen’s social constructionism approach.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 14"
+        },
+        {
+          "text": "John Garcia demonstrated that this phenomenon can be restricted by sense through an experiment in which rats avoided tastes but not sights or sounds.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 CALISTO, Packet 02"
+        },
+        {
+          "text": "Albert Bandura studied the “social” form of this process through experiments such as one involving a bobo doll.",
+          "hardness": 0.953,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 CARD, Packet 04"
+        },
+        {
+          "text": "This phenomenon can be impeded by pre-existing automatic behavior in instinctive drift.",
+          "hardness": 0.9,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 CALISTO, Packet 02"
+        },
+        {
+          "text": "Rats placed in a maze with no rewards demonstrated the “latent” form of this phenomenon.",
+          "hardness": 0.604,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 CALISTO, Packet 02"
+        },
+        {
+          "text": "Herman Ebbinghaus coined the idea of spaced repetition to aid this behavior.",
+          "hardness": 0.562,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2024 CARD, Packet 04"
+        },
+        {
+          "text": "The Bobo doll experiment showed that children can experience the “observational” form of this phenomenon, because they directly imitated the actions of an adult.",
+          "hardness": 0.449,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2020 CALISTO, Packet 02"
+        },
+        {
+          "text": "A type of this process was exemplified by a ringing bell causing dogs to salivate in an experiment by Ivan Pavlov.",
+          "hardness": 0.327,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 14"
+        },
+        {
+          "text": "Name this process that allows students to gain knowledge from teachers.",
+          "hardness": -0.212,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2024 CARD, Packet 04"
+        },
+        {
+          "text": "Conditioning is a form of what process in which experience causes new behavior?",
+          "hardness": -0.252,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 3,
+          "source": "2023 SHOW-ME More, Packet 14"
+        }
+      ]
+    },
+    "hard": {
+      "answer": "international trade",
+      "answerlines": [
+        "international <b><u>trade</u></b>"
+      ],
+      "clues": [
+        {
+          "text": "Jan Tinbergen developed a model for this phenomenon which uses an equation similar to the law of universal gravitation to predict its amount.",
+          "hardness": 1.25,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 16"
+        },
+        {
+          "text": "Attempts to empirically verify a theory of this phenomenon resulted in Leontief's paradox.",
+          "hardness": 1.15,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 03"
+        },
+        {
+          "text": "Leontief’s paradox refutes the Hecksher-Ohlin model of this phenomenon in labor and capital intensive countries.",
+          "hardness": 1,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 09"
+        },
+        {
+          "text": "Paul Samuelson outlined a modification to a model of this phenomenon that uses a 2x2x2 1. by 2 by 2) model that allows for variances in both capital and labor.",
+          "hardness": 0.969,
+          "inPower": true,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 16"
+        },
+        {
+          "text": "Melitz and Antràs developed a “new new” theory of this phenomenon, which modified the new theory developed by Paul Krugman, which in turn challenged the Heckscher–Ohlin model of this phenomenon.",
+          "hardness": 0.842,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2021 NEWT, Packet 03"
+        },
+        {
+          "text": "Gains from this phenomenon come from lower opportunity costs of production according to David Ricardo’s theory of comparative advantage.",
+          "hardness": 0.689,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 09"
+        },
+        {
+          "text": "Paul Krugman was awarded the Nobel Prize for his work in this area, which is described by the Heckscher-Ohlin Model.",
+          "hardness": 0.617,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 16"
+        },
+        {
+          "text": "In the 17th century, restrictions on this action in European colonies promoted the economic policy of mercantilism, which sought to maximize exports and minimize imports.",
+          "hardness": 0.488,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2020 CATT, Packet 09"
+        },
+        {
+          "text": "This phenomenon occurs when one party has lower opportunity costs for one product in comparative advantage, which David Ricardo illustrated using wine and cloth produced in England and Portugal.",
+          "hardness": 0.412,
+          "inPower": false,
+          "giveaway": false,
+          "difficulty": 4,
+          "source": "2019 BLAST, Packet Packet 12"
+        },
+        {
+          "text": "Name this phenomenon, which can be controlled by the application of tariffs, where two countries exchange goods and services.",
+          "hardness": -0.123,
+          "inPower": false,
+          "giveaway": true,
+          "difficulty": 5,
+          "source": "2015 PACE NSC, Packet 16"
+        }
+      ]
+    }
+  }
+}
